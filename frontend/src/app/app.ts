@@ -24,6 +24,7 @@ import { DrawingAreaNavigationInteractionTechnique } from './gui/DrawingAreaNavi
 import { SelectionInteractionTechnique } from './gui/SelectionInteractionTechnique';
 import { SelectedNodeActionMenuInteractionTechnique } from './gui/SelectedNodeActionMenuInteractionTechnique';
 import { WorkingAreaScrollsControl } from './gui/WorkingAreaScrollsControl';
+import { SidePanelSplitterInteractionTechnique } from './gui/SidePanelSplitterInteractionTechnique';
 import { MenuRenderer } from './gui/menu-renderer';
 import { I18nStateService } from './i18n/services/i18n-state.service';
 import { I18nService } from './i18n/services/i18n.service';
@@ -61,6 +62,9 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('workspaceCanvas')
   private workspaceCanvasRef?: ElementRef<HTMLCanvasElement>;
 
+  @ViewChild('sidePanelSplitter')
+  private sidePanelSplitterRef?: ElementRef<HTMLElement>;
+
   @ViewChild('horizontalScrollbarTrack')
   private horizontalScrollbarTrackRef?: ElementRef<HTMLElement>;
 
@@ -83,6 +87,8 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
   public isLoading = false;
   public errorMessage = '';
   public isPanelCollapsed = false;
+  /** Panel width shown in the grid while the panel is expanded; owned by the splitter technique. */
+  public sidePanelWidthPx: number;
   public isGeneratorPanelCollapsed = false;
   public relationBoxVisible = false;
   public relationBoxText = '';
@@ -150,6 +156,11 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     () => this.backToStructure()
   );
   private selectedNodeActionMenuInteractionTechnique?: SelectedNodeActionMenuInteractionTechnique;
+  private readonly sidePanelSplitterInteractionTechnique = new SidePanelSplitterInteractionTechnique(
+    (widthPx) => (this.sidePanelWidthPx = widthPx)
+  );
+  /** Keeps the canvas resolution in sync when the splitter, the panel toggle or the window change its size. */
+  private workspaceResizeObserver?: ResizeObserver;
   private readonly onWindowResize = (): void => {
     this.syncCanvasResolutionWithDisplay();
   };
@@ -215,6 +226,19 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
       (error) => this.extractApiErrorMessage(error, String((error as { message?: unknown })?.message ?? error))
     );
     this.selectedLanguage = this.i18nStateService.selectedLanguage;
+    this.sidePanelWidthPx = this.sidePanelSplitterInteractionTechnique.currentWidthPx;
+  }
+
+  public get mainLayoutGridColumns(): string {
+    return this.isPanelCollapsed ? '56px 0 minmax(0, 1fr)' : `${this.sidePanelWidthPx}px 6px minmax(0, 1fr)`;
+  }
+
+  public get sidePanelMinWidthPx(): number {
+    return this.sidePanelSplitterInteractionTechnique.minWidthPx;
+  }
+
+  public get sidePanelMaxWidthPx(): number {
+    return this.sidePanelSplitterInteractionTechnique.maxWidthPx;
   }
 
   public ngOnInit(): void {
@@ -233,6 +257,11 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     }
     this.syncCanvasResolutionWithDisplay();
     window.addEventListener('resize', this.onWindowResize);
+    this.sidePanelSplitterInteractionTechnique.attach(this.sidePanelSplitterRef?.nativeElement);
+    if (typeof ResizeObserver !== 'undefined') {
+      this.workspaceResizeObserver = new ResizeObserver(() => this.syncCanvasResolutionWithDisplay());
+      this.workspaceResizeObserver.observe(canvas);
+    }
     window.addEventListener('keydown', this.onGlobalGraphCycleKeyDown);
     window.addEventListener('keydown', this.onGlobalSelectAllKeyDown);
 
@@ -276,6 +305,8 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     window.removeEventListener('keydown', this.onGlobalGraphCycleKeyDown);
     window.removeEventListener('keydown', this.onGlobalSelectAllKeyDown);
     this.workingAreaScrollsControl.detach();
+    this.sidePanelSplitterInteractionTechnique.detach();
+    this.workspaceResizeObserver?.disconnect();
   }
 
   public closeRelationBox(): void {

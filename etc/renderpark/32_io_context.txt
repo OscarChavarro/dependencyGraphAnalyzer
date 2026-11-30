@@ -40,3 +40,5 @@ vsdk/toolkit/io/context/TransformStackContext.h
 vsdk/toolkit/io/context/VertexContext.h
 vsdk/toolkit/io/context/VertexRegistryContext.cpp
 vsdk/toolkit/io/context/VertexRegistryContext.h
+vsdk/toolkit/io/mgf/MgfBoundaryFaceEmitter.h
+vsdk/toolkit/io/mgf/MgfVitralPrimitiveTessellator.h

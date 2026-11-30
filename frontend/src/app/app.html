@@ -1,4 +1,4 @@
-<main class="main-layout" [class.main-layout-collapsed]="isPanelCollapsed">
+<main class="main-layout" [class.main-layout-collapsed]="isPanelCollapsed" [style.grid-template-columns]="mainLayoutGridColumns">
   <aside class="left-panel" [class.left-panel-collapsed]="isPanelCollapsed">
     <div class="panel-controls-row">
       <button class="panel-toggle-button" type="button" (click)="toggleSidePanel()" [attr.aria-expanded]="!isPanelCollapsed">
@@ -212,6 +212,21 @@
       </section>
     </div>
   </aside>
+
+  <div
+    #sidePanelSplitter
+    class="side-panel-splitter"
+    [class.side-panel-splitter-hidden]="isPanelCollapsed"
+    role="separator"
+    aria-orientation="vertical"
+    [attr.tabindex]="isPanelCollapsed ? -1 : 0"
+    [attr.aria-hidden]="isPanelCollapsed"
+    [attr.aria-label]="t(i18nKeys.shell.SIDE_PANEL_SPLITTER_ARIA)"
+    [attr.aria-valuenow]="sidePanelWidthPx"
+    [attr.aria-valuemin]="sidePanelMinWidthPx"
+    [attr.aria-valuemax]="sidePanelMaxWidthPx"
+    [title]="t(i18nKeys.shell.SIDE_PANEL_SPLITTER_TITLE)"
+  ></div>
 
   <section #workspaceArea class="workspace-area" [attr.aria-label]="t(i18nKeys.shell.WORKSPACE_AREA_ARIA)">
     <div class="workspace-canvas-region">

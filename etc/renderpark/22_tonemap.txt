@@ -1,4 +1,4 @@
-[23_TONEMAP]
+[22_TONEMAP]
 vsdk/toolkit/tonemap/FerwerdaToneMap.cpp
 vsdk/toolkit/tonemap/FerwerdaToneMap.h
 vsdk/toolkit/tonemap/LightnessToneMap.cpp

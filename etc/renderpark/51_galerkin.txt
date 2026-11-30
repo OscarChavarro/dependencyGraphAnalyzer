@@ -70,3 +70,14 @@ vsdk/toolkit/galerkin/GalerkinElementVisibilityBuffer.h
 vsdk/toolkit/galerkin/processing/FormFactorWorkspace.cpp
 vsdk/toolkit/galerkin/processing/FormFactorWorkspace.h
 vsdk/toolkit/galerkin/processing/RefinementWorkspace.h
+vsdk/toolkit/galerkin/ColorRgbMath.h
+vsdk/toolkit/galerkin/processing/ClusterTransportPlan.h
+vsdk/toolkit/galerkin/processing/ScratchVisibilityWorkspace.cpp
+vsdk/toolkit/galerkin/processing/ScratchVisibilityWorkspace.h
+vsdk/toolkit/galerkin/processing/ElementSamples.h
+vsdk/toolkit/galerkin/GalerkinElementTable.cpp
+vsdk/toolkit/galerkin/GalerkinElementTable.h
+vsdk/toolkit/galerkin/GalerkinLinkListTable.cpp
+vsdk/toolkit/galerkin/GalerkinLinkListTable.h
+vsdk/toolkit/galerkin/GalerkinLinkTable.cpp
+vsdk/toolkit/galerkin/GalerkinLinkTable.h

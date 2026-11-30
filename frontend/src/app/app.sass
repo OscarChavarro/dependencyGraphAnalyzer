@@ -3,19 +3,37 @@
 
 .main-layout
   display: grid
-  grid-template-columns: 280px 1fr
+  grid-template-columns: 280px 6px minmax(0, 1fr)
   height: 100vh
   width: 100vw
   overflow: hidden
 
 .main-layout.main-layout-collapsed
-  grid-template-columns: 56px 1fr
+  grid-template-columns: 56px 0 minmax(0, 1fr)
+
+.side-panel-splitter
+  height: 100vh
+  background: #d9e2ec
+  border-right: 1px solid #c9d2dc
+  cursor: col-resize
+  touch-action: none
+  user-select: none
+  transition: background-color 120ms ease
+
+.side-panel-splitter:hover,
+.side-panel-splitter:focus-visible
+  background: #9fb3c8
+  outline: none
+
+.side-panel-splitter.side-panel-splitter-hidden
+  visibility: hidden
+  pointer-events: none
 
 .left-panel
   height: 100vh
+  min-width: 0
   padding: 0.9rem
   background: #f4f6f8
-  border-right: 1px solid #c9d2dc
   display: flex
   flex-direction: column
   gap: 0.55rem
@@ -23,6 +41,7 @@
 
 .left-panel.left-panel-collapsed
   padding: 0.45rem 0.35rem
+  border-right: 1px solid #c9d2dc
 
 .panel-controls-row
   display: flex

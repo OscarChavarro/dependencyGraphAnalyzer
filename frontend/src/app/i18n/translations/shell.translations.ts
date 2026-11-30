@@ -157,6 +157,14 @@ export const SHELL_TRANSLATIONS = {
     en: 'Workspace area',
     es: 'Area de trabajo'
   },
+  SIDE_PANEL_SPLITTER_ARIA: {
+    en: 'Resize side panel',
+    es: 'Redimensionar panel lateral'
+  },
+  SIDE_PANEL_SPLITTER_TITLE: {
+    en: 'Drag to resize the panel (double click restores the default width)',
+    es: 'Arrastre para redimensionar el panel (doble clic restaura el ancho por defecto)'
+  },
   LANGUAGE_SELECTOR_ARIA: {
     en: 'Language selector',
     es: 'Selector de idioma'

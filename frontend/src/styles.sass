@@ -7,3 +7,9 @@ body
 
 *
   box-sizing: border-box
+
+// Set by SidePanelSplitterInteractionTechnique while the panel splitter is dragged.
+body.side-panel-splitter-dragging,
+body.side-panel-splitter-dragging *
+  cursor: col-resize !important
+  user-select: none !important

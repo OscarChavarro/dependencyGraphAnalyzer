@@ -14,3 +14,9 @@ cctype
 cstdint
 ctime
 stdlib.h
+cfloat
+cxxabi.h
+fenv.h
+type_traits
+typeinfo
+strings.h

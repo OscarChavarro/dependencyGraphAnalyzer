@@ -10,7 +10,7 @@ vsdk/toolkit/raycasting/stochasticRaytracing/Ccr.h
 vsdk/toolkit/raycasting/stochasticRaytracing/Coefficientsgalerkin.cpp
 vsdk/toolkit/raycasting/stochasticRaytracing/Coefficientsmcrad.h
 vsdk/toolkit/raycasting/stochasticRaytracing/ElementHierarchyState.h
-vsdk/toolkit/raycasting/stochasticRaytracing/GalerkinBasis.h
+vsdk/toolkit/raycasting/stochasticRaytracing/StochasticRadiosityBasis.h
 vsdk/toolkit/raycasting/stochasticRaytracing/Hierarchy.cpp
 vsdk/toolkit/raycasting/stochasticRaytracing/Hierarchy.h
 vsdk/toolkit/raycasting/stochasticRaytracing/HierarchyClusteringMode.h

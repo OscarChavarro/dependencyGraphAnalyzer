@@ -59,3 +59,13 @@ java/util/concurrent/atomic/AtomicLong.h
 java/util/concurrent/locks/Condition.h
 java/util/concurrent/locks/ReentrantLock.h
 java/util/function/_LambdaHolder.h
+java/lang/IllegalStateException.h
+java/lang/IndexOutOfBoundsException.h
+java/util/ArrayDeque.h
+java/util/ArrayDeque.txx
+java/util/Collections.h
+java/util/Collections.txx
+java/util/TreeSet.h
+java/util/TreeSet.txx
+java/io/BufferedOutputStream.cpp
+java/io/BufferedOutputStream.h
