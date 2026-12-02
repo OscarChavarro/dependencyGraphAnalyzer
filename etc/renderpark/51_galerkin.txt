@@ -81,3 +81,5 @@ vsdk/toolkit/galerkin/GalerkinLinkListTable.cpp
 vsdk/toolkit/galerkin/GalerkinLinkListTable.h
 vsdk/toolkit/galerkin/GalerkinLinkTable.cpp
 vsdk/toolkit/galerkin/GalerkinLinkTable.h
+vsdk/toolkit/galerkin/GalerkinHierarchyView.cpp
+vsdk/toolkit/galerkin/GalerkinHierarchyView.h

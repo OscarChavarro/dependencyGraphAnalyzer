@@ -1,0 +1,17 @@
+[123_DOOM_MAP_TYPES]
+doom/media/DegenMobj.h
+doom/model/DoomData.h
+doom/model/Line.h
+doom/model/MapThing.h
+doom/model/Mobj.h
+doom/model/Sector.h
+doom/model/Seg.h
+doom/model/Side.h
+doom/model/SubSector.h
+doom/render/DrawSeg.h
+doom/render/RenderDefs.h
+doom/render/VisPlane.h
+doom/render/VisSprite.h
+doom/things/MobjsDefs.h
+doom/model/BspNode.h
+doom/model/LevelVertex.h

@@ -12,3 +12,12 @@ vsdk.toolkit.environment.geometry.surface.Surface
 vsdk.toolkit.environment.geometry.surface.TriangleMesh
 vsdk.toolkit.environment.geometry.surface.TriangleMeshGroup
 vsdk.toolkit.environment.geometry.surface.TriangleStripMesh
+vsdk.toolkit.environment.geometry.surface.BezierPatchSubdivision
+vsdk.toolkit.environment.geometry.surface.SubdividedBezierPatch
+vsdk.toolkit.environment.geometry.surface.SubdividedBezierPatch.HitList
+vsdk.toolkit.environment.geometry.surface.SubdividedBezierPatchNode
+vsdk.toolkit.environment.geometry.surface.TriangleMeshGroupClosestHit
+vsdk.toolkit.environment.geometry.surface._ParametricBiCubicPatchIntersector
+vsdk.toolkit.environment.geometry.surface._ParametricBiCubicPatchIntersector.PatchHit
+vsdk.toolkit.environment.geometry.surface._ParametricBiCubicPatchIntersector.PatchNode
+vsdk.toolkit.animation.Md2AnimationListener

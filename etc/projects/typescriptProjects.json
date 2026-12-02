@@ -7,5 +7,15 @@
       "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/typescript/base/src/main/",
       "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/typescript/testsuite/ApplicationCases/RenderparkApplication/src/main"
     ]
+  },
+  {
+    "id": "vitralTypescript",
+    "name": "Vitral TypeScript",
+    "groupsDefinitionFolder": "etc/vitralTypescript",
+    "inputFolders": [
+      "/home/jedilink/VITRAL/vitral/typescript/base/src/main/",
+      "/home/jedilink/VITRAL/vitral/typescript/fs/src/main/",
+      "/home/jedilink/VITRAL/vitral/typescript/webgl/src/main/"
+    ]
   }
 ]

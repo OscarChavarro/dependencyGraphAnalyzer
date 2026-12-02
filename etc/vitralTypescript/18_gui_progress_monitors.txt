@@ -1,0 +1,9 @@
+[18_GUI_PROGRESS_MONITORS]
+vsdk/toolkit/gui/feedback/ProgressMonitor.ts
+vsdk/toolkit/gui/feedback/ProgressMonitorConsole.ts
+vsdk/toolkit/gui/feedback/ProgressMonitorConsoleLongFormat.ts
+vsdk/toolkit/gui/feedback/ProgressMonitorInRam.ts
+vsdk/toolkit/gui/feedback/parallel/ParallelProgressMonitorCommand.ts
+vsdk/toolkit/gui/feedback/parallel/ParallelProgressMonitorConsumer.ts
+vsdk/toolkit/gui/feedback/parallel/ParallelProgressMonitorEvent.ts
+vsdk/toolkit/gui/feedback/parallel/ParallelProgressMonitorProducer.ts

@@ -1,0 +1,4 @@
+[35_IO_XML]
+vsdk/toolkit/io/xml/XmlImporter.ts
+vsdk/toolkit/io/xml/XmlNode.ts
+vsdk/toolkit/io/xml/XmlNodeParam.ts

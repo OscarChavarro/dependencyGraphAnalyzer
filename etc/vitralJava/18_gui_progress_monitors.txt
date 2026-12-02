@@ -3,3 +3,7 @@ vsdk.toolkit.gui.feedback.ProgressMonitor
 vsdk.toolkit.gui.feedback.ProgressMonitorConsole
 vsdk.toolkit.gui.feedback.ProgressMonitorConsoleLongFormat
 vsdk.toolkit.gui.feedback.ProgressMonitorInRam
+vsdk.toolkit.gui.feedback.parallel.ParallelProgressMonitorCommand
+vsdk.toolkit.gui.feedback.parallel.ParallelProgressMonitorConsumer
+vsdk.toolkit.gui.feedback.parallel.ParallelProgressMonitorEvent
+vsdk.toolkit.gui.feedback.parallel.ParallelProgressMonitorProducer

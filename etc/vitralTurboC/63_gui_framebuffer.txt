@@ -1,0 +1,15 @@
+[63_GUI_FRAMEBUFFER]
+vsdk/toolkit/gui/framebuffer/Framebuffer.cpp
+vsdk/toolkit/gui/framebuffer/Framebuffer.h
+vsdk/toolkit/gui/framebuffer/FramebufferEvent.h
+vsdk/toolkit/gui/framebuffer/FramebufferInput.h
+vsdk/toolkit/gui/framebuffer/FramebufferMenuBar.cpp
+vsdk/toolkit/gui/framebuffer/FramebufferMenuBar.h
+vsdk/toolkit/gui/framebuffer/FramebufferMenuReader.cpp
+vsdk/toolkit/gui/framebuffer/FramebufferMenuReader.h
+vsdk/toolkit/gui/framebuffer/FramebufferPainter.cpp
+vsdk/toolkit/gui/framebuffer/FramebufferPainter.h
+vsdk/toolkit/gui/framebuffer/FramebufferSnapshot.cpp
+vsdk/toolkit/gui/framebuffer/FramebufferSnapshot.h
+vsdk/toolkit/gui/framebuffer/FramebufferTheme.cpp
+vsdk/toolkit/gui/framebuffer/FramebufferTheme.h

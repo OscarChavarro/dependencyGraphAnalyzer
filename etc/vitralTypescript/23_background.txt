@@ -1,0 +1,5 @@
+[23_BACKGROUND]
+vsdk/toolkit/environment/background/Background.ts
+vsdk/toolkit/environment/background/CubemapBackground.ts
+vsdk/toolkit/environment/background/FixedBackground.ts
+vsdk/toolkit/environment/background/SimpleBackground.ts

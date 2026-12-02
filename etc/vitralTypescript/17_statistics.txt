@@ -1,0 +1,8 @@
+[17_STATISTICS]
+vsdk/toolkit/common/statistics/GeometryStatistics.ts
+vsdk/toolkit/common/statistics/PolyhedralBoundedSolidStatistics.ts
+vsdk/toolkit/common/statistics/RaytraceCounters.ts
+vsdk/toolkit/common/statistics/RaytraceStatistics.ts
+vsdk/toolkit/common/statistics/RenderRayStatistics.ts
+vsdk/toolkit/common/statistics/RenderingStatistics.ts
+vsdk/toolkit/common/statistics/SolidTextureStatistics.ts

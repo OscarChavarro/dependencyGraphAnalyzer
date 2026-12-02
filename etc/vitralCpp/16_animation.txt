@@ -1,0 +1,5 @@
+[16_ANIMATION]
+vsdk/toolkit/animation/AnimationEvent.h
+vsdk/toolkit/animation/AnimationEventGenerator.cpp
+vsdk/toolkit/animation/AnimationEventGenerator.h
+vsdk/toolkit/animation/AnimationListener.h

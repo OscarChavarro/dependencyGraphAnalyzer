@@ -4,6 +4,8 @@ vsdk/toolkit/skin/Compound.h
 vsdk/toolkit/skin/GeometryClassId.h
 vsdk/toolkit/skin/MeshSurface.cpp
 vsdk/toolkit/skin/MeshSurface.h
+vsdk/toolkit/skin/MeshSurfaceVisitor.cpp
+vsdk/toolkit/skin/MeshSurfaceVisitor.h
 vsdk/toolkit/skin/RpkGeometry.cpp
 vsdk/toolkit/skin/RpkGeometry.h
 vsdk/toolkit/skin/PatchSet.cpp

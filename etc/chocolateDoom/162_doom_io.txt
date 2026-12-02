@@ -1,0 +1,9 @@
+[162_DOOM_IO]
+doom/io/StartupFiles.cpp
+doom/io/StartupFiles.h
+doom/io/map/MapPersistence.cpp
+doom/io/map/MapPersistence.h
+doom/io/demo/DemoPersistence.cpp
+doom/io/demo/DemoPersistence.h
+doom/io/StatsPersistence.cpp
+doom/io/StatsPersistence.h

@@ -7,3 +7,7 @@ vsdk/toolkit/common/statistics/GeometryStatistics.h
 vsdk/toolkit/common/statistics/PolyhedralBoundedSolidStatistics.cpp
 vsdk/toolkit/common/statistics/PolyhedralBoundedSolidStatistics.h
 vsdk/toolkit/common/statistics/SolidTextureStatistics.cpp
+vsdk/toolkit/common/statistics/RaytraceCounters.cpp
+vsdk/toolkit/common/statistics/RaytraceCounters.h
+vsdk/toolkit/common/statistics/RenderRayStatistics.cpp
+vsdk/toolkit/common/statistics/RenderRayStatistics.h

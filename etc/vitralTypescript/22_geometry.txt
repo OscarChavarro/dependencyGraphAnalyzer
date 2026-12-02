@@ -1,0 +1,2 @@
+[22_GEOMETRY]
+vsdk/toolkit/environment/geometry/Geometry.ts

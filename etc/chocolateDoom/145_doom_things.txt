@@ -1,0 +1,5 @@
+[145_DOOM_THINGS]
+doom/things/Interaction.cpp
+doom/things/MapThingSpawner.cpp
+doom/things/MobjLifecycle.cpp
+doom/things/Teleport.cpp

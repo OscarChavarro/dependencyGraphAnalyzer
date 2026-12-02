@@ -4,3 +4,13 @@ vsdk.toolkit.environment.material.MicroFacetedMaterial.MicrofacetConfig
 vsdk.toolkit.environment.material.RendererConfiguration
 vsdk.toolkit.environment.material.ShadingType
 vsdk.toolkit.environment.material.SimpleMaterial
+vsdk.toolkit.environment.geometry.boundingVolumeHierarchy.TriangleMeshAccelerationMethod
+vsdk.toolkit.environment.material.Material
+vsdk.toolkit.environment.material.PhongLobe
+vsdk.toolkit.environment.material.PhongMaterial
+vsdk.toolkit.environment.material.PhongMaterial.SampledPart
+vsdk.toolkit.environment.material.ScatteringArithmetic
+vsdk.toolkit.environment.material.ScatteringComponent
+vsdk.toolkit.environment.material.ScatteringFrame
+vsdk.toolkit.environment.material.SurfaceShadingPoint
+vsdk.toolkit.environment.material.Texture

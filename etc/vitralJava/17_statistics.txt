@@ -2,3 +2,7 @@
 vsdk.toolkit.common.statistics.PolyhedralBoundedSolidStatistics
 vsdk.toolkit.common.statistics.RaytraceStatistics
 vsdk.toolkit.common.statistics.RenderingStatistics
+vsdk.toolkit.common.statistics.GeometryStatistics
+vsdk.toolkit.common.statistics.RaytraceCounters
+vsdk.toolkit.common.statistics.RenderRayStatistics
+vsdk.toolkit.common.statistics.SolidTextureStatistics

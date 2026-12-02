@@ -1,0 +1,16 @@
+[14_TONE_MAPPING]
+vsdk/toolkit/common/color/toneMapping/FerwerdaToneMap.cpp
+vsdk/toolkit/common/color/toneMapping/FerwerdaToneMap.h
+vsdk/toolkit/common/color/toneMapping/LightnessToneMap.cpp
+vsdk/toolkit/common/color/toneMapping/LightnessToneMap.h
+vsdk/toolkit/common/color/toneMapping/RevisedTumblinRushmeierToneMap.cpp
+vsdk/toolkit/common/color/toneMapping/RevisedTumblinRushmeierToneMap.h
+vsdk/toolkit/common/color/toneMapping/ToneMap.cpp
+vsdk/toolkit/common/color/toneMapping/ToneMap.h
+vsdk/toolkit/common/color/toneMapping/ToneMapAdaptationMethod.h
+vsdk/toolkit/common/color/toneMapping/ToneMappingContext.cpp
+vsdk/toolkit/common/color/toneMapping/ToneMappingContext.h
+vsdk/toolkit/common/color/toneMapping/TumblinRushmeierToneMap.cpp
+vsdk/toolkit/common/color/toneMapping/TumblinRushmeierToneMap.h
+vsdk/toolkit/common/color/toneMapping/WardToneMap.cpp
+vsdk/toolkit/common/color/toneMapping/WardToneMap.h

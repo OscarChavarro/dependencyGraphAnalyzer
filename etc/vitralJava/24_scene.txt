@@ -3,3 +3,9 @@ vsdk.toolkit.environment.scene.SimpleBody
 vsdk.toolkit.environment.scene.SimpleBodyGroup
 vsdk.toolkit.environment.scene.SimpleScene
 vsdk.toolkit.environment.scene.SimpleSceneSnapshot
+vsdk.toolkit.environment.scene.AffinePlacement
+vsdk.toolkit.environment.scene.AffinePlacementStatus
+vsdk.toolkit.environment.scene.AffineToleranceMap
+vsdk.toolkit.environment.scene.InstanceRayCrossingBuffer
+vsdk.toolkit.environment.scene.SceneSolid
+vsdk.toolkit.environment.scene.SimpleBody.QueryPlacementStatus

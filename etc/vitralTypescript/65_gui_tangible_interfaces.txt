@@ -1,0 +1,6 @@
+[65_GUI_TANGIBLE_INTERFACES]
+vsdk/toolkit/gui/tangibleInterfaces/TangibleInterfaceEvent.ts
+vsdk/toolkit/gui/tangibleInterfaces/TangibleInterfaceEvent2InfinitePlaneGizmoMapper.ts
+vsdk/toolkit/gui/tangibleInterfaces/TangibleInterfaceEvent2RayGizmoMapper.ts
+vsdk/toolkit/gui/tangibleInterfaces/TangibleInterfaceListener.ts
+vsdk/toolkit/gui/tangibleInterfaces/TangibleInterfaceNetworkClient.ts

@@ -1,0 +1,9 @@
+[20_PROCESSING]
+vsdk/toolkit/processing/ComputationalGeometry.cpp
+vsdk/toolkit/processing/ComputationalGeometry.h
+vsdk/toolkit/processing/Containment.h
+vsdk/toolkit/processing/ImageProcessing.cpp
+vsdk/toolkit/processing/ImageProcessing.h
+vsdk/toolkit/processing/ProcessingElement.h
+vsdk/toolkit/processing/StopWatch.cpp
+vsdk/toolkit/processing/StopWatch.h

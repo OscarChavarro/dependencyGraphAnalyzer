@@ -1,0 +1,10 @@
+[24_SCENE]
+vsdk/toolkit/environment/scene/AffinePlacement.ts
+vsdk/toolkit/environment/scene/AffinePlacementStatus.ts
+vsdk/toolkit/environment/scene/AffineToleranceMap.ts
+vsdk/toolkit/environment/scene/InstanceRayCrossingBuffer.ts
+vsdk/toolkit/environment/scene/SceneSolid.ts
+vsdk/toolkit/environment/scene/SimpleBody.ts
+vsdk/toolkit/environment/scene/SimpleBodyGroup.ts
+vsdk/toolkit/environment/scene/SimpleScene.ts
+vsdk/toolkit/environment/scene/SimpleSceneSnapshot.ts

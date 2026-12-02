@@ -1,0 +1,3 @@
+[23_CAMERA]
+vsdk/toolkit/environment/camera/Camera.ts
+vsdk/toolkit/environment/camera/CameraSnapshot.ts

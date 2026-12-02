@@ -1,0 +1,8 @@
+[12_SYMBOLIC_ALGEBRA]
+vsdk/toolkit/common/symbolicAlgebra/AlgebraicExpression.ts
+vsdk/toolkit/common/symbolicAlgebra/AlgebraicExpressionException.ts
+vsdk/toolkit/common/symbolicAlgebra/_AlgebraicExpressionBinaryOperatorNode.ts
+vsdk/toolkit/common/symbolicAlgebra/_AlgebraicExpressionConstantNode.ts
+vsdk/toolkit/common/symbolicAlgebra/_AlgebraicExpressionNode.ts
+vsdk/toolkit/common/symbolicAlgebra/_AlgebraicExpressionUnaryOperatorNode.ts
+vsdk/toolkit/common/symbolicAlgebra/_AlgebraicExpressionVariableNode.ts

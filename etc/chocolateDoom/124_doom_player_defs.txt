@@ -1,0 +1,11 @@
+[124_DOOM_PLAYER_DEFS]
+doom/player/Player.h
+doom/player/PlayerDefs.h
+doom/player/weapons/Items.cpp
+doom/player/weapons/Items.h
+doom/player/weapons/ItemsDefs.h
+doom/player/weapons/PlayerSpritesDefs.h
+doom/player/weapons/PspDef.h
+doom/player/weapons/WeaponInfo.h
+doom/ui/intermission/WbPlayerStruct.h
+doom/ui/intermission/WbStartStruct.h

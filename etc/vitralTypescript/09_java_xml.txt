@@ -1,0 +1,6 @@
+[09_JAVA_XML]
+org/w3c/dom/Document.ts
+org/w3c/dom/Element.ts
+org/w3c/dom/NamedNodeMap.ts
+org/w3c/dom/Node.ts
+org/w3c/dom/NodeList.ts

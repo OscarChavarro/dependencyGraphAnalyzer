@@ -1,0 +1,4 @@
+[16_ANIMATION]
+vsdk/toolkit/animation/AnimationEvent.ts
+vsdk/toolkit/animation/AnimationEventGenerator.ts
+vsdk/toolkit/animation/AnimationListener.ts

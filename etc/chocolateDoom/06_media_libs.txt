@@ -1,0 +1,6 @@
+[06_MEDIA_LIBS]
+fluidsynth.h
+png.h
+samplerate.h
+ft2build.h
+jpeglib.h

@@ -1,0 +1,17 @@
+[14_ENVIRONMENT]
+environment/geometry/BBox.cpp
+environment/geometry/BBox.h
+environment/geometry/BBoxDefs.h
+environment/map/RejectPad.cpp
+environment/map/RejectPad.h
+environment/map/RejectPadDefs.h
+environment/math/Fixed.cpp
+environment/math/Fixed.h
+environment/math/FixedDefs.h
+environment/math/Tables.cpp
+environment/math/Tables.h
+environment/math/TablesDefs.h
+environment/math/tables/finesine.h
+environment/math/tables/finetangent.h
+environment/math/tables/gammatable.h
+environment/math/tables/tantoangle.h

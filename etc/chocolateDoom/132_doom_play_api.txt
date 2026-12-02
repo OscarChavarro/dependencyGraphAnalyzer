@@ -1,0 +1,11 @@
+[132_DOOM_PLAY_API]
+doom/physics/MovementClipping.h
+doom/physics/SectorChange.h
+doom/player/weapons/WeaponStateMachine.h
+doom/projectiles/ImpactEffects.h
+doom/projectiles/MissileSpawner.h
+doom/things/Interaction.h
+doom/things/InteractionDefs.h
+doom/things/MapThingSpawner.h
+doom/things/MobjLifecycle.h
+doom/things/Teleport.h

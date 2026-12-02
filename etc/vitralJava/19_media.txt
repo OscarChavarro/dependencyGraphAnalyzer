@@ -19,3 +19,8 @@ vsdk.toolkit.media.ShapeDescriptor
 vsdk.toolkit.media.ZBuffer
 vsdk.toolkit.media.RGBAImageHDRUncompressed
 vsdk.toolkit.media.RGBAPixelHDR
+vsdk.toolkit.media.Calligraphic3DBuffer
+vsdk.toolkit.media.IndexedColorImageHDRUncompressed
+vsdk.toolkit.media.NormalMapTexture
+vsdk.toolkit.media.RGBAColorPalette
+vsdk.toolkit.media.RGBImageFloatUncompressed

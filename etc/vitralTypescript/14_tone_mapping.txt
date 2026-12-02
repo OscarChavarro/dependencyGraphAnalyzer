@@ -1,0 +1,9 @@
+[14_TONE_MAPPING]
+vsdk/toolkit/common/color/toneMapping/FerwerdaToneMap.ts
+vsdk/toolkit/common/color/toneMapping/LightnessToneMap.ts
+vsdk/toolkit/common/color/toneMapping/RevisedTumblinRushmeierToneMap.ts
+vsdk/toolkit/common/color/toneMapping/ToneMap.ts
+vsdk/toolkit/common/color/toneMapping/ToneMapAdaptationMethod.ts
+vsdk/toolkit/common/color/toneMapping/ToneMappingContext.ts
+vsdk/toolkit/common/color/toneMapping/TumblinRushmeierToneMap.ts
+vsdk/toolkit/common/color/toneMapping/WardToneMap.ts

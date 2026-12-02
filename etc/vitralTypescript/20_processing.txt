@@ -1,0 +1,11 @@
+[20_PROCESSING]
+vsdk/toolkit/processing/ComputationalGeometry.ts
+vsdk/toolkit/processing/Containment.ts
+vsdk/toolkit/processing/ImageProcessing.ts
+vsdk/toolkit/processing/LzwWrapper.ts
+vsdk/toolkit/processing/ProcessingElement.ts
+vsdk/toolkit/processing/SignalProcessing.ts
+vsdk/toolkit/processing/SolverPolynomialQuarticBairstow.ts
+vsdk/toolkit/processing/SpharmonicKitWrapper.ts
+vsdk/toolkit/processing/StopWatch.ts
+vsdk/toolkit/processing/_LzwNativeLibrary.ts

@@ -1,0 +1,3 @@
+[130_DOOM_DEVICES_DEFS]
+doom/devices/CheatCodes.cpp
+doom/devices/CheatCodes.h

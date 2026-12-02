@@ -1,0 +1,8 @@
+[144_DOOM_PLAYER]
+doom/player/PlayerControl.cpp
+doom/player/PlayerControl.h
+doom/player/PlayerSpawning.cpp
+doom/player/PlayerSpawning.h
+doom/player/weapons/SuperShotgunActions.cpp
+doom/player/weapons/SuperShotgunActions.h
+doom/player/weapons/WeaponStateMachine.cpp

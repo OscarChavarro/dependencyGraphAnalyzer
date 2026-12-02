@@ -1,0 +1,16 @@
+[120_DOOM_CORE_DEFS]
+doom/core/DoomDef.cpp
+doom/core/DoomDef.h
+doom/core/DoomMainDefs.h
+doom/core/DoomStrings.cpp
+doom/core/DoomStrings.h
+doom/core/DoomStringsDefs.h
+doom/core/English.h
+doom/core/GameDefs.h
+doom/core/GameversionsEntry.h
+doom/core/LevelSetupDefs.h
+doom/core/Randoms.h
+doom/core/RandomsDefs.h
+doom/core/StatDumperDefs.h
+doom/core/TickerDefs.h
+doom/core/WeaponOrderTableEntry.h

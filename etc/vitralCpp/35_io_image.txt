@@ -3,3 +3,5 @@ vsdk/toolkit/io/image/ImagePersistence.cpp
 vsdk/toolkit/io/image/ImagePersistence.h
 vsdk/toolkit/io/image/RGBColorPalettePersistence.cpp
 vsdk/toolkit/io/image/RGBColorPalettePersistence.h
+vsdk/toolkit/io/image/ImagePersistenceRgbe.cpp
+vsdk/toolkit/io/image/ImagePersistenceRgbe.h

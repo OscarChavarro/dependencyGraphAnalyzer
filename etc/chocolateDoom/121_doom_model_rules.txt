@@ -1,0 +1,3 @@
+[121_DOOM_MODEL_RULES]
+doom/model/GameRules.cpp
+doom/model/GameRules.h

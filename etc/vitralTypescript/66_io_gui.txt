@@ -1,0 +1,3 @@
+[66_IO_GUI]
+vsdk/toolkit/io/gui/DialogPersistence.ts
+vsdk/toolkit/io/gui/GuiPersistence.ts

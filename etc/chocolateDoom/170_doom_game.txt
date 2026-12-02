@@ -1,0 +1,7 @@
+[170_DOOM_GAME]
+doom/core/Game.cpp
+doom/core/LevelSetup.cpp
+doom/core/LevelTransitions.cpp
+doom/core/StatDumper.cpp
+doom/core/Ticker.cpp
+doom/core/GameSaveRequests.cpp

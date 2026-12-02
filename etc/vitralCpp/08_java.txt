@@ -113,3 +113,5 @@ java/util/function/_LambdaHolder.h
 java/util/regex/Matcher.h
 java/util/regex/Pattern.cpp
 java/util/regex/Pattern.h
+java/util/HashMapIterationOrder.h
+java/util/function/BooleanSupplier.h

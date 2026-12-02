@@ -1,0 +1,14 @@
+[158_DOOM_RENDER]
+doom/render/RenderBsp.cpp
+doom/render/RenderData.cpp
+doom/render/RenderDraw.cpp
+doom/render/RenderLightTables.cpp
+doom/render/RenderMain.cpp
+doom/render/RenderPlane.cpp
+doom/render/RenderSegs.cpp
+doom/render/RenderSky.cpp
+doom/render/RenderTextureData.cpp
+doom/render/RenderThings.cpp
+doom/render/RenderViewState.cpp
+doom/render/RenderViewport.cpp
+doom/render/Wipe.cpp

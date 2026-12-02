@@ -1,0 +1,6 @@
+[23_LIGHT]
+vsdk/toolkit/environment/light/AmbientLight.ts
+vsdk/toolkit/environment/light/DirectionalLight.ts
+vsdk/toolkit/environment/light/Light.ts
+vsdk/toolkit/environment/light/PointLight.ts
+vsdk/toolkit/environment/light/SpotLight.ts

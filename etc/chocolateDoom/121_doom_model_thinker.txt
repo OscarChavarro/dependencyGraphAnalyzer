@@ -1,0 +1,4 @@
+[121_DOOM_MODEL_THINKER]
+doom/model/ActionF.h
+doom/model/Thinker.h
+doom/model/ThinkerDefs.h

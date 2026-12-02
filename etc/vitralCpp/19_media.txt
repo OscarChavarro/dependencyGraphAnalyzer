@@ -42,3 +42,7 @@ vsdk/toolkit/media/RGBAImageHDRUncompressed.cpp
 vsdk/toolkit/media/RGBAImageHDRUncompressed.h
 vsdk/toolkit/media/RGBAPixelHDR.h
 vsdk/toolkit/media/NormalMapTexture.h
+vsdk/toolkit/media/Calligraphic3DBuffer.cpp
+vsdk/toolkit/media/Calligraphic3DBuffer.h
+vsdk/toolkit/media/RGBImageFloatUncompressed.cpp
+vsdk/toolkit/media/RGBImageFloatUncompressed.h

@@ -1,3 +1,7 @@
 [23_LIGHT]
 vsdk.toolkit.environment.light.Light
-vsdk.toolkit.environment.light.LightType
+vsdk.toolkit.environment.light.AmbientLight
+vsdk.toolkit.environment.light.DirectionalLight
+vsdk.toolkit.environment.light.Light.LightDirection
+vsdk.toolkit.environment.light.PointLight
+vsdk.toolkit.environment.light.SpotLight

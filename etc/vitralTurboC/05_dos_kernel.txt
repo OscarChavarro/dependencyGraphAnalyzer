@@ -1,0 +1,3 @@
+[05_DOS_KERNEL]
+svgalib/Protected286ModeRgbImage.h
+vitralLibC/format.h

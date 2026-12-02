@@ -32,3 +32,9 @@ vsdk/toolkit/gui/gizmo/TranslateGizmo.h
 vsdk/toolkit/gui/gizmo/TranslateGizmoInteractionTechnique.cpp
 vsdk/toolkit/gui/gizmo/TranslateGizmoInteractionTechnique.h
 vsdk/toolkit/gui/gizmo/TranslateGizmoLineSegment.h
+vsdk/toolkit/gui/gizmo/CameraControlGizmo.cpp
+vsdk/toolkit/gui/gizmo/CameraControlGizmo.h
+vsdk/toolkit/gui/gizmo/CameraControlGizmoAnimation.cpp
+vsdk/toolkit/gui/gizmo/CameraControlGizmoAnimation.h
+vsdk/toolkit/gui/gizmo/CameraControlGizmoInteractionTechnique.cpp
+vsdk/toolkit/gui/gizmo/CameraControlGizmoInteractionTechnique.h

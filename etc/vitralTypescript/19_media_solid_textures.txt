@@ -1,0 +1,10 @@
+[19_MEDIA_SOLID_TEXTURES]
+vsdk/toolkit/media/solidTexture/TextureUtils.ts
+vsdk/toolkit/media/solidTexture/from2d/ControlledRGBAImageHDRUncompressed.ts
+vsdk/toolkit/media/solidTexture/from2d/ImageTexture.ts
+vsdk/toolkit/media/solidTexture/from2d/ImageToSolidTextureInterpolationTypes.ts
+vsdk/toolkit/media/solidTexture/from2d/ImageToSolidTextureProjectionMethods.ts
+vsdk/toolkit/media/solidTexture/from2d/SolidTextureCoordinateMapper.ts
+vsdk/toolkit/media/solidTexture/procedural/BumpTextureFixture.ts
+vsdk/toolkit/media/solidTexture/procedural/ColorTextureFixture.ts
+vsdk/toolkit/media/solidTexture/procedural/ProceduralNoise.ts

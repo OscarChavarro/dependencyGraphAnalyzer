@@ -1,0 +1,12 @@
+[22_GEOMETRY_POLYGON_CLIPPER]
+vsdk/toolkit/environment/geometry/geometricProcessing/convexPolygonClipper/ConvexWindowClipper.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/convexPolygonClipper/HomogeneousHalfSpace.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/convexPolygonClipper/PolygonVertex.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/convexPolygonClipper/ScreenPolygon.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/genericPolygonClipper/PolygonTopologicalMerger.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/genericPolygonClipper/WeilerAthertonPolygonClipper.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/genericPolygonClipper/_CircularDoubleLinkedList.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/genericPolygonClipper/_DoubleLinkedListNode.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/genericPolygonClipper/_Polygon2DContourWA.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/genericPolygonClipper/_Polygon2DWA.ts
+vsdk/toolkit/environment/geometry/geometricProcessing/genericPolygonClipper/_VertexNode2D.ts

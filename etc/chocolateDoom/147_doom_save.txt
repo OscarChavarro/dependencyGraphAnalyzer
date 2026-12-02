@@ -1,0 +1,13 @@
+[147_DOOM_SAVE]
+doom/io/save/MobjArchive.cpp
+doom/io/save/MobjArchive.h
+doom/io/save/PlayerArchive.cpp
+doom/io/save/PlayerArchive.h
+doom/io/save/SaveGame.cpp
+doom/io/save/SaveGame.h
+doom/io/save/SaveGameStream.cpp
+doom/io/save/SaveGameStream.h
+doom/io/save/SaveSlotNames.cpp
+doom/io/save/SaveSlotNames.h
+doom/io/save/SpecialsArchive.cpp
+doom/io/save/SpecialsArchive.h

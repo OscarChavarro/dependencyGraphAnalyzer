@@ -1,0 +1,10 @@
+[13_MEMORY_MANAGEMENT]
+vsdk/toolkit/common/memoryManagement/ArrayAllocator.ts
+vsdk/toolkit/common/memoryManagement/HeapArrayAllocator.ts
+vsdk/toolkit/common/memoryManagement/MemoryPool.ts
+vsdk/toolkit/common/memoryManagement/SharedArrayAllocator.ts
+vsdk/toolkit/common/memoryManagement/SharedKindRegistry.ts
+vsdk/toolkit/common/memoryManagement/SharedRegion.ts
+vsdk/toolkit/common/memoryManagement/SharedStringTable.ts
+vsdk/toolkit/common/memoryManagement/SharedTable.ts
+vsdk/toolkit/common/memoryManagement/SharedTableHandles.ts

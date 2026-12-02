@@ -1,0 +1,6 @@
+[26_PROCESSING_GEOMETRY]
+vsdk.toolkit.environment.geometry.geometricProcessing.GeometryCalligraphicExporter
+vsdk.toolkit.processing.BezierPatchTessellator
+vsdk.toolkit.processing.CurveModeler
+vsdk.toolkit.processing.SolidBoundaryTessellationReport
+vsdk.toolkit.processing.SolidBoundaryTessellator

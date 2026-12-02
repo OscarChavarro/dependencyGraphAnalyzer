@@ -1,0 +1,15 @@
+[21_MATERIAL]
+vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/TriangleMeshAccelerationMethod.ts
+vsdk/toolkit/environment/material/Material.ts
+vsdk/toolkit/environment/material/MicroFacetedMaterial.ts
+vsdk/toolkit/environment/material/MicrofacetCsvLoader.ts
+vsdk/toolkit/environment/material/PhongLobe.ts
+vsdk/toolkit/environment/material/PhongMaterial.ts
+vsdk/toolkit/environment/material/RendererConfiguration.ts
+vsdk/toolkit/environment/material/ScatteringArithmetic.ts
+vsdk/toolkit/environment/material/ScatteringComponent.ts
+vsdk/toolkit/environment/material/ScatteringFrame.ts
+vsdk/toolkit/environment/material/ShadingType.ts
+vsdk/toolkit/environment/material/SimpleMaterial.ts
+vsdk/toolkit/environment/material/SurfaceShadingPoint.ts
+vsdk/toolkit/environment/material/Texture.ts

@@ -1,0 +1,10 @@
+[35_RENDER]
+render/raster/BlockDrawer.cpp
+render/raster/BlockDrawer.h
+render/raster/DiskIconRenderer.cpp
+render/raster/DiskIconRenderer.h
+render/raster/MouseSpeedBox.cpp
+render/raster/MouseSpeedBox.h
+render/raster/PatchBlend.h
+render/raster/PatchDrawer.cpp
+render/raster/PatchDrawer.h

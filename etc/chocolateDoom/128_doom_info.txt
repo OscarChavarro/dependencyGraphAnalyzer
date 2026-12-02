@@ -1,0 +1,13 @@
+[128_DOOM_INFO]
+doom/model/info/Info.cpp
+doom/model/info/Info.h
+doom/model/info/InfoAmmoWeaponTypes.cpp
+doom/model/info/InfoDecorationTypes.cpp
+doom/model/info/InfoEffectTypes.cpp
+doom/model/info/InfoMapControlTypes.cpp
+doom/model/info/InfoMonsterTypes.cpp
+doom/model/info/InfoPlayerTypes.cpp
+doom/model/info/InfoPowerupTypes.cpp
+doom/model/info/InfoProjectileTypes.cpp
+doom/model/info/InfoSceneryTypes1.cpp
+doom/model/info/InfoSceneryTypes2.cpp

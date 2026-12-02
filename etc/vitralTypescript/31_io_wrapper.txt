@@ -1,0 +1,12 @@
+[31_IO_WRAPPER]
+vsdk/toolkit/io/FileLocator.ts
+vsdk/toolkit/io/PersistenceElement.ts
+vsdk/toolkit/io/XmlException.ts
+vsdk/toolkit/io/metadata/ShapeDescriptorPersistence.ts
+vsdk/toolkit/io/wrapper/FileUncompressWrapper.ts
+vsdk/toolkit/io/wrapper/Matrix2x2Printer.ts
+vsdk/toolkit/io/wrapper/PipeInputStream.ts
+vsdk/toolkit/io/wrapper/PipeOutputStream.ts
+vsdk/toolkit/io/wrapper/StreamOpenMode.ts
+vsdk/toolkit/io/wrapper/Vector3DPrinter.ts
+vsdk/toolkit/io/wrapper/_PipeProcess.ts

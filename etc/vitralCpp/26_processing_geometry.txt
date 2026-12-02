@@ -7,3 +7,5 @@ vsdk/toolkit/processing/SolidBoundaryTessellationReport.cpp
 vsdk/toolkit/processing/SolidBoundaryTessellationReport.h
 vsdk/toolkit/processing/SolidBoundaryTessellator.cpp
 vsdk/toolkit/processing/SolidBoundaryTessellator.h
+vsdk/toolkit/environment/geometry/geometricProcessing/GeometryCalligraphicExporter.cpp
+vsdk/toolkit/environment/geometry/geometricProcessing/GeometryCalligraphicExporter.h

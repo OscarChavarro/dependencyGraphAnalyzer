@@ -45,5 +45,24 @@
         "/home/jedilink/VITRAL/vitral/cpp/base/src/main/",
         "/home/jedilink/VITRAL/vitral/cpp/opengl4/src/main/"
     ]
+  },
+  {
+      "id": "chocolateDoom",
+      "name": "Chocolate Doom (C++-11)",
+      "groupsDefinitionFolder": "./etc/chocolateDoom",
+      "inputFolders": [
+          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/base/src/main/",
+          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/idBase/src/main/",
+          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/games/src/main/"
+      ]
+  },
+  {
+    "id": "vitralTurboC",
+    "name": "Vitral (TurboC)",
+    "groupsDefinitionFolder": "./etc/vitralTurboC",
+    "inputFolders": [
+        "/home/jedilink/VITRAL/vitral/turboc/base/src/main/",
+        "/home/jedilink/VITRAL/vitral/turboc/opengl1/src/main/"
+    ]
   }
 ]

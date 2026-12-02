@@ -1,0 +1,8 @@
+[64_GUI_VIEWPORT]
+vsdk.toolkit.gui.viewport.Viewport
+vsdk.toolkit.gui.viewport.ViewportElementScaler
+vsdk.toolkit.gui.viewport.ViewportInteractionTechniques
+vsdk.toolkit.gui.viewport.ViewportSet
+vsdk.toolkit.gui.viewport.ViewportSetCommands
+vsdk.toolkit.gui.viewport.ViewportSetInteractionListener
+vsdk.toolkit.gui.viewport.ViewportSetInteractionTechniques

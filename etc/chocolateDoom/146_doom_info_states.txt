@@ -1,0 +1,9 @@
+[146_DOOM_INFO_STATES]
+doom/model/info/InfoDecorationStates.cpp
+doom/model/info/InfoEffectStates.cpp
+doom/model/info/InfoItemStates.cpp
+doom/model/info/InfoMiscStates.cpp
+doom/model/info/InfoMonsterStates.cpp
+doom/model/info/InfoPlayerStates.cpp
+doom/model/info/InfoProjectileStates.cpp
+doom/model/info/InfoWeaponStates.cpp

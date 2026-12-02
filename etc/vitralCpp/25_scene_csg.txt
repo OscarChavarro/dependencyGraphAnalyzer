@@ -82,3 +82,4 @@ vsdk/toolkit/environment/scene/csg/CsgTree.cpp
 vsdk/toolkit/environment/scene/csg/CsgTree.h
 vsdk/toolkit/environment/scene/csg/CsgVersionStamp.cpp
 vsdk/toolkit/environment/scene/csg/CsgVersionStamp.h
+vsdk/toolkit/environment/scene/csg/CsgMembershipTest.h

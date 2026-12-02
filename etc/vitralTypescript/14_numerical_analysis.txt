@@ -1,0 +1,8 @@
+[14_NUMERICAL_ANALYSIS]
+vsdk/toolkit/common/numerics/FloatingInterval.ts
+vsdk/toolkit/numericalAnalysis/lookUpTables/LookUpTableChecksum16.ts
+vsdk/toolkit/numericalAnalysis/lookUpTables/LookUpTableSine.ts
+vsdk/toolkit/numericalAnalysis/polynomial/CubicSolver.ts
+vsdk/toolkit/numericalAnalysis/polynomial/PolynomialSolver.ts
+vsdk/toolkit/numericalAnalysis/polynomial/QuadraticSolver.ts
+vsdk/toolkit/numericalAnalysis/polynomial/QuarticSolver.ts

@@ -1,0 +1,5 @@
+[174_DOOM_MAIN]
+doom/core/DoomMain.cpp
+doom/core/FrameLoop.cpp
+doom/core/GameVersion.cpp
+doom/core/ImageLoading.cpp

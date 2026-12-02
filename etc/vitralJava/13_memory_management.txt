@@ -1,1 +1,4 @@
 [13_MEMORY_MANAGEMENT]
+vsdk.toolkit.common.memoryManagement.ArrayAllocator
+vsdk.toolkit.common.memoryManagement.HeapArrayAllocator
+vsdk.toolkit.common.memoryManagement.MemoryPool

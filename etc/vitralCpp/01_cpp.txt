@@ -26,3 +26,5 @@ string.h
 strings.h
 typeinfo
 vector
+algorithm
+type_traits

@@ -1,3 +1,5 @@
 [36_IO_VRML]
 vsdk/toolkit/io/wrl/VrmlWriter.cpp
 vsdk/toolkit/io/wrl/VrmlWriter.h
+vsdk/toolkit/io/wrl/VrmlFaceSet.cpp
+vsdk/toolkit/io/wrl/VrmlFaceSet.h
