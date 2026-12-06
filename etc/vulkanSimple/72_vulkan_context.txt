@@ -1,0 +1,14 @@
+[72_VULKAN_CONTEXT]
+vsdk/toolkit/render/vulkan14/context/VulkanCompatibleDeviceCandidate.h
+vsdk/toolkit/render/vulkan14/context/VulkanContext.cpp
+vsdk/toolkit/render/vulkan14/context/VulkanContext.h
+vsdk/toolkit/render/vulkan14/context/VulkanContextCreateInfo.cpp
+vsdk/toolkit/render/vulkan14/context/VulkanContextCreateInfo.h
+vsdk/toolkit/render/vulkan14/context/VulkanContextCreateInfoEntry.h
+vsdk/toolkit/render/vulkan14/context/VulkanContextPhysicalDeviceInfo.h
+vsdk/toolkit/render/vulkan14/context/VulkanContextQueryHelper.cpp
+vsdk/toolkit/render/vulkan14/context/VulkanContextQueryHelper.h
+vsdk/toolkit/render/vulkan14/context/VulkanContextQueue.h
+vsdk/toolkit/render/vulkan14/context/VulkanContextQueueScore.h
+vsdk/toolkit/render/vulkan14/context/VulkanPortabilitySubset.cpp
+vsdk/toolkit/render/vulkan14/context/VulkanPortabilitySubset.h

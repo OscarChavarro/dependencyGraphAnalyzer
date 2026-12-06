@@ -4,3 +4,12 @@ pthread.h
 unistd.h
 dirent.h
 limits
+arpa/inet.h
+fcntl.h
+netdb.h
+netinet/in.h
+poll.h
+regex.h
+sys/socket.h
+sys/types.h
+sys/wait.h

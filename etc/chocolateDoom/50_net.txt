@@ -56,7 +56,6 @@ net/session/NetCommon.cpp
 net/session/NetCommon.h
 net/session/NetCommonDefs.h
 net/session/NetConnection.h
-net/transport/AddrPair.h
 net/transport/NetAddr.h
 net/transport/NetContext.h
 net/transport/NetIo.cpp
@@ -66,7 +65,10 @@ net/transport/NetLoop.cpp
 net/transport/NetLoop.h
 net/transport/NetLoopDefs.h
 net/transport/NetModule.h
-net/transport/NetSdl.cpp
-net/transport/NetSdl.h
-net/transport/NetSdlDefs.h
+net/transport/NetUdp.cpp
+net/transport/NetUdp.h
 net/transport/PacketQueue.h
+net/transport/UdpAddress.h
+net/transport/UdpDatagram.h
+net/transport/UdpReceiver.cpp
+net/transport/UdpReceiver.h

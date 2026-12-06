@@ -44,6 +44,7 @@ export interface SvgPrimitive {
   fontFamily?: string;
   textAnchor?: CanvasTextAlign;
   nodeName?: string;
+  edgeKey?: string;
 }
 
 export interface InteractiveEllipse {
@@ -52,6 +53,21 @@ export interface InteractiveEllipse {
   cy: number;
   rx: number;
   ry: number;
+}
+
+/** An edge of the SVG that can be hovered, selected and right-clicked. */
+export interface InteractiveEdge {
+  /** Graphviz title of the edge (`source->target`), stable across reloads of the same graph. */
+  edgeKey: string;
+  sourceNodeName: string;
+  targetNodeName: string;
+}
+
+interface EdgeHitShape {
+  edge: InteractiveEdge;
+  bbox: BBoxRect;
+  paths: Path2D[];
+  polygons: number[][];
 }
 
 interface SimpleTransform {
@@ -70,6 +86,9 @@ export class Html5CanvasGraphRenderer {
   private sceneBounds: BBoxRect | null = null;
   private hoveredNodeName: string | null = null;
   private selectedNodeNames = new Set<string>();
+  private edgeHitShapes: EdgeHitShape[] = [];
+  private hoveredEdgeKey: string | null = null;
+  private selectedEdgeKeys = new Set<string>();
   private nodeFillColorOverrides = new Map<string, string>();
   private cameraScale = 1;
   private cameraOffsetX = 0;
@@ -80,6 +99,9 @@ export class Html5CanvasGraphRenderer {
   private readonly zoomOutFactor = 0.89;
   private readonly minZoomOutDamping = 0.15;
   private readonly minVisibleSceneAreaRatio = 0.05;
+  private readonly hideEdgesBelowScale = 0.12;
+  /** Distance, in CSS pixels, at which the pointer still picks an edge. */
+  private readonly edgePickTolerancePx = 5;
   private readonly renderListeners = new Set<() => void>();
 
   public attach(canvas: HTMLCanvasElement): boolean {
@@ -162,6 +184,54 @@ export class Html5CanvasGraphRenderer {
     return null;
   }
 
+  public pickEdgeFromEvent(event: MouseEvent): InteractiveEdge | null {
+    if (!this.context || this.cameraScale < this.hideEdgesBelowScale) {
+      return null;
+    }
+    const point = this.canvasPointFromEvent(event);
+    const world = this.screenToWorld(point.x, point.y);
+    const toleranceCanvas = this.canvasDeltaFromCss(this.edgePickTolerancePx, 0).x;
+    const toleranceWorld = toleranceCanvas / this.cameraScale;
+
+    this.context.save();
+    this.context.setTransform(1, 0, 0, 1, 0, 0);
+    this.context.lineWidth = toleranceWorld * 2;
+    try {
+      for (let index = this.edgeHitShapes.length - 1; index >= 0; index -= 1) {
+        const shape = this.edgeHitShapes[index];
+        if (!this.isInsideBBox(this.expandBBox(shape.bbox, toleranceWorld), world.x, world.y)) {
+          continue;
+        }
+        if (shape.polygons.some((points) => this.isInsidePolygon(points, world.x, world.y))) {
+          return shape.edge;
+        }
+        if (shape.paths.some((path) => this.context?.isPointInStroke(path, world.x, world.y))) {
+          return shape.edge;
+        }
+      }
+    } finally {
+      this.context.restore();
+    }
+    return null;
+  }
+
+  public getInteractiveEdges(): InteractiveEdge[] {
+    return this.edgeHitShapes.map((shape) => shape.edge);
+  }
+
+  public setHoveredEdge(edgeKey: string | null): void {
+    if (this.hoveredEdgeKey === edgeKey) {
+      return;
+    }
+    this.hoveredEdgeKey = edgeKey;
+    this.render();
+  }
+
+  public setSelectedEdges(edgeKeys: string[]): void {
+    this.selectedEdgeKeys = new Set(edgeKeys);
+    this.render();
+  }
+
   public getZoomOutCenteringProgress(): number {
     return this.computeZoomOutCenteringProgress();
   }
@@ -206,7 +276,7 @@ export class Html5CanvasGraphRenderer {
       maxY: (this.canvas.height - this.cameraOffsetY) / this.cameraScale
     };
 
-    const hideEdges = this.cameraScale < 0.12;
+    const hideEdges = this.cameraScale < this.hideEdgesBelowScale;
     const hideText = this.cameraScale < 0.35;
 
     this.context.save();
@@ -349,6 +419,8 @@ export class Html5CanvasGraphRenderer {
       this.svgPrimitives = [];
       this.svgViewBox = null;
       this.interactiveEllipses = [];
+      this.edgeHitShapes = [];
+      this.hoveredEdgeKey = null;
       this.sceneBounds = null;
       return;
     }
@@ -361,6 +433,7 @@ export class Html5CanvasGraphRenderer {
 
     const primitives: SvgPrimitive[] = [];
     const interactiveEllipses: InteractiveEllipse[] = [];
+    const edgeHitShapes: EdgeHitShape[] = [];
 
     root.querySelectorAll('g').forEach((group) => {
       const className = group.getAttribute('class') ?? '';
@@ -373,6 +446,9 @@ export class Html5CanvasGraphRenderer {
             : 'other';
 
       const nodeName = this.readNodeName(group);
+      const interactiveEdge = layer === 'edge' ? this.parseInteractiveEdge(nodeName) : null;
+      const edgeKey = interactiveEdge?.edgeKey;
+      const firstPrimitiveIndex = primitives.length;
 
       group.querySelectorAll(':scope > polygon').forEach((el) => {
         const points = this.applyTransformToPoints(this.parsePoints(el.getAttribute('points') ?? ''), globalTransform);
@@ -384,7 +460,8 @@ export class Html5CanvasGraphRenderer {
           fill: this.normalizeColor(el.getAttribute('fill')),
           strokeWidth: this.parseNumber(el.getAttribute('stroke-width'), 1),
           points,
-          nodeName
+          nodeName,
+          edgeKey
         });
       });
 
@@ -427,7 +504,8 @@ export class Html5CanvasGraphRenderer {
           fill: this.normalizeColor(el.getAttribute('fill')),
           strokeWidth: this.parseNumber(el.getAttribute('stroke-width'), 1),
           d,
-          nodeName
+          nodeName,
+          edgeKey
         });
       });
 
@@ -463,13 +541,25 @@ export class Html5CanvasGraphRenderer {
           fontSize,
           fontFamily: el.getAttribute('font-family') ?? 'serif',
           textAnchor: this.mapTextAnchor(el.getAttribute('text-anchor')),
-          nodeName
+          nodeName,
+          edgeKey
         });
       });
+
+      if (interactiveEdge) {
+        const hitShape = this.buildEdgeHitShape(interactiveEdge, primitives.slice(firstPrimitiveIndex));
+        if (hitShape) {
+          edgeHitShapes.push(hitShape);
+        }
+      }
     });
 
     this.svgPrimitives = primitives;
     this.interactiveEllipses = interactiveEllipses;
+    this.edgeHitShapes = edgeHitShapes;
+    if (this.hoveredEdgeKey && !edgeHitShapes.some((shape) => shape.edge.edgeKey === this.hoveredEdgeKey)) {
+      this.hoveredEdgeKey = null;
+    }
     this.sceneBounds = this.computeSceneBounds(primitives);
   }
 
@@ -508,8 +598,16 @@ export class Html5CanvasGraphRenderer {
       }
     }
 
+    let fillColor = this.resolveFillColor(primitive);
+    if (primitive.edgeKey && this.isHighlightedEdge(primitive.edgeKey) && primitive.kind !== 'text') {
+      strokeColor = 'red';
+      strokeWidth = Math.max(2, strokeWidth * 2.5);
+      if (fillColor && fillColor !== 'none') {
+        fillColor = 'red';
+      }
+    }
+
     this.context.lineWidth = strokeWidth;
-    const fillColor = this.resolveFillColor(primitive);
 
     if (primitive.kind === 'polygon' && primitive.points && primitive.points.length >= 4) {
       this.context.beginPath();
@@ -563,6 +661,82 @@ export class Html5CanvasGraphRenderer {
       this.context.textBaseline = 'alphabetic';
       this.context.fillText(primitive.text, primitive.x, primitive.y);
     }
+  }
+
+  private isHighlightedEdge(edgeKey: string): boolean {
+    return edgeKey === this.hoveredEdgeKey || this.selectedEdgeKeys.has(edgeKey);
+  }
+
+  private parseInteractiveEdge(title: string | undefined): InteractiveEdge | null {
+    if (!title) {
+      return null;
+    }
+    const directedIndex = title.indexOf('->');
+    const separatorIndex = directedIndex >= 0 ? directedIndex : title.indexOf('--');
+    if (separatorIndex < 0) {
+      return null;
+    }
+    const sourceNodeName = title.slice(0, separatorIndex).trim();
+    const targetNodeName = title.slice(separatorIndex + 2).trim();
+    if (!sourceNodeName || !targetNodeName) {
+      return null;
+    }
+    return { edgeKey: title, sourceNodeName, targetNodeName };
+  }
+
+  private buildEdgeHitShape(edge: InteractiveEdge, edgePrimitives: SvgPrimitive[]): EdgeHitShape | null {
+    const paths: Path2D[] = [];
+    const polygons: number[][] = [];
+    let bbox: BBoxRect | null = null;
+    for (const primitive of edgePrimitives) {
+      if (primitive.kind === 'path' && primitive.d) {
+        paths.push(new Path2D(primitive.d));
+      } else if (primitive.kind === 'polygon' && primitive.points && primitive.points.length >= 6) {
+        polygons.push(primitive.points);
+      } else {
+        continue;
+      }
+      if (primitive.bbox) {
+        bbox = bbox ? this.unionBBox(bbox, primitive.bbox) : { ...primitive.bbox };
+      }
+    }
+    if (!bbox || (paths.length === 0 && polygons.length === 0)) {
+      return null;
+    }
+    return { edge, bbox, paths, polygons };
+  }
+
+  private unionBBox(a: BBoxRect, b: BBoxRect): BBoxRect {
+    return {
+      minX: Math.min(a.minX, b.minX),
+      minY: Math.min(a.minY, b.minY),
+      maxX: Math.max(a.maxX, b.maxX),
+      maxY: Math.max(a.maxY, b.maxY)
+    };
+  }
+
+  private expandBBox(bounds: BBoxRect, margin: number): BBoxRect {
+    return {
+      minX: bounds.minX - margin,
+      minY: bounds.minY - margin,
+      maxX: bounds.maxX + margin,
+      maxY: bounds.maxY + margin
+    };
+  }
+
+  private isInsidePolygon(points: number[], x: number, y: number): boolean {
+    let inside = false;
+    const count = points.length / 2;
+    for (let i = 0, j = count - 1; i < count; j = i, i += 1) {
+      const xi = points[i * 2];
+      const yi = points[i * 2 + 1];
+      const xj = points[j * 2];
+      const yj = points[j * 2 + 1];
+      if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) {
+        inside = !inside;
+      }
+    }
+    return inside;
   }
 
   private resolveFillColor(primitive: SvgPrimitive): string | null {

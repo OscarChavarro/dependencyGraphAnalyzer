@@ -1,0 +1,3 @@
+[34_IO_NETWORK]
+vsdk/toolkit/io/network/WebSocketClient.cpp
+vsdk/toolkit/io/network/WebSocketClient.h

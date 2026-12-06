@@ -1,4 +1,7 @@
 [132_DOOM_PLAY_API]
+doom/physics/BlockLineVisitor.h
+doom/physics/BlockThingVisitor.h
+doom/physics/MoveCheck.h
 doom/physics/MovementClipping.h
 doom/physics/SectorChange.h
 doom/player/weapons/WeaponStateMachine.h

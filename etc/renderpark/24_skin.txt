@@ -10,3 +10,4 @@ vsdk/toolkit/skin/RpkGeometry.cpp
 vsdk/toolkit/skin/RpkGeometry.h
 vsdk/toolkit/skin/PatchSet.cpp
 vsdk/toolkit/skin/PatchSet.h
+vsdk/toolkit/skin/MaterialColorFlags.h

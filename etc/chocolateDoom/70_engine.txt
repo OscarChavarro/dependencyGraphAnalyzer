@@ -3,6 +3,6 @@ engine/GameLoop.cpp
 engine/GameLoop.h
 engine/GameLoopDefs.h
 engine/LoopInterface.h
-engine/Main.cpp
 engine/Main.h
+engine/Screenshot.h
 engine/TicCmdSet.h

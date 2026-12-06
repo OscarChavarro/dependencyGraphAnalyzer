@@ -1,0 +1,4 @@
+[74_VULKAN_SHADER]
+vsdk/toolkit/render/vulkan14/shader/VulkanShaders.h
+vsdk/toolkit/render/vulkan14/shader/VulkanSpirvReader.cpp
+vsdk/toolkit/render/vulkan14/shader/VulkanSpirvReader.h

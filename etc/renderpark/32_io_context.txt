@@ -23,8 +23,6 @@ vsdk/toolkit/io/context/ParseOptionsContext.cpp
 vsdk/toolkit/io/context/ParseOptionsContext.h
 vsdk/toolkit/io/context/ParseRuntimeContext.cpp
 vsdk/toolkit/io/context/ParseRuntimeContext.h
-vsdk/toolkit/io/context/ParseSnapshotContext.cpp
-vsdk/toolkit/io/context/ParseSnapshotContext.h
 vsdk/toolkit/io/context/ReaderContext.h
 vsdk/toolkit/io/context/ReaderDispatchContext.cpp
 vsdk/toolkit/io/context/ReaderDispatchContext.h

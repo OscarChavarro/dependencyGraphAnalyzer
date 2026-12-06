@@ -1,16 +1,9 @@
 [154_DOOM_UI_MENU]
 doom/ui/menu/HelpScreens.cpp
-doom/ui/menu/HelpScreens.h
 doom/ui/menu/Menu.cpp
 doom/ui/menu/MenuDefinitions.cpp
-doom/ui/menu/MenuDefinitions.h
 doom/ui/menu/MenuMessageBox.cpp
-doom/ui/menu/MenuMessageBox.h
 doom/ui/menu/MenuText.cpp
-doom/ui/menu/MenuText.h
 doom/ui/menu/NewGameMenu.cpp
-doom/ui/menu/NewGameMenu.h
 doom/ui/menu/OptionsMenu.cpp
-doom/ui/menu/OptionsMenu.h
 doom/ui/menu/SaveLoadMenu.cpp
-doom/ui/menu/SaveLoadMenu.h

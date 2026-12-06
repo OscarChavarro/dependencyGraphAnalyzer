@@ -1,7 +1,11 @@
 [135_DOOM_LEVEL]
 doom/model/LevelBuilder.cpp
 doom/model/LevelBuilder.h
-doom/model/LevelData.cpp
-doom/model/LevelData.h
+doom/model/Level.h
+doom/model/LastResults.h
+doom/model/ItemRespawnQueue.h
+doom/model/BrainState.h
+doom/model/BodyQueue.h
+doom/model/LevelSpecials.h
 doom/model/ThinkerList.cpp
 doom/model/ThinkerList.h

@@ -4,12 +4,9 @@ setup/MissionConfig.h
 setup/SetupCompatibility.cpp
 setup/SetupCompatibility.h
 setup/SetupCompatibilityDefs.h
-setup/SetupExecute.cpp
 setup/SetupExecute.h
 setup/SetupExecuteDefs.h
-setup/SetupMainMenu.cpp
 setup/SetupMainMenu.h
-setup/SetupMode.cpp
 setup/SetupMode.h
 setup/SetupModeDefs.h
 setup/devices/JoystickCalibration.cpp

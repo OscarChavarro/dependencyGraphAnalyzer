@@ -1,5 +1,1 @@
 [20_GEOMETRY_BASIS]
-vsdk/toolkit/environment/geometry/basis/BoundingBoxCoordinateIndex.h
-vsdk/toolkit/environment/geometry/basis/RpkAxisAlignedBoundingBox.cpp
-vsdk/toolkit/environment/geometry/basis/RpkAxisAlignedBoundingBox.h
-vsdk/toolkit/environment/geometry/basis/BoundingBoxCoordinate.h

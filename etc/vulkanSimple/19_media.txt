@@ -1,10 +1,6 @@
 [19_MEDIA]
 vsdk/toolkit/media/Calligraphic2DBuffer.cpp
 vsdk/toolkit/media/Calligraphic2DBuffer.h
-vsdk/toolkit/media/FourierShapeDescriptor.cpp
-vsdk/toolkit/media/FourierShapeDescriptor.h
-vsdk/toolkit/media/GeometryMetadata.cpp
-vsdk/toolkit/media/GeometryMetadata.h
 vsdk/toolkit/media/GrayScalePalette.cpp
 vsdk/toolkit/media/GrayScalePalette.h
 vsdk/toolkit/media/Image.cpp
@@ -14,8 +10,6 @@ vsdk/toolkit/media/IndexedColorImageUncompressed.h
 vsdk/toolkit/media/MediaEntity.h
 vsdk/toolkit/media/NormalMap.cpp
 vsdk/toolkit/media/NormalMap.h
-vsdk/toolkit/media/PrimitiveCountShapeDescriptor.cpp
-vsdk/toolkit/media/PrimitiveCountShapeDescriptor.h
 vsdk/toolkit/media/RGBAImageCompressed.cpp
 vsdk/toolkit/media/RGBAImageCompressed.h
 vsdk/toolkit/media/RGBAImageUncompressed.cpp
@@ -30,7 +24,8 @@ vsdk/toolkit/media/RGBPixel.cpp
 vsdk/toolkit/media/RGBPixel.h
 vsdk/toolkit/media/RGBProceduralColorPalette.cpp
 vsdk/toolkit/media/RGBProceduralColorPalette.h
-vsdk/toolkit/media/ShapeDescriptor.cpp
-vsdk/toolkit/media/ShapeDescriptor.h
-vsdk/toolkit/media/ZBuffer.cpp
-vsdk/toolkit/media/ZBuffer.h
+vsdk/toolkit/media/Calligraphic3DBuffer.cpp
+vsdk/toolkit/media/Calligraphic3DBuffer.h
+vsdk/toolkit/media/NormalMapTexture.h
+vsdk/toolkit/media/RGBImageFloatUncompressed.cpp
+vsdk/toolkit/media/RGBImageFloatUncompressed.h

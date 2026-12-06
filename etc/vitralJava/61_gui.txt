@@ -6,7 +6,6 @@ vsdk.toolkit.gui.CameraControllerGoogleEarth
 vsdk.toolkit.gui.CameraControllerOrbiter
 vsdk.toolkit.gui.CommandListener
 vsdk.toolkit.gui.Controller
-vsdk.toolkit.gui.dialog.InformationDialog
 vsdk.toolkit.gui.HudIcon
 vsdk.toolkit.gui.KeyEvent
 vsdk.toolkit.gui.MouseEvent
@@ -18,9 +17,6 @@ vsdk.toolkit.gui.visualAnalytics.PercentageWheelWidget
 vsdk.toolkit.gui.visualAnalytics.PercentageWheelWidgetController
 vsdk.toolkit.gui.visualAnalytics.VisualDoubleVariable
 vsdk.toolkit.gui.visualAnalytics.VisualVariableSet
-vsdk.toolkit.gui.dialog.components.DialogFileFilter
-vsdk.toolkit.gui.dialog.components.DialogTreeNode
-vsdk.toolkit.gui.dialog.runtime.DialogSession
 vsdk.toolkit.gui.editor.ControlSpecification
 vsdk.toolkit.gui.editor.GenericEditor
 vsdk.toolkit.gui.editor.GenericEditorListener

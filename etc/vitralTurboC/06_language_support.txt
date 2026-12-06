@@ -1,0 +1,2 @@
+[06_LANGUAGE_SUPPORT]
+vsdk/toolkit/common/VSDK.h

@@ -1,0 +1,7 @@
+[79_VULKAN_SWAP_CHAIN]
+vsdk/toolkit/render/vulkan14/swapChain/VulkanSwapChain.cpp
+vsdk/toolkit/render/vulkan14/swapChain/VulkanSwapChain.h
+vsdk/toolkit/render/vulkan14/swapChain/VulkanSwapChainEntry.h
+vsdk/toolkit/render/vulkan14/swapChain/VulkanSwapChainFrames.cpp
+vsdk/toolkit/render/vulkan14/swapChain/VulkanSwapChainFrames.h
+vsdk/toolkit/render/vulkan14/swapChain/VulkanSwapChainSemaphoreEntry.h

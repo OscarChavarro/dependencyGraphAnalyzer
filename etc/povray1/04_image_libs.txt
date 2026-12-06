@@ -1,0 +1,4 @@
+[04_IMAGE_LIBS]
+ft2build.h
+jpeglib.h
+png.h

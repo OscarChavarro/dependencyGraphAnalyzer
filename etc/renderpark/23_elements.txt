@@ -15,7 +15,5 @@ vsdk/toolkit/environment/geometry/elements/RpkRayHit.h
 vsdk/toolkit/environment/geometry/elements/RpkVertex.cpp
 vsdk/toolkit/environment/geometry/elements/RpkVertex.h
 vsdk/toolkit/environment/geometry/elements/VertexCompareFlags.h
-vsdk/toolkit/environment/geometry/basis/Numeric.cpp
-vsdk/toolkit/environment/geometry/basis/Numeric.h
 vsdk/toolkit/environment/geometry/elements/Numeric.cpp
 vsdk/toolkit/environment/geometry/elements/Numeric.h

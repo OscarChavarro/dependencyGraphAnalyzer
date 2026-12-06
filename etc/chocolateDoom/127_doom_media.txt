@@ -3,6 +3,7 @@ doom/media/Sound.cpp
 doom/media/Sound.h
 doom/media/SoundChannel.h
 doom/media/SoundDefs.h
+doom/media/SoundListener.h
 doom/media/Sounds.cpp
 doom/media/Sounds.h
 doom/media/SoundsDefs.h

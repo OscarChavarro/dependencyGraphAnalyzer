@@ -28,3 +28,5 @@ typeinfo
 vector
 algorithm
 type_traits
+csignal
+math.h

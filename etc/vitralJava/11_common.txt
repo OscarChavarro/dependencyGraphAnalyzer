@@ -9,5 +9,4 @@ vsdk.toolkit.common.NativeLibraryLoader
 vsdk.toolkit.common.VSDK
 vsdk.toolkit.common.VSDKException
 vsdk.toolkit.common.VSDKFatalException
-vsdk.toolkit.common.VSDKJ2ME
 vsdk.toolkit.gui.PresentationElement

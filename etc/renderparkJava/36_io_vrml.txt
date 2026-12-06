@@ -1,2 +1,3 @@
 [36_IO_VRML]
+vsdk.toolkit.io.wrl.VrmlFaceSet
 vsdk.toolkit.io.wrl.VrmlWriter

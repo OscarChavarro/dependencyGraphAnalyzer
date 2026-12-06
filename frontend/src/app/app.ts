@@ -1,8 +1,9 @@
 import { AfterViewInit, Component, ElementRef, Inject, OnDestroy, OnInit, ViewChild } from '@angular/core';
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
+import { catchError, forkJoin, map, of, type Observable } from 'rxjs';
 import { CommonModule } from '@angular/common';
 import { BACKEND_BASE_URL } from './config-tokens';
-import { Html5CanvasGraphRenderer } from './render/Html5CanvasGraphRenderer';
+import { Html5CanvasGraphRenderer, type InteractiveEdge } from './render/Html5CanvasGraphRenderer';
 import {
   GraphModel,
   GraphModelGenerator,
@@ -23,6 +24,7 @@ import { KeyboardInteractionTechniques } from './gui/KeyboardInteractionTechniqu
 import { DrawingAreaNavigationInteractionTechnique } from './gui/DrawingAreaNavigationInteractionTechnique';
 import { SelectionInteractionTechnique } from './gui/SelectionInteractionTechnique';
 import { SelectedNodeActionMenuInteractionTechnique } from './gui/SelectedNodeActionMenuInteractionTechnique';
+import { SelectedEdgeActionMenuInteractionTechnique } from './gui/SelectedEdgeActionMenuInteractionTechnique';
 import { WorkingAreaScrollsControl } from './gui/WorkingAreaScrollsControl';
 import { SidePanelSplitterInteractionTechnique } from './gui/SidePanelSplitterInteractionTechnique';
 import { MenuRenderer } from './gui/menu-renderer';
@@ -33,6 +35,7 @@ import type { SupportedLanguage } from './i18n/types/supported-language.type';
 import type { TranslationKey } from './i18n/translations/translations-by-namespace.const';
 import { GroupRelationshipQuery } from './localProcessing/GroupRelationshipQuery';
 import { InvalidRelationshipDetector } from './localProcessing/InvalidRelationshipDetector';
+import { EdgeRelationFilter } from './localProcessing/EdgeRelationFilter';
 import { FloodingOperations } from './localProcessing/FloodingOperations';
 import { PackageGroupLookup, type PackageGroupLookupResult } from './packageSearch/PackageGroupLookup';
 import { LfsSourcesApi } from './lfs/LfsSourcesApi';
@@ -127,6 +130,7 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
   private readonly graphRenderer = new Html5CanvasGraphRenderer();
   private readonly groupRelationshipQuery = new GroupRelationshipQuery();
   private readonly invalidRelationshipDetector = new InvalidRelationshipDetector();
+  private readonly edgeRelationFilter = new EdgeRelationFilter();
   private readonly floodingOperations = new FloodingOperations();
   private readonly packageGroupLookup: PackageGroupLookup;
   private readonly lfsSourceDownloadCoordinator: LfsSourceDownloadCoordinator;
@@ -153,9 +157,11 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     () => this.currentSvgFilename === 'structure.svg',
     (filename) => this.loadAndRenderGraphSvg(filename),
     (selectedNodes) => this.applySelection(selectedNodes),
+    (selectedEdges) => this.applyEdgeSelection(selectedEdges),
     () => this.backToStructure()
   );
   private selectedNodeActionMenuInteractionTechnique?: SelectedNodeActionMenuInteractionTechnique;
+  private selectedEdgeActionMenuInteractionTechnique?: SelectedEdgeActionMenuInteractionTechnique;
   private readonly sidePanelSplitterInteractionTechnique = new SidePanelSplitterInteractionTechnique(
     (widthPx) => (this.sidePanelWidthPx = widthPx)
   );
@@ -293,6 +299,16 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
         (id) => this.t(id)
       );
       this.selectedNodeActionMenuInteractionTechnique.attach();
+      this.selectedEdgeActionMenuInteractionTechnique = new SelectedEdgeActionMenuInteractionTechnique(
+        this.graphSelectionModel,
+        this.graphRenderer,
+        this.menuRenderer,
+        (selectedNodes) => this.applySelection(selectedNodes),
+        (selectedEdges) => this.applyEdgeSelection(selectedEdges),
+        (selectedEdges) => this.onShowEdgeRelations(selectedEdges),
+        (id) => this.t(id)
+      );
+      this.selectedEdgeActionMenuInteractionTechnique.attach(canvas);
     }
     if (this.graphModel) {
       queueMicrotask(() => this.loadAndRenderGraphSvg('structure.svg', 0));
@@ -797,6 +813,8 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
           this.graphSelectionModel.selectedNodes = this.graphSelectionModel.selectedNodes
             .filter((name) => this.currentSvgNodeNames.includes(name));
           this.applySelection(this.graphSelectionModel.selectedNodes);
+          const currentEdgeKeys = new Set(this.graphRenderer.getInteractiveEdges().map((edge) => edge.edgeKey));
+          this.applyEdgeSelection(this.graphSelectionModel.selectedEdges.filter((key) => currentEdgeKeys.has(key)));
           if (filename === 'structure.svg') {
             this.cachedStructureGroupNames = this.graphRenderer
               .getInteractiveEllipses()
@@ -1017,33 +1035,70 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
       return;
     }
 
-    const relationPayload: GroupRelationsRequest = {
-      groupA: this.normalizeGroupForRelations(selectedNodes[0]),
-      groupB: this.normalizeGroupForRelations(selectedNodes[1])
-    };
-
-    this.httpClient.post<GroupRelationsResponse>(`${this.backendBaseUrl}/v1/groupRelations`, relationPayload).subscribe({
-      next: (response) => {
-        if (response.relations.length > 0) {
-          this.setRelationBoxContent(response.relations.join('\n'));
-        } else {
-          this.setRelationBoxContent(this.groupRelationshipQuery.query(
-            snapshot,
-            selectedNodes[0],
-            selectedNodes[1]
-          ));
-        }
-        this.relationBoxVisible = true;
-      },
-      error: () => {
-        this.setRelationBoxContent(this.groupRelationshipQuery.query(
-          snapshot,
-          selectedNodes[0],
-          selectedNodes[1]
-        ));
-        this.relationBoxVisible = true;
-      }
+    this.queryGroupRelations(snapshot, selectedNodes[0], selectedNodes[1]).subscribe((relationText) => {
+      this.setRelationBoxContent(relationText);
+      this.relationBoxVisible = true;
     });
+  }
+
+  /**
+   * "Show relationships" on selected edges. In the structure graph each edge stands for the node
+   * relations between two groups, so only those going in the direction of the edge are listed;
+   * in a group graph the edge is itself one node relation.
+   */
+  private onShowEdgeRelations(selectedEdges: InteractiveEdge[]): void {
+    const edges = [...new Map(selectedEdges.map((edge) => [edge.edgeKey, edge])).values()];
+    if (edges.length === 0) {
+      return;
+    }
+
+    if (!this.isInStructureMode()) {
+      this.setRelationBoxContent(
+        edges.map((edge) => `${edge.sourceNodeName} -> ${edge.targetNodeName}`).sort().join('\n')
+      );
+      this.relationBoxVisible = true;
+      return;
+    }
+
+    const snapshot = this.graphModel ?? this.getGraphModelFromSession();
+    if (!snapshot) {
+      this.setRelationBoxContent(this.t(this.i18nKeys.shell.EDGE_RELATIONS_NO_GRAPH));
+      this.relationBoxVisible = true;
+      return;
+    }
+
+    forkJoin(
+      edges.map((edge) =>
+        this.queryGroupRelations(snapshot, edge.sourceNodeName, edge.targetNodeName).pipe(
+          map((relationText) => this.keepEdgeDirection(relationText, edge))
+        )
+      )
+    ).subscribe((relationTexts) => {
+      const lines = [...new Set(relationTexts.join('\n').split('\n').map((line) => line.trim()))]
+        .filter((line) => line.length > 0);
+      this.setRelationBoxContent(lines.join('\n'));
+      this.relationBoxVisible = true;
+    });
+  }
+
+  private keepEdgeDirection(relationText: string, edge: InteractiveEdge): string {
+    const lines = relationText.split('\n').map((line) => line.trim()).filter((line) => line.length > 0);
+    const directed = this.edgeRelationFilter.filterByDirection(lines, edge.sourceNodeName, edge.targetNodeName);
+    return directed.length > 0 ? directed.join('\n') : relationText;
+  }
+
+  /** Relations between two groups: backend first, local graph model when the backend has none. */
+  private queryGroupRelations(snapshot: GraphModelSnapshot, nodeA: string, nodeB: string): Observable<string> {
+    const relationPayload: GroupRelationsRequest = {
+      groupA: this.normalizeGroupForRelations(nodeA),
+      groupB: this.normalizeGroupForRelations(nodeB)
+    };
+    const localQuery = (): string => this.groupRelationshipQuery.query(snapshot, nodeA, nodeB);
+
+    return this.httpClient.post<GroupRelationsResponse>(`${this.backendBaseUrl}/v1/groupRelations`, relationPayload).pipe(
+      map((response) => (response.relations.length > 0 ? response.relations.join('\n') : localQuery())),
+      catchError(() => of(localQuery()))
+    );
   }
 
   private normalizeGroupForRelations(value: string): string {
@@ -1654,5 +1709,10 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
   private applySelection(selectedNodes: string[]): void {
     this.graphSelectionModel.selectedNodes = [...new Set(selectedNodes)];
     this.graphRenderer.setSelectedNodes(this.graphSelectionModel.selectedNodes);
+  }
+
+  private applyEdgeSelection(selectedEdges: string[]): void {
+    this.graphSelectionModel.selectedEdges = [...new Set(selectedEdges)];
+    this.graphRenderer.setSelectedEdges(this.graphSelectionModel.selectedEdges);
   }
 }

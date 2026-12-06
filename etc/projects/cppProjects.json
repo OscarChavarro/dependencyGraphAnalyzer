@@ -15,8 +15,9 @@
     "name": "Renderpark (TurboC)",
     "groupsDefinitionFolder": "./etc/renderparkTurboC",
     "inputFolders": [
-	"/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/turboc/base/src/",
-	"/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/turboc/testsuite/ApplicationCases/RenderparkApplication/src/"
+      "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/turboc/base/src/main/",
+      "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/turboc/rpkBase/src/main/",
+      "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/turboc/testsuite/ApplicationCases/RenderparkApplication/src/"
     ]
   },
   {
@@ -34,7 +35,9 @@
     "groupsDefinitionFolder": "./etc/vulkanSimple",
     "inputFolders": [
 	  "/paradigmas/master/vulkan/simpleRaytracer/base/src/main/",
-	  "/paradigmas/master/vulkan/simpleRaytracer/testsuite/vulkan13/WhittedRaytracer/src/"
+	  "/paradigmas/master/vulkan/simpleRaytracer/glfw/src/main/",
+	  "/paradigmas/master/vulkan/simpleRaytracer/vulkan14/src/main/",
+	  "/paradigmas/master/vulkan/simpleRaytracer/testsuite/vulkan14/WhittedRaytracer/src/"
     ]
   },
   {

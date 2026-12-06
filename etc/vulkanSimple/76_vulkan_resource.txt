@@ -1,0 +1,5 @@
+[76_VULKAN_RESOURCE]
+vsdk/toolkit/render/vulkan14/resource/VulkanAccelKHRResource.h
+vsdk/toolkit/render/vulkan14/resource/VulkanBufferResource.h
+vsdk/toolkit/render/vulkan14/resource/VulkanImageResource.h
+vsdk/toolkit/render/vulkan14/resource/VulkanTextureResource.h

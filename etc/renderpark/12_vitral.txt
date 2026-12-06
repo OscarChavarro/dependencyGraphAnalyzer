@@ -147,12 +147,9 @@ vsdk/toolkit/environment/geometry/surface/TriangleMesh.cpp
 vsdk/toolkit/environment/geometry/surface/TriangleMesh.h
 vsdk/toolkit/environment/geometry/surface/TriangleMeshGroup.cpp
 vsdk/toolkit/environment/geometry/surface/TriangleMeshGroup.h
-vsdk/toolkit/environment/geometry/surface/TriangleMeshIntersectionIndex.cpp
-vsdk/toolkit/environment/geometry/surface/TriangleMeshIntersectionIndex.h
 vsdk/toolkit/environment/geometry/volume/Cone.cpp
 vsdk/toolkit/environment/geometry/volume/Cone.h
 vsdk/toolkit/environment/geometry/volume/polyhedralBoundedSolid/_GeometricCollapsedLaminaStrategy.h
-vsdk/toolkit/environment/geometry/volume/polyhedralBoundedSolid/_GeometricFaceOrientationStrategy.h
 vsdk/toolkit/environment/geometry/volume/polyhedralBoundedSolid/_GeometricPlanarityStrategy.h
 vsdk/toolkit/environment/geometry/volume/polyhedralBoundedSolid/_GeometricStrictFaceIntersectionsStrategy.h
 vsdk/toolkit/environment/geometry/volume/polyhedralBoundedSolid/_GeometricStrictLoopsStrategy.h
@@ -240,8 +237,12 @@ vsdk/toolkit/render/raster/polygonScanConverter/RasterRectangle2D.h
 vsdk/toolkit/common/linealAlgebra/CoordinateAxis.h
 vsdk/toolkit/common/linealAlgebra/CoordinateSystem.cpp
 vsdk/toolkit/common/linealAlgebra/CoordinateSystem.h
+vsdk/toolkit/io/FilePersistenceElement.cpp
+vsdk/toolkit/io/FilePersistenceElement.h
 vsdk/toolkit/io/PersistenceElement.cpp
 vsdk/toolkit/io/PersistenceElement.h
+vsdk/toolkit/io/PersistenceLabel.cpp
+vsdk/toolkit/io/PersistenceLabel.h
 vsdk/toolkit/io/image/ImagePersistence.cpp
 vsdk/toolkit/io/image/ImagePersistence.h
 vsdk/toolkit/io/image/ImagePersistenceRgbe.cpp
@@ -299,3 +300,7 @@ vsdk/toolkit/common/color/toneMapping/TumblinRushmeierToneMap.cpp
 vsdk/toolkit/common/color/toneMapping/TumblinRushmeierToneMap.h
 vsdk/toolkit/common/color/toneMapping/WardToneMap.cpp
 vsdk/toolkit/common/color/toneMapping/WardToneMap.h
+vsdk/toolkit/common/concurrent/ReentrantLockGuard.h
+vsdk/toolkit/common/dataStructures/ArrayListStorage.h
+vsdk/toolkit/io/image/ImagePersistenceTarga.cpp
+vsdk/toolkit/io/image/ImagePersistenceTarga.h

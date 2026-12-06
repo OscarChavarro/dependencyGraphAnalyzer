@@ -1,4 +1,1 @@
 [14_LINEAL_ALGEBRA]
-vsdk/toolkit/common/linealAlgebra/Numeric.cpp
-vsdk/toolkit/common/linealAlgebra/Numeric.h
-vsdk/toolkit/common/linealAlgebra/RpkRay.h

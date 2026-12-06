@@ -100,6 +100,8 @@ export interface CachedProject {
 
 export class GraphModel {
   public selectedNodes: string[] = [];
+  /** Keys (`source->target`) of the edges selected in the graph currently shown. */
+  public selectedEdges: string[] = [];
 
   public clearSelection(): void {
     this.selectedNodes = [];
@@ -115,6 +117,22 @@ export class GraphModel {
       return;
     }
     this.selectedNodes = [...this.selectedNodes, nodeName];
+  }
+
+  public clearEdgeSelection(): void {
+    this.selectedEdges = [];
+  }
+
+  public selectSingleEdge(edgeKey: string): void {
+    this.selectedEdges = [edgeKey];
+  }
+
+  public toggleEdgeMultiSelection(edgeKey: string): void {
+    if (this.selectedEdges.includes(edgeKey)) {
+      this.selectedEdges = this.selectedEdges.filter((key) => key !== edgeKey);
+      return;
+    }
+    this.selectedEdges = [...this.selectedEdges, edgeKey];
   }
 }
 

@@ -1,0 +1,7 @@
+[24_SKIN]
+vsdk/toolkit/skin/Compound.ts
+vsdk/toolkit/skin/Geometry.ts
+vsdk/toolkit/skin/GeometryClassId.ts
+vsdk/toolkit/skin/MeshSurface.ts
+vsdk/toolkit/skin/PatchSet.ts
+vsdk/toolkit/skin/package-info.ts

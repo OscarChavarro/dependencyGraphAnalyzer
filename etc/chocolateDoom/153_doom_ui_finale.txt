@@ -1,7 +1,2 @@
 [153_DOOM_UI_FINALE]
-doom/ui/finale/CastInfo.h
 doom/ui/finale/Finale.cpp
-doom/ui/finale/Finale.h
-doom/ui/finale/FinaleDefs.h
-doom/ui/finale/FinaleStage.h
-doom/ui/finale/FinaleTextScreen.h

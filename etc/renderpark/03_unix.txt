@@ -3,3 +3,6 @@ unistd.h
 dirent.h
 pthread.h
 sys/stat.h
+fcntl.h
+sys/types.h
+sys/wait.h

@@ -1,0 +1,7 @@
+[98_APP_GUI]
+gui/KeyboardInteraction.cpp
+gui/KeyboardInteraction.h
+gui/KeyboardRtControlPrinter.cpp
+gui/KeyboardRtControlPrinter.h
+gui/WindowInteraction.cpp
+gui/WindowInteraction.h

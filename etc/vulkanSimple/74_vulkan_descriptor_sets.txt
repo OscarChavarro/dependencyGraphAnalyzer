@@ -1,0 +1,3 @@
+[74_VULKAN_DESCRIPTOR_SETS]
+vsdk/toolkit/render/vulkan14/descriptorSets/VulkanDescriptorSetBindings.cpp
+vsdk/toolkit/render/vulkan14/descriptorSets/VulkanDescriptorSetBindings.h

@@ -1,3 +1,5 @@
 [99_APP_MAIN]
 Main.cpp
 Main.h
+CommandOptionsProcessor.cpp
+CommandOptionsProcessor.h

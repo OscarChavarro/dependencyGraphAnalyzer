@@ -1,0 +1,6 @@
+[79_VULKAN_PIPELINE]
+vsdk/toolkit/render/vulkan14/pipeline/VulkanFullscreenPass.cpp
+vsdk/toolkit/render/vulkan14/pipeline/VulkanFullscreenPass.h
+vsdk/toolkit/render/vulkan14/pipeline/VulkanGraphicsPipelineGenerator.h
+vsdk/toolkit/render/vulkan14/pipeline/VulkanGraphicsPipelineGeneratorCombined.h
+vsdk/toolkit/render/vulkan14/pipeline/VulkanGraphicsPipelineState.h

@@ -11,3 +11,4 @@ stdlib.h
 string.h
 time.h
 typeinfo
+signal.h

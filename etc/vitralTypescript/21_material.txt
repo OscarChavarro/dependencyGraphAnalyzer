@@ -13,3 +13,4 @@ vsdk/toolkit/environment/material/ShadingType.ts
 vsdk/toolkit/environment/material/SimpleMaterial.ts
 vsdk/toolkit/environment/material/SurfaceShadingPoint.ts
 vsdk/toolkit/environment/material/Texture.ts
+vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/TriangleMeshAccelerationMethodUtil.ts

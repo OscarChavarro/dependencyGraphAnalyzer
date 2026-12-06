@@ -41,9 +41,10 @@ common/memoryManagement/Zone.h
 common/memoryManagement/ZoneDefs.h
 common/memoryManagement/ZoneNative.cpp
 common/memoryManagement/ZoneNative.h
-config.h
 common/text/DehStrings.cpp
 common/text/DehStrings.h
 common/text/DehStringsDefs.h
 common/text/DehSubstitution.h
 common/text/FormatArg.h
+common/text/TextLog.h
+config.h

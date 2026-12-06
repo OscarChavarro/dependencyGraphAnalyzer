@@ -6,3 +6,4 @@ vsdk.toolkit.numericalAnalysis.polynomial.CubicSolver
 vsdk.toolkit.numericalAnalysis.polynomial.PolynomialSolver
 vsdk.toolkit.numericalAnalysis.polynomial.QuadraticSolver
 vsdk.toolkit.numericalAnalysis.polynomial.QuarticSolver
+vsdk.toolkit.environment.scene.csg.CsgDyadic

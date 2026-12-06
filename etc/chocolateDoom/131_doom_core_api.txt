@@ -2,13 +2,12 @@
 doom/core/DoomMain.h
 doom/core/FrameLoop.h
 doom/core/Game.h
+doom/core/GameSaveRequests.h
 doom/core/GameVersion.h
 doom/core/ImageLoading.h
 doom/core/LevelSetup.h
 doom/core/LevelTransitions.h
-doom/core/StatDumper.h
+doom/core/SaveGameDefs.h
 doom/core/Ticker.h
 doom/core/demo/DemoPlayer.h
 doom/core/demo/DemoRecorder.h
-doom/core/GameSaveRequests.h
-doom/core/SaveGameDefs.h

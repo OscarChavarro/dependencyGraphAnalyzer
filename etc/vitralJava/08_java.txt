@@ -106,3 +106,11 @@ java.util.function.Function
 java.util.function.LongPredicate
 java.util.function.Supplier
 java.util.function.ToDoubleFunction
+java.io.PushbackInputStream
+java.lang.Iterable
+java.util.Random
+java.util.TreeSet
+java.util.function.BiPredicate
+java.util.function.DoubleFunction
+java.util.function.Predicate
+java.nio.ByteOrder

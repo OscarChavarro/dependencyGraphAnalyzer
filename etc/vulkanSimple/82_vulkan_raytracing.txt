@@ -1,0 +1,9 @@
+[82_VULKAN_RAYTRACING]
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanRayTracingExtensions.cpp
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanRayTracingExtensions.h
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanRayTracingPipelineBuilder.cpp
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanRayTracingPipelineBuilder.h
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanRaytracingBuilderKhr.cpp
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanRaytracingBuilderKhr.h
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanShaderBindingTable.cpp
+vsdk/toolkit/render/vulkan14/rayTracing/VulkanShaderBindingTable.h

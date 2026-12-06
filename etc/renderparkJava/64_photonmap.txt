@@ -7,8 +7,9 @@ vsdk.toolkit.raycasting.photonMap.NormalQuery
 vsdk.toolkit.raycasting.photonMap.Photon
 vsdk.toolkit.raycasting.photonMap.PhotonFlags
 vsdk.toolkit.raycasting.photonMap.PhotonKDTree
-vsdk.toolkit.raycasting.photonMap.PhotonKDTree.NodeData
-vsdk.toolkit.raycasting.photonMap.PhotonKDTree.QueryCandidate
+vsdk.toolkit.raycasting.photonMap.PhotonKDTree.IrrPhotonAdapter
+vsdk.toolkit.raycasting.photonMap.PhotonKDTree.NormalSearch
+vsdk.toolkit.raycasting.photonMap.PhotonKDTree.PhotonAdapter
 vsdk.toolkit.raycasting.photonMap.PhotonMap
 vsdk.toolkit.raycasting.photonMap.PhotonMapConfig
 vsdk.toolkit.raycasting.photonMap.PhotonMapDCAcceptPDFType

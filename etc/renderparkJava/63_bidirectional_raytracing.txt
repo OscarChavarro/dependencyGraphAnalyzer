@@ -1,9 +1,9 @@
 [63_BIDIRECTIONAL_RAYTRACING]
+vsdk.toolkit.raycasting.bidirectionalRaytracing.BiPath
 vsdk.toolkit.raycasting.bidirectionalRaytracing.BidirectionalPathRaytracer
 vsdk.toolkit.raycasting.bidirectionalRaytracing.BidirectionalPathRaytracerConfig
 vsdk.toolkit.raycasting.bidirectionalRaytracing.BidirectionalPathTracingConfiguration
 vsdk.toolkit.raycasting.bidirectionalRaytracing.BidirectionalPathTracingState
-vsdk.toolkit.raycasting.bidirectionalRaytracing.BiPath
 vsdk.toolkit.raycasting.bidirectionalRaytracing.ContribHandler
 vsdk.toolkit.raycasting.bidirectionalRaytracing.DensityBuffer
 vsdk.toolkit.raycasting.bidirectionalRaytracing.DensityHit
@@ -22,6 +22,7 @@ vsdk.toolkit.raycasting.bidirectionalRaytracing.LightListIterator
 vsdk.toolkit.raycasting.bidirectionalRaytracing.LightSampler
 vsdk.toolkit.raycasting.bidirectionalRaytracing.Spar
 vsdk.toolkit.raycasting.bidirectionalRaytracing.SparConfig
+vsdk.toolkit.raycasting.bidirectionalRaytracing.SparContribution
 vsdk.toolkit.raycasting.bidirectionalRaytracing.SparList
 vsdk.toolkit.raycasting.bidirectionalRaytracing.SparPathGroup
 vsdk.toolkit.raycasting.bidirectionalRaytracing.SparPathGroupInfo

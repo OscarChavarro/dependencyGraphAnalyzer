@@ -9,7 +9,6 @@ doom/world/SectorSpecials.cpp
 doom/world/SectorSpecials.h
 doom/world/SpecialLines.cpp
 doom/world/SpecialLines.h
-doom/world/SurfaceAnim.h
 doom/world/SurfaceAnimDef.h
 doom/world/Switches.cpp
 doom/world/Switches.h

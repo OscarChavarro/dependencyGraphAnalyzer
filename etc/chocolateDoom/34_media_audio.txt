@@ -10,12 +10,12 @@ media/music/GusConf.cpp
 media/music/GusConf.h
 media/music/GusConfDefs.h
 media/music/GusConfig.h
+media/music/MixerMusic.cpp
+media/music/MixerMusic.h
 media/music/MusicInfo.h
 media/music/MusicModule.h
 media/music/MusicPack.cpp
 media/music/MusicPack.h
-media/music/MusicPackConfig.cpp
-media/music/MusicPackConfig.h
 media/music/MusicSystem.cpp
 media/music/MusicSystem.h
 media/music/OplChannelData.h
@@ -25,7 +25,6 @@ media/music/OplTrackData.h
 media/music/OplVoice.h
 media/music/SdlMusic.cpp
 media/music/SdlMusic.h
-media/music/SubstMusic.h
 media/music/opl/OplInstrumentBank.cpp
 media/music/opl/OplInstrumentBank.h
 media/music/opl/OplMidiSequencer.cpp

@@ -19,6 +19,8 @@ doom/model/info/InfoProjectileTypes.h
 doom/model/info/InfoSceneryTypes1.h
 doom/model/info/InfoSceneryTypes2.h
 doom/model/info/InfoStateEntry.h
+doom/model/info/InfoTables.h
+doom/model/info/InfoVariants.h
 doom/model/info/InfoWeaponStates.h
 doom/model/info/MobjInfo.h
 doom/model/info/State.h

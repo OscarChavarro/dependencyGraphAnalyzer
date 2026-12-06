@@ -3,6 +3,7 @@ vsdk/toolkit/app/options/BatchOptions.ts
 vsdk/toolkit/app/options/EnumAppOptions.ts
 vsdk/toolkit/app/options/EnumBackgroundMode.ts
 vsdk/toolkit/app/options/EnumDesc.ts
+vsdk/toolkit/app/options/OptionTextUtils.ts
 vsdk/toolkit/app/options/OptionsGroupBatch.ts
 vsdk/toolkit/app/options/OptionsGroupBidirectionalRaytracing.ts
 vsdk/toolkit/app/options/OptionsGroupCamera.ts
@@ -19,4 +20,3 @@ vsdk/toolkit/app/options/OptionsGroupRender.ts
 vsdk/toolkit/app/options/OptionsGroupStochasticRaytracing.ts
 vsdk/toolkit/app/options/OptionsGroupStochasticRelaxationRadiosity.ts
 vsdk/toolkit/app/options/OptionsGroupToneMapping.ts
-vsdk/toolkit/app/options/OptionTextUtils.ts

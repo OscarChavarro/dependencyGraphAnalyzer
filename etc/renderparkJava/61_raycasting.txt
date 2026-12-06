@@ -8,6 +8,7 @@ vsdk.toolkit.raycasting.common.RayTools
 vsdk.toolkit.raycasting.common.RayTracer
 vsdk.toolkit.raycasting.common.SimpleRaytracingPathNode
 vsdk.toolkit.raycasting.common.StratifiedSampling2D
+vsdk.toolkit.raycasting.common.StratifiedSampling2D.SampleIndex
 vsdk.toolkit.raycasting.common.TentFilter
 vsdk.toolkit.raycasting.simple.RayCaster
 vsdk.toolkit.raycasting.simple.RayMatter

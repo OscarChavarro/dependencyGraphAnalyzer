@@ -1,0 +1,3 @@
+[23_GEOMETRIC_PROCESSING]
+vsdk/toolkit/environment/geometry/geometricProcessing/SurfaceRayIntersection.cpp
+vsdk/toolkit/environment/geometry/geometricProcessing/SurfaceRayIntersection.h

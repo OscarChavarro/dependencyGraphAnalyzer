@@ -1,0 +1,15 @@
+[28_DISPLAY]
+display/Display.cpp
+display/Display.h
+display/DisplayDefs.h
+display/DisplayHiRes.cpp
+display/DisplayHiRes.h
+display/DisplayPalette.cpp
+display/DisplayPalette.h
+display/DisplayScaler.cpp
+display/DisplayScaler.h
+display/DisplayWindow.cpp
+display/DisplayWindow.h
+display/ScreenBuffer.cpp
+display/ScreenBuffer.h
+display/ScreenBufferDefs.h

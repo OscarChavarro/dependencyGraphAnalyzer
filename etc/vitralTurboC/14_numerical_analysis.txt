@@ -13,3 +13,5 @@ vsdk/toolkit/numericalAnalysis/polynomial/QuadraticSolver.cpp
 vsdk/toolkit/numericalAnalysis/polynomial/QuadraticSolver.h
 vsdk/toolkit/numericalAnalysis/polynomial/QuarticSolver.cpp
 vsdk/toolkit/numericalAnalysis/polynomial/QuarticSolver.h
+vsdk/toolkit/environment/scene/csg/CsgDyadic.cpp
+vsdk/toolkit/environment/scene/csg/CsgDyadic.h

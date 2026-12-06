@@ -3,6 +3,8 @@ vsdk.toolkit.app.options.BatchOptions
 vsdk.toolkit.app.options.EnumAppOptions
 vsdk.toolkit.app.options.EnumBackgroundMode
 vsdk.toolkit.app.options.EnumDesc
+vsdk.toolkit.app.options.OptionTextUtils
+vsdk.toolkit.app.options.OptionTextUtils.TypedIntValue
 vsdk.toolkit.app.options.OptionsGroupBatch
 vsdk.toolkit.app.options.OptionsGroupBidirectionalRaytracing
 vsdk.toolkit.app.options.OptionsGroupBidirectionalRaytracing.FixedStringBinding
@@ -24,5 +26,3 @@ vsdk.toolkit.app.options.OptionsGroupStochasticRaytracing.EnumBinding
 vsdk.toolkit.app.options.OptionsGroupStochasticRelaxationRadiosity
 vsdk.toolkit.app.options.OptionsGroupStochasticRelaxationRadiosity.EnumBinding
 vsdk.toolkit.app.options.OptionsGroupToneMapping
-vsdk.toolkit.app.options.OptionTextUtils
-vsdk.toolkit.app.options.OptionTextUtils.TypedIntValue

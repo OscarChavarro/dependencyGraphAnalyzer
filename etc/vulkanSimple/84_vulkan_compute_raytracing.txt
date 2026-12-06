@@ -1,0 +1,8 @@
+[84_VULKAN_COMPUTE_RAYTRACING]
+vsdk/toolkit/render/vulkan14/computeRayTracing/VulkanBvhNode.h
+vsdk/toolkit/render/vulkan14/computeRayTracing/VulkanComputeAccelerationStructure.cpp
+vsdk/toolkit/render/vulkan14/computeRayTracing/VulkanComputeAccelerationStructure.h
+vsdk/toolkit/render/vulkan14/computeRayTracing/VulkanComputeInstance.h
+vsdk/toolkit/render/vulkan14/computeRayTracing/VulkanComputeTraversalCounters.cpp
+vsdk/toolkit/render/vulkan14/computeRayTracing/VulkanComputeTraversalCounters.h
+vsdk/toolkit/render/vulkan14/computeRayTracing/VulkanComputeTriangle.h

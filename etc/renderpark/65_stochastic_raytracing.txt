@@ -25,7 +25,7 @@ vsdk/toolkit/raycasting/stochasticRaytracing/Mcrad.h
 vsdk/toolkit/raycasting/stochasticRaytracing/McradP.h
 vsdk/toolkit/raycasting/stochasticRaytracing/Nondiff.cpp
 vsdk/toolkit/raycasting/stochasticRaytracing/Nondiff.h
-vsdk/toolkit/raycasting/stochasticRaytracing/Path.h
+vsdk/toolkit/raycasting/stochasticRaytracing/StochasticRaytracingPath.h
 vsdk/toolkit/raycasting/stochasticRaytracing/RandomWalkEstimatorKind.h
 vsdk/toolkit/raycasting/stochasticRaytracing/RandomWalkEstimatorType.h
 vsdk/toolkit/raycasting/stochasticRaytracing/RandomWalkRadianceMethod.cpp

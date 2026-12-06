@@ -1,0 +1,4 @@
+[83_VULKAN_TLAS]
+vsdk/toolkit/render/vulkan14/topLevelAccelerationStructure/VulkanTlasInstance.h
+vsdk/toolkit/render/vulkan14/topLevelAccelerationStructure/VulkanTopLevelAccelerationStructureBuilder.cpp
+vsdk/toolkit/render/vulkan14/topLevelAccelerationStructure/VulkanTopLevelAccelerationStructureBuilder.h

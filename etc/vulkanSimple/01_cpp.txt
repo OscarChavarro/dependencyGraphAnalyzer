@@ -42,3 +42,10 @@ filesystem
 float.h
 iterator
 mutex
+ctime
+cxxabi.h
+fenv.h
+math.h
+stdlib.h
+type_traits
+typeinfo

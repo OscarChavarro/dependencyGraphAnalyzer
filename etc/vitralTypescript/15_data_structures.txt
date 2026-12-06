@@ -27,3 +27,4 @@ vsdk/toolkit/common/dataStructures/_NAryTreeIntermediateNode.ts
 vsdk/toolkit/common/dataStructures/_NAryTreeLeafNode.ts
 vsdk/toolkit/common/dataStructures/_NAryTreeNode.ts
 vsdk/toolkit/common/dataStructures/package-info.ts
+vsdk/toolkit/common/dataStructures/HashMapIterationOrder.ts

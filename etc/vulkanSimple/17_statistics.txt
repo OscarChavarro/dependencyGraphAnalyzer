@@ -1,3 +1,7 @@
 [17_STATISTICS]
 vsdk/toolkit/common/statistics/RaytraceStatistics.cpp
 vsdk/toolkit/common/statistics/RaytraceStatistics.h
+vsdk/toolkit/common/statistics/PolyhedralBoundedSolidStatistics.cpp
+vsdk/toolkit/common/statistics/PolyhedralBoundedSolidStatistics.h
+vsdk/toolkit/common/statistics/RaytraceCounters.cpp
+vsdk/toolkit/common/statistics/RaytraceCounters.h

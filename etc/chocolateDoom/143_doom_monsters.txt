@@ -3,6 +3,8 @@ doom/monsters/ArchVileAttacks.cpp
 doom/monsters/ArchVileAttacks.h
 doom/monsters/BossBrain.cpp
 doom/monsters/BossBrain.h
+doom/monsters/CorpseSearch.cpp
+doom/monsters/CorpseSearch.h
 doom/monsters/DirType.h
 doom/monsters/ImpDemonAttacks.cpp
 doom/monsters/ImpDemonAttacks.h

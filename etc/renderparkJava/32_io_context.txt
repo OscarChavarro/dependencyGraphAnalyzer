@@ -15,7 +15,6 @@ vsdk.toolkit.io.context.ParseContext
 vsdk.toolkit.io.context.ParseErrorContext
 vsdk.toolkit.io.context.ParseOptionsContext
 vsdk.toolkit.io.context.ParseRuntimeContext
-vsdk.toolkit.io.context.ParseSnapshotContext
 vsdk.toolkit.io.context.ReaderContext
 vsdk.toolkit.io.context.ReaderDispatchContext
 vsdk.toolkit.io.context.TokenValidationContext
@@ -26,3 +25,5 @@ vsdk.toolkit.io.context.TransformSequenceContext
 vsdk.toolkit.io.context.TransformStackContext
 vsdk.toolkit.io.context.VertexContext
 vsdk.toolkit.io.context.VertexRegistryContext
+vsdk.toolkit.io.mgf.MgfBoundaryFaceEmitter
+vsdk.toolkit.io.mgf.MgfVitralPrimitiveTessellator

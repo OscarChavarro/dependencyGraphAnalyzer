@@ -1,0 +1,9 @@
+[91_APP_RENDER_COMMON]
+render/common/BeerLambertPresetMapper.h
+render/common/RayTracingStageIndices.h
+render/common/RtxBindings.h
+render/common/SceneBindings.h
+render/common/ShaderBindings.h
+render/common/ComputeBindings.h
+render/common/ParametricBindings.h
+render/common/PushConstantRayBuilder.h

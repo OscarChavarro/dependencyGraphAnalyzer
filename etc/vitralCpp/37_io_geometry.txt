@@ -45,3 +45,7 @@ vsdk/toolkit/io/geometry/stl/_StlFacetEmitter.cpp
 vsdk/toolkit/io/geometry/stl/_StlFacetEmitter.h
 vsdk/toolkit/io/geometry/stl/_StlSolidValidator.cpp
 vsdk/toolkit/io/geometry/stl/_StlSolidValidator.h
+vsdk/toolkit/io/geometry/_ReaderPlyHeader.cpp
+vsdk/toolkit/io/geometry/_ReaderPlyHeader.h
+vsdk/toolkit/io/geometry/_ReaderPlyRecords.cpp
+vsdk/toolkit/io/geometry/_ReaderPlyRecords.h

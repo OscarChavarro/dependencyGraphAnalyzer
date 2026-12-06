@@ -1,0 +1,6 @@
+[30_IO_MGF_BUILDER]
+vsdk/toolkit/io/mgfBuilder/MgfMaterialDefinition.ts
+vsdk/toolkit/io/mgfBuilder/MgfMaterialLobe.ts
+vsdk/toolkit/io/mgfBuilder/MgfSceneBuilder.ts
+vsdk/toolkit/io/mgfBuilder/MgfSceneBuilderPair.ts
+vsdk/toolkit/io/mgfBuilder/package-info.ts

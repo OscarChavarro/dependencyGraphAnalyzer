@@ -2,7 +2,6 @@
 vsdk.toolkit.environment.geometry.volume.Arrow
 vsdk.toolkit.environment.geometry.volume.Box
 vsdk.toolkit.environment.geometry.volume.Cone
-vsdk.toolkit.environment.geometry.volume.polyhedralBoundedSolid._GeometricFaceOrientationStrategy
 vsdk.toolkit.environment.geometry.volume.polyhedralBoundedSolid._GeometricPlanarityStrategy
 vsdk.toolkit.environment.geometry.volume.polyhedralBoundedSolid._GeometricStrictFaceIntersectionsStrategy
 vsdk.toolkit.environment.geometry.volume.polyhedralBoundedSolid._GeometricStrictLoopsStrategy

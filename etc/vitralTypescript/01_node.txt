@@ -4,3 +4,6 @@ node:fs
 node:path
 node:worker_threads
 node:zlib
+node:dgram
+node:os
+node:util

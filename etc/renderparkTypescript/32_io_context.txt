@@ -11,12 +11,10 @@ vsdk/toolkit/io/context/MaterialContext.ts
 vsdk/toolkit/io/context/MaterialRegistryContext.ts
 vsdk/toolkit/io/context/MaterialSelectionContext.ts
 vsdk/toolkit/io/context/ObjectScopeContext.ts
-vsdk/toolkit/io/context/package-info.ts
 vsdk/toolkit/io/context/ParseContext.ts
 vsdk/toolkit/io/context/ParseErrorContext.ts
 vsdk/toolkit/io/context/ParseOptionsContext.ts
 vsdk/toolkit/io/context/ParseRuntimeContext.ts
-vsdk/toolkit/io/context/ParseSnapshotContext.ts
 vsdk/toolkit/io/context/ReaderContext.ts
 vsdk/toolkit/io/context/ReaderDispatchContext.ts
 vsdk/toolkit/io/context/TokenValidationContext.ts
@@ -27,3 +25,4 @@ vsdk/toolkit/io/context/TransformSequenceContext.ts
 vsdk/toolkit/io/context/TransformStackContext.ts
 vsdk/toolkit/io/context/VertexContext.ts
 vsdk/toolkit/io/context/VertexRegistryContext.ts
+vsdk/toolkit/io/context/package-info.ts

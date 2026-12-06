@@ -7,3 +7,4 @@ vsdk/toolkit/common/dataStructures/KDQuery.h
 vsdk/toolkit/common/dataStructures/KDTree.h
 vsdk/toolkit/common/dataStructures/KDTree.txx
 vsdk/toolkit/common/dataStructures/KDTreeNode.h
+vsdk/toolkit/common/dataStructures/ArrayListStorage.h

@@ -1,3 +1,0 @@
-[37_WAD_DEBT]
-io/dehacked/DehIo.cpp
-io/dehacked/Dehacked.cpp

@@ -1,3 +1,2 @@
 [156_DOOM_INPUT]
 doom/devices/GameInput.cpp
-doom/devices/GameInput.h

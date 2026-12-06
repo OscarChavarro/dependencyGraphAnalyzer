@@ -28,8 +28,6 @@ vsdk/toolkit/scene/SceneFaceRayTest.cpp
 vsdk/toolkit/scene/SceneFaceRayTest.h
 vsdk/toolkit/scene/SceneQuery.cpp
 vsdk/toolkit/scene/SceneQuery.h
-vsdk/toolkit/scene/VisibilityQueryRecorder.cpp
-vsdk/toolkit/scene/VisibilityQueryRecorder.h
 vsdk/toolkit/scene/RadianceHierarchyView.h
 vsdk/toolkit/scene/RadianceHierarchyLink.h
 vsdk/toolkit/scene/SceneRadiometry.cpp

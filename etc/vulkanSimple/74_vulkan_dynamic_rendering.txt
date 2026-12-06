@@ -1,0 +1,2 @@
+[74_VULKAN_DYNAMIC_RENDERING]
+vsdk/toolkit/render/vulkan14/dynamicRendering/VulkanRenderingAttachments.h

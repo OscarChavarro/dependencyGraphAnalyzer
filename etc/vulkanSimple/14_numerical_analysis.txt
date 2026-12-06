@@ -1,0 +1,3 @@
+[14_NUMERICAL_ANALYSIS]
+vsdk/toolkit/common/numerics/FloatingInterval.cpp
+vsdk/toolkit/common/numerics/FloatingInterval.h

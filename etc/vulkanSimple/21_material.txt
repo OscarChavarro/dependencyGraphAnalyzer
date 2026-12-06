@@ -1,9 +1,5 @@
 [21_MATERIAL]
-vsdk/toolkit/environment/material/MicroFacetedMaterial.cpp
-vsdk/toolkit/environment/material/MicroFacetedMaterial.h
-vsdk/toolkit/environment/material/RendererConfiguration.cpp
-vsdk/toolkit/environment/material/RendererConfiguration.h
-vsdk/toolkit/environment/material/ShadingType.cpp
-vsdk/toolkit/environment/material/ShadingType.h
 vsdk/toolkit/environment/material/SimpleMaterial.cpp
 vsdk/toolkit/environment/material/SimpleMaterial.h
+vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/TriangleMeshAccelerationMethod.h
+vsdk/toolkit/environment/material/Material.h

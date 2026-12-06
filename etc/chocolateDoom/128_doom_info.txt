@@ -1,6 +1,7 @@
 [128_DOOM_INFO]
 doom/model/info/Info.cpp
 doom/model/info/Info.h
+doom/model/info/InfoVariants.cpp
 doom/model/info/InfoAmmoWeaponTypes.cpp
 doom/model/info/InfoDecorationTypes.cpp
 doom/model/info/InfoEffectTypes.cpp

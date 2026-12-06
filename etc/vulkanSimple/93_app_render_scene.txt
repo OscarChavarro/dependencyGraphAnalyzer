@@ -4,3 +4,10 @@ render/scene/VulkanObjectBuffers.h
 render/scene/VulkanObjectInstanceRenderer.cpp
 render/scene/VulkanObjectInstanceRenderer.h
 render/scene/VulkanSceneRenderer.h
+render/scene/GlobalUniformsBuilder.cpp
+render/scene/GlobalUniformsBuilder.h
+render/scene/VulkanComputeSceneRenderer.cpp
+render/scene/VulkanComputeSceneRenderer.h
+render/scene/VulkanParametricSceneRenderer.cpp
+render/scene/VulkanParametricSceneRenderer.h
+render/scene/VulkanSceneRenderer.cpp

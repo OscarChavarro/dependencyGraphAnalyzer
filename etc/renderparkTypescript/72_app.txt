@@ -4,6 +4,10 @@ vsdk/toolkit/app/Batch.ts
 vsdk/toolkit/app/LuminanceArea.ts
 vsdk/toolkit/app/Main.ts
 vsdk/toolkit/app/Radiance.ts
+vsdk/toolkit/app/RandomWalkFinalTracingWorkerMain.ts
 vsdk/toolkit/app/Raytrace.ts
+vsdk/toolkit/app/RefinementWorkerMain.ts
 vsdk/toolkit/app/RpkApplication.ts
 vsdk/toolkit/app/SceneBuilder.ts
+vsdk/toolkit/app/WorkerMemory.ts
+vsdk/toolkit/app/WorkerSandbox.ts

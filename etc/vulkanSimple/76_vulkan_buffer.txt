@@ -1,0 +1,7 @@
+[76_VULKAN_BUFFER]
+vsdk/toolkit/render/vulkan14/buffer/VulkanBufferSubAllocator.cpp
+vsdk/toolkit/render/vulkan14/buffer/VulkanBufferSubAllocator.h
+vsdk/toolkit/render/vulkan14/buffer/VulkanBufferSubAllocatorBinding.h
+vsdk/toolkit/render/vulkan14/buffer/VulkanBufferSubAllocatorBlock.h
+vsdk/toolkit/render/vulkan14/buffer/VulkanBufferSubAllocatorHandle.h
+vsdk/toolkit/render/vulkan14/buffer/VulkanBuffers.h

@@ -225,6 +225,10 @@ export const SHELL_TRANSLATIONS = {
     en: 'Show relationships',
     es: 'Mostrar relaciones'
   },
+  EDGE_RELATIONS_NO_GRAPH: {
+    en: 'There is no graph in the session. Create or load a graph first.',
+    es: 'No hay grafo en sesión. Primero crea o carga un grafo.'
+  },
   MENU_FLOOD_DEPENDENCIES: {
     en: 'Flood dependencies',
     es: 'Inundar dependencias'

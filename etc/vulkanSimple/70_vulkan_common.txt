@@ -1,0 +1,3 @@
+[70_VULKAN_COMMON]
+vsdk/toolkit/render/vulkan14/common/VulkanAlignmentUtils.h
+vsdk/toolkit/render/vulkan14/common/VulkanUnsignedMath.h

@@ -7,8 +7,6 @@ vsdk/toolkit/environment/scene/csg/CsgBodyOperand.h
 vsdk/toolkit/environment/scene/csg/CsgCrossingMembershipFilter.cpp
 vsdk/toolkit/environment/scene/csg/CsgCrossingMembershipFilter.h
 vsdk/toolkit/environment/scene/csg/CsgCrossingSelection.h
-vsdk/toolkit/environment/scene/csg/CsgDyadic.cpp
-vsdk/toolkit/environment/scene/csg/CsgDyadic.h
 vsdk/toolkit/environment/scene/csg/CsgDyadicSolid.cpp
 vsdk/toolkit/environment/scene/csg/CsgDyadicSolid.h
 vsdk/toolkit/environment/scene/csg/CsgDyadicTransform.cpp

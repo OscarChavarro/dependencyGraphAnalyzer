@@ -1,0 +1,3 @@
+[26_RENDER_OPTIONS]
+vsdk/toolkit/render/RendererConfiguration.cpp
+vsdk/toolkit/render/RendererConfiguration.h

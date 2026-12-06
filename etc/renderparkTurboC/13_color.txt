@@ -1,6 +1,0 @@
-[13_COLOR]
-common/color/Cie.cpp
-common/color/Cie.h
-common/color/ColorRgb.h
-common/color/ColorRgbMutable.cpp
-common/color/ColorRgbMutable.h

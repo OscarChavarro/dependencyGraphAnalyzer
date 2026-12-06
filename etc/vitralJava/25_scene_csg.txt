@@ -4,7 +4,6 @@ vsdk.toolkit.environment.scene.csg.CsgBodyEvaluator
 vsdk.toolkit.environment.scene.csg.CsgBodyOperand
 vsdk.toolkit.environment.scene.csg.CsgCrossingMembershipFilter
 vsdk.toolkit.environment.scene.csg.CsgCrossingSelection
-vsdk.toolkit.environment.scene.csg.CsgDyadic
 vsdk.toolkit.environment.scene.csg.CsgDyadicSolid
 vsdk.toolkit.environment.scene.csg.CsgDyadicTransform
 vsdk.toolkit.environment.scene.csg.CsgExactArithmetic

@@ -4,7 +4,10 @@
         "name": "Rpk",
         "groupsDefinitionFolder": "../etc/renderparkJava/",
         "inputFolders": [
-            "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/java/base/src/main/java",
+            "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/java/base/src/main",
+            "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/java/awt/src/main",
+            "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/java/rpkBase/src/main",
+            "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/java/rpkOpenGL1/src/main",
             "/paradigmas/master/algoritmos_basicos_3d/renderpark/rpkCpp/java/testsuite/ApplicationCases/RenderparkApplication/src/main/java"
         ],
         "classpath": [

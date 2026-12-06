@@ -51,3 +51,15 @@ vsdk/toolkit/io/geometry/stl/StlWriter.ts
 vsdk/toolkit/io/geometry/stl/_StlFaceTriangulator.ts
 vsdk/toolkit/io/geometry/stl/_StlFacetEmitter.ts
 vsdk/toolkit/io/geometry/stl/_StlSolidValidator.ts
+vsdk/toolkit/io/geometry/_ImportedBody.ts
+vsdk/toolkit/io/geometry/_Reader3dsMaterialLibrary.ts
+vsdk/toolkit/io/geometry/_Reader3dsMaterialMapping.ts
+vsdk/toolkit/io/geometry/_Reader3dsMeshBuilder.ts
+vsdk/toolkit/io/geometry/_ReaderAseLine.ts
+vsdk/toolkit/io/geometry/_ReaderAseMeshBuilder.ts
+vsdk/toolkit/io/geometry/_ReaderBinNeedForSpeedPart.ts
+vsdk/toolkit/io/geometry/_ReaderBinNeedForSpeedStream.ts
+vsdk/toolkit/io/geometry/_ReaderPlyHeader.ts
+vsdk/toolkit/io/geometry/_ReaderPlyRecords.ts
+vsdk/toolkit/io/geometry/_ReaderVrmlNode.ts
+vsdk/toolkit/io/geometry/_ReaderVrmlParser.ts

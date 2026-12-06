@@ -1,0 +1,5 @@
+[132_DOOM_MODEL_HUD]
+doom/model/hud/StatusBarFace.cpp
+doom/model/hud/StatusBarFace.h
+doom/model/hud/StatusBarState.cpp
+doom/model/hud/StatusBarState.h

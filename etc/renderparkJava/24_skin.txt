@@ -1,0 +1,7 @@
+[24_SKIN]
+vsdk.toolkit.skin.Compound
+vsdk.toolkit.skin.GeometryClassId
+vsdk.toolkit.skin.MeshSurface
+vsdk.toolkit.skin.MeshSurfaceVisitor
+vsdk.toolkit.skin.PatchSet
+vsdk.toolkit.skin.RpkGeometry

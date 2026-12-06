@@ -1,0 +1,7 @@
+[78_VULKAN_IMAGE]
+vsdk/toolkit/render/vulkan14/image/VulkanImageReader.cpp
+vsdk/toolkit/render/vulkan14/image/VulkanImageReader.h
+vsdk/toolkit/render/vulkan14/image/VulkanImages.cpp
+vsdk/toolkit/render/vulkan14/image/VulkanImages.h
+vsdk/toolkit/render/vulkan14/image/VulkanOffscreenRenderTarget.cpp
+vsdk/toolkit/render/vulkan14/image/VulkanOffscreenRenderTarget.h

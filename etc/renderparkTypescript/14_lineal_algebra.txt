@@ -1,0 +1,2 @@
+[14_LINEAL_ALGEBRA]
+vsdk/toolkit/environment/geometry/elements/Numeric.ts

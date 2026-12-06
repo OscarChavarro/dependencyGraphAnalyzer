@@ -16,7 +16,6 @@ vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/GridTriangleHierarchy.
 vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/PreRayHitElement.ts
 vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/RaySlabReciprocals.ts
 vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/TriangleAccelerationStructure.ts
-vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/TriangleMeshAccelerationMethodUtil.ts
 vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/_BinnedSahBox.ts
 vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/_BinnedSahBuildTask.ts
 vsdk/toolkit/environment/geometry/boundingVolumeHierarchy/_BinnedSahInstanceAdapter.ts

@@ -6,3 +6,5 @@ vsdk/toolkit/numericalAnalysis/polynomial/CubicSolver.ts
 vsdk/toolkit/numericalAnalysis/polynomial/PolynomialSolver.ts
 vsdk/toolkit/numericalAnalysis/polynomial/QuadraticSolver.ts
 vsdk/toolkit/numericalAnalysis/polynomial/QuarticSolver.ts
+vsdk/toolkit/environment/scene/csg/CsgDyadic.ts
+vsdk/toolkit/environment/scene/csg/CsgExactArithmetic.ts

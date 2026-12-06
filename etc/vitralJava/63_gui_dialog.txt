@@ -1,0 +1,5 @@
+[63_GUI_DIALOG]
+vsdk.toolkit.gui.dialog.InformationDialog
+vsdk.toolkit.gui.dialog.components.DialogFileFilter
+vsdk.toolkit.gui.dialog.components.DialogTreeNode
+vsdk.toolkit.gui.dialog.runtime.DialogSession

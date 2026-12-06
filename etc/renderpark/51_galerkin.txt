@@ -46,8 +46,6 @@ vsdk/toolkit/galerkin/processing/ScratchVisibilityStrategy.h
 vsdk/toolkit/galerkin/processing/ShootingStrategy.cpp
 vsdk/toolkit/galerkin/processing/ShootingStrategy.h
 vsdk/toolkit/galerkin/processing/visitors/ClusterLeafVisitor.h
-vsdk/toolkit/galerkin/processing/visitors/DepthVisibilityGathererVisitor.cpp
-vsdk/toolkit/galerkin/processing/visitors/DepthVisibilityGathererVisitor.h
 vsdk/toolkit/galerkin/processing/visitors/MaximumRadianceVisitor.cpp
 vsdk/toolkit/galerkin/processing/visitors/MaximumRadianceVisitor.h
 vsdk/toolkit/galerkin/processing/visitors/OrientedGathererVisitor.cpp
@@ -65,8 +63,6 @@ vsdk/toolkit/galerkin/Shaft.h
 vsdk/toolkit/galerkin/ShaftCullStrategy.h
 vsdk/toolkit/galerkin/ShaftPlane.h
 vsdk/toolkit/galerkin/ShaftPlanePosition.h
-vsdk/toolkit/galerkin/GalerkinElementVisibilityBuffer.cpp
-vsdk/toolkit/galerkin/GalerkinElementVisibilityBuffer.h
 vsdk/toolkit/galerkin/processing/FormFactorWorkspace.cpp
 vsdk/toolkit/galerkin/processing/FormFactorWorkspace.h
 vsdk/toolkit/galerkin/processing/RefinementWorkspace.h

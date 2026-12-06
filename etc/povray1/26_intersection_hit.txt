@@ -10,3 +10,4 @@ environment/intersection/hit/SurfaceDetailFamily.h
 environment/intersection/ray/RayCastingQueryAdapter.h
 environment/intersection/ray/RayWithTracingState.h
 environment/intersection/ray/RayWithTracingState.cpp
+environment/intersection/ray/IntersectionCandidateCursor.h

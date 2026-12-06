@@ -8,6 +8,7 @@ export class SelectionInteractionTechnique {
     private readonly isStructureGraphProvider: () => boolean,
     private readonly openGraphByFilename: (filename: string) => void,
     private readonly onSelectionChanged: (selectedNodes: string[]) => void,
+    private readonly onEdgeSelectionChanged: (selectedEdges: string[]) => void,
     private readonly returnToStructure: () => void
   ) {}
 
@@ -21,24 +22,35 @@ export class SelectionInteractionTechnique {
   private readonly onMouseMove = (event: MouseEvent): void => {
     const hoveredNodeName = this.pickNodeFromEvent(event);
     this.renderer.setHoveredNode(hoveredNodeName);
+    // Hovering an edge pre-selects it; nodes have priority over the edges under them.
+    const hoveredEdge = hoveredNodeName ? null : this.renderer.pickEdgeFromEvent(event);
+    this.renderer.setHoveredEdge(hoveredEdge?.edgeKey ?? null);
   };
 
   private readonly onMouseClick = (event: MouseEvent): void => {
+    const multiSelection = event.ctrlKey || event.metaKey;
     const hoveredNodeName = this.pickNodeFromEvent(event);
 
     if (!hoveredNodeName) {
-      if (!event.ctrlKey && !event.metaKey) {
+      const hoveredEdge = this.renderer.pickEdgeFromEvent(event);
+      if (hoveredEdge) {
+        this.selectEdge(hoveredEdge.edgeKey, multiSelection);
+        return;
+      }
+      if (!multiSelection) {
         this.graphModel.clearSelection();
         this.renderer.setSelectedNodes(this.graphModel.selectedNodes);
         this.onSelectionChanged([...this.graphModel.selectedNodes]);
+        this.clearEdgeSelection();
       }
       return;
     }
 
-    if (event.ctrlKey || event.metaKey) {
+    if (multiSelection) {
       this.graphModel.toggleMultiSelection(hoveredNodeName);
     } else {
       this.graphModel.selectSingle(hoveredNodeName);
+      this.clearEdgeSelection();
     }
 
     this.renderer.setSelectedNodes(this.graphModel.selectedNodes);
@@ -48,7 +60,28 @@ export class SelectionInteractionTechnique {
 
   private readonly onMouseLeave = (): void => {
     this.renderer.setHoveredNode(null);
+    this.renderer.setHoveredEdge(null);
   };
+
+  private selectEdge(edgeKey: string, multiSelection: boolean): void {
+    if (multiSelection) {
+      this.graphModel.toggleEdgeMultiSelection(edgeKey);
+    } else {
+      this.graphModel.selectSingleEdge(edgeKey);
+      this.graphModel.clearSelection();
+      this.onSelectionChanged([...this.graphModel.selectedNodes]);
+    }
+    this.renderer.setHoveredEdge(edgeKey);
+    this.onEdgeSelectionChanged([...this.graphModel.selectedEdges]);
+  }
+
+  private clearEdgeSelection(): void {
+    if (this.graphModel.selectedEdges.length === 0) {
+      return;
+    }
+    this.graphModel.clearEdgeSelection();
+    this.onEdgeSelectionChanged([...this.graphModel.selectedEdges]);
+  }
 
   private readonly onDoubleClick = (event: MouseEvent): void => {
     if (!this.isStructureGraphProvider()) {

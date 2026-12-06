@@ -11,3 +11,11 @@ model/Scene.h
 model/Vertex3D.h
 model/WaveFrontMaterial.h
 model/ObjSceneData.h
+model/ComputeInfinitePlane.h
+model/ComputeMaterial.h
+model/ComputeSphere.h
+model/ComputeVertex.h
+model/ParametricGeometry.h
+model/PushConstantParametric.h
+model/RaytracingMethod.h
+model/RaytracingSettings.h

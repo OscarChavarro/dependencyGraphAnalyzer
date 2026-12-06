@@ -7,3 +7,7 @@ sys/socket.h
 dirent.h
 netdb.h
 regex.h
+fcntl.h
+poll.h
+sys/types.h
+sys/wait.h

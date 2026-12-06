@@ -4,10 +4,8 @@ vsdk/toolkit/environment/scene/csg/CsgBodyEvaluator.ts
 vsdk/toolkit/environment/scene/csg/CsgBodyOperand.ts
 vsdk/toolkit/environment/scene/csg/CsgCrossingMembershipFilter.ts
 vsdk/toolkit/environment/scene/csg/CsgCrossingSelection.ts
-vsdk/toolkit/environment/scene/csg/CsgDyadic.ts
 vsdk/toolkit/environment/scene/csg/CsgDyadicSolid.ts
 vsdk/toolkit/environment/scene/csg/CsgDyadicTransform.ts
-vsdk/toolkit/environment/scene/csg/CsgExactArithmetic.ts
 vsdk/toolkit/environment/scene/csg/CsgExactPlane.ts
 vsdk/toolkit/environment/scene/csg/CsgExactQuadric.ts
 vsdk/toolkit/environment/scene/csg/CsgExactTransform.ts

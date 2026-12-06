@@ -1,2 +1,1 @@
 [15_COLOR]
-vsdk/toolkit/common/color/ColorRgbMath.h

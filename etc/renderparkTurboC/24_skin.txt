@@ -1,0 +1,12 @@
+[24_SKIN]
+vsdk/toolkit/skin/Compound.cpp
+vsdk/toolkit/skin/Compound.h
+vsdk/toolkit/skin/GeometryClassId.h
+vsdk/toolkit/skin/MeshSurface.cpp
+vsdk/toolkit/skin/MeshSurface.h
+vsdk/toolkit/skin/MinMaxBox.cpp
+vsdk/toolkit/skin/MinMaxBox.h
+vsdk/toolkit/skin/PatchSet.cpp
+vsdk/toolkit/skin/PatchSet.h
+vsdk/toolkit/skin/RpkGeometry.cpp
+vsdk/toolkit/skin/RpkGeometry.h

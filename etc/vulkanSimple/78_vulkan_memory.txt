@@ -1,0 +1,5 @@
+[78_VULKAN_MEMORY]
+vsdk/toolkit/render/vulkan14/memory/VulkanResourceAllocator.cpp
+vsdk/toolkit/render/vulkan14/memory/VulkanResourceAllocator.h
+vsdk/toolkit/render/vulkan14/memory/VulkanResourceAllocatorDma.cpp
+vsdk/toolkit/render/vulkan14/memory/VulkanResourceAllocatorDma.h

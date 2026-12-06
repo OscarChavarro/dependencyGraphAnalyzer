@@ -1,0 +1,5 @@
+[63_GUI_DIALOG]
+vsdk/toolkit/gui/dialog/InformationDialog.ts
+vsdk/toolkit/gui/dialog/components/DialogFileFilter.ts
+vsdk/toolkit/gui/dialog/components/DialogTreeNode.ts
+vsdk/toolkit/gui/dialog/runtime/DialogSession.ts

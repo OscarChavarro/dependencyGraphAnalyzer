@@ -1,2 +1,13 @@
 [03_UNIX]
+dir.h
+dirent.h
+fcntl.h
+io.h
+pthread.h
+svgalib/Protected286ModeRgbImage.h
+sys/stat.h
+sys/time.h
+sys/timeb.h
+sys/types.h
+sys/wait.h
 unistd.h

@@ -1,13 +1,11 @@
 [01_CPP]
 cerrno
-chrono
 cmath
 cstdarg
 cstddef
 cstdio
 cstdlib
 cstring
-cstrings
 new
 limits
 cctype
@@ -20,3 +18,4 @@ fenv.h
 type_traits
 typeinfo
 strings.h
+csignal

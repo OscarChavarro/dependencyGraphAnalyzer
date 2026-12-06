@@ -4,7 +4,6 @@ vsdk/toolkit/raycasting/photonMap/ImportanceMap.ts
 vsdk/toolkit/raycasting/photonMap/Importon.ts
 vsdk/toolkit/raycasting/photonMap/IrrPhoton.ts
 vsdk/toolkit/raycasting/photonMap/NormalQuery.ts
-vsdk/toolkit/raycasting/photonMap/package-info.ts
 vsdk/toolkit/raycasting/photonMap/Photon.ts
 vsdk/toolkit/raycasting/photonMap/PhotonFlags.ts
 vsdk/toolkit/raycasting/photonMap/PhotonKDTree.ts
@@ -21,3 +20,4 @@ vsdk/toolkit/raycasting/photonMap/PhotonMapState.ts
 vsdk/toolkit/raycasting/photonMap/RadiosityReturnOption.ts
 vsdk/toolkit/raycasting/photonMap/SampleGrid2D.ts
 vsdk/toolkit/raycasting/photonMap/ScreenSampler.ts
+vsdk/toolkit/raycasting/photonMap/package-info.ts

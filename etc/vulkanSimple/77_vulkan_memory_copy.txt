@@ -1,0 +1,6 @@
+[77_VULKAN_MEMORY_COPY]
+vsdk/toolkit/render/vulkan14/memory/memoryCopy/VulkanStagingMemoryEntry.h
+vsdk/toolkit/render/vulkan14/memory/memoryCopy/VulkanStagingMemoryManager.cpp
+vsdk/toolkit/render/vulkan14/memory/memoryCopy/VulkanStagingMemoryManager.h
+vsdk/toolkit/render/vulkan14/memory/memoryCopy/VulkanStagingMemorySetID.h
+vsdk/toolkit/render/vulkan14/memory/memoryCopy/VulkanStagingSet.h

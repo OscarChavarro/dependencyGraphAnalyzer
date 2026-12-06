@@ -14,10 +14,6 @@ vsdk/toolkit/gui/TextVisualConfiguration.ts
 vsdk/toolkit/gui/ViewportWindow.ts
 vsdk/toolkit/gui/ViewportWindowSetManager.ts
 vsdk/toolkit/gui/WebSystem.ts
-vsdk/toolkit/gui/dialog/InformationDialog.ts
-vsdk/toolkit/gui/dialog/components/DialogFileFilter.ts
-vsdk/toolkit/gui/dialog/components/DialogTreeNode.ts
-vsdk/toolkit/gui/dialog/runtime/DialogSession.ts
 vsdk/toolkit/gui/editor/ControlSpecification.ts
 vsdk/toolkit/gui/editor/GenericEditor.ts
 vsdk/toolkit/gui/editor/GenericEditorListener.ts

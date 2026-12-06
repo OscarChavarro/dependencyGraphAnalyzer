@@ -10,3 +10,6 @@ vsdk/toolkit/common/EntityControlAccessor.h
 vsdk/toolkit/common/EntityEvent.h
 vsdk/toolkit/common/EntityListener.h
 vsdk/toolkit/common/VSDKException.h
+vsdk/toolkit/common/SystemProperties.cpp
+vsdk/toolkit/common/SystemProperties.h
+vsdk/toolkit/common/concurrent/ReentrantLockGuard.h

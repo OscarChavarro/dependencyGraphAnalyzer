@@ -3,7 +3,6 @@ vsdk/toolkit/material/BsdfComponent.ts
 vsdk/toolkit/material/BsdfComponentFlag.ts
 vsdk/toolkit/material/Material.ts
 vsdk/toolkit/material/MaterialColorFlags.ts
-vsdk/toolkit/material/package-info.ts
 vsdk/toolkit/material/PhongBidirectionalReflectanceDistributionFunction.ts
 vsdk/toolkit/material/PhongBidirectionalScatteringDistributionFunction.ts
 vsdk/toolkit/material/PhongBidirectionalTransmittanceDistributionFunction.ts
@@ -16,3 +15,4 @@ vsdk/toolkit/material/SplitBSDFSamplingMode.ts
 vsdk/toolkit/material/Texture.ts
 vsdk/toolkit/material/Xxdf.ts
 vsdk/toolkit/material/XxdfComponentFlag.ts
+vsdk/toolkit/material/package-info.ts

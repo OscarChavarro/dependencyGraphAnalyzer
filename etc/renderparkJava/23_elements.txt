@@ -1,0 +1,15 @@
+[23_ELEMENTS]
+vsdk.toolkit.environment.geometry.elements.Element
+vsdk.toolkit.environment.geometry.elements.Element.ElementRenderTraversalCallback
+vsdk.toolkit.environment.geometry.elements.Element.ElementTraversalCallback
+vsdk.toolkit.environment.geometry.elements.ElementFlags
+vsdk.toolkit.environment.geometry.elements.ElementTypes
+vsdk.toolkit.environment.geometry.elements.FaceColorTable
+vsdk.toolkit.environment.geometry.elements.Numeric
+vsdk.toolkit.environment.geometry.elements.Patch
+vsdk.toolkit.environment.geometry.elements.PatchIntersectionWorkspace
+vsdk.toolkit.environment.geometry.elements.RayExclusionSet
+vsdk.toolkit.environment.geometry.elements.RayHitFlag
+vsdk.toolkit.environment.geometry.elements.RpkRayHit
+vsdk.toolkit.environment.geometry.elements.RpkVertex
+vsdk.toolkit.environment.geometry.elements.VertexCompareFlags
