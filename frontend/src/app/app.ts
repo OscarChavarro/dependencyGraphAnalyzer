@@ -42,6 +42,12 @@ import { LfsSourcesApi } from './lfs/LfsSourcesApi';
 import { LfsSourceDownloadCoordinator, type LfsDownloadProgressState } from './lfs/LfsSourceDownloadCoordinator';
 import { LfsProgressDialogComponent } from './lfs/lfs-progress-dialog.component';
 import {
+  StructureNodeColorsApi,
+  type StructureColorsProjectKey,
+  type StructureNodeColors
+} from './nodeColors/StructureNodeColorsApi';
+import { StructureNodeColorOverlay } from './nodeColors/StructureNodeColorOverlay';
+import {
   RelationDialogComponent,
   RelationEndpointClickEvent,
   RelationLineCheckboxToggleEvent,
@@ -59,6 +65,10 @@ import { MenuOption } from './model/menu-option';
 })
 export class App implements OnInit, AfterViewInit, OnDestroy {
   private static readonly GRAPH_MODEL_SESSION_KEY = 'vsdk.graphModelSnapshot';
+  /** Project id under which the colors of the Debian analysis, which has no catalog entry, are stored. */
+  private static readonly DEBIAN_SYSTEM_PROJECT_ID = 'debianSystem';
+  /** Project id used when "create graph from cache" runs with no cached project selected. */
+  private static readonly DEFAULT_CACHE_PROJECT_ID = 'defaultCache';
   @ViewChild('workspaceArea')
   private workspaceAreaRef?: ElementRef<HTMLElement>;
 
@@ -134,6 +144,12 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
   private readonly floodingOperations = new FloodingOperations();
   private readonly packageGroupLookup: PackageGroupLookup;
   private readonly lfsSourceDownloadCoordinator: LfsSourceDownloadCoordinator;
+  private readonly structureNodeColorsApi: StructureNodeColorsApi;
+  private readonly structureNodeColorOverlay = new StructureNodeColorOverlay();
+  /** Stored colors of the structure nodes of the loaded project; re-applied to every new snapshot. */
+  private structureNodeColors: StructureNodeColors = new Map<string, string>();
+  /** Catalog id of the loaded project; with lastGraphGenerator it keys the stored structure colors. */
+  private activeProjectId: string | null = null;
   private readonly graphSelectionModel = new GraphModel();
   private pendingBackgroundColorSelection: string[] = [];
   private currentSvgFilename = 'structure.svg';
@@ -226,6 +242,7 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     this.backendBaseUrl = backendBaseUrl;
     this.endpointUrl = `${backendBaseUrl}/v1/updateGraph`;
     this.packageGroupLookup = new PackageGroupLookup(httpClient, backendBaseUrl);
+    this.structureNodeColorsApi = new StructureNodeColorsApi(httpClient, backendBaseUrl);
     this.lfsSourceDownloadCoordinator = new LfsSourceDownloadCoordinator(
       new LfsSourcesApi(httpClient, backendBaseUrl),
       (state) => (this.lfsProgressState = state),
@@ -340,17 +357,22 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
   public createGraphFromCache(): void {
     const selectedProject = this.cachedProjects.find((project) => project.id === this.selectedCachedProjectId);
     if (!selectedProject) {
-      this.updateGraphModel('CACHE_LOADER', this.defaultGroupsDefinitionFolder, []);
+      this.updateGraphModel('CACHE_LOADER', App.DEFAULT_CACHE_PROJECT_ID, this.defaultGroupsDefinitionFolder, []);
       return;
     }
     const cacheFiles = selectedProject.extra
       ? [selectedProject.cacheFile, selectedProject.extra]
       : [selectedProject.cacheFile];
-    this.updateGraphModel('CACHE_LOADER', selectedProject.groupsDefinitionFolder, cacheFiles);
+    this.updateGraphModel('CACHE_LOADER', selectedProject.id, selectedProject.groupsDefinitionFolder, cacheFiles);
   }
 
   public analyzeDebianSystem(): void {
-    this.updateGraphModel('DEBIAN_PACKAGE_GENERATOR', this.defaultGroupsDefinitionFolder, []);
+    this.updateGraphModel(
+      'DEBIAN_PACKAGE_GENERATOR',
+      App.DEBIAN_SYSTEM_PROJECT_ID,
+      this.defaultGroupsDefinitionFolder,
+      []
+    );
   }
 
   public onCppProjectSelectionChange(event: Event): void {
@@ -374,7 +396,12 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
       this.errorMessage = this.t(this.i18nKeys.shell.CPP_PROJECT_REQUIRED);
       return;
     }
-    this.updateGraphModel('CPP_SOURCES', selectedProject.groupsDefinitionFolder, selectedProject.inputFolders);
+    this.updateGraphModel(
+      'CPP_SOURCES',
+      selectedProject.id,
+      selectedProject.groupsDefinitionFolder,
+      selectedProject.inputFolders
+    );
   }
 
   public analyzeJavaSources(): void {
@@ -385,6 +412,7 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     }
     this.updateGraphModel(
       'JAVA_SOURCES',
+      selectedProject.id,
       selectedProject.groupsDefinitionFolder,
       selectedProject.inputFolders,
       selectedProject.classpath ?? []
@@ -402,7 +430,12 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
       this.errorMessage = this.t(this.i18nKeys.shell.TYPESCRIPT_PROJECT_REQUIRED);
       return;
     }
-    this.updateGraphModel('TYPESCRIPT_SOURCES', selectedProject.groupsDefinitionFolder, selectedProject.inputFolders);
+    this.updateGraphModel(
+      'TYPESCRIPT_SOURCES',
+      selectedProject.id,
+      selectedProject.groupsDefinitionFolder,
+      selectedProject.inputFolders
+    );
   }
 
   public toggleSidePanel(): void {
@@ -746,6 +779,7 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
 
   private updateGraphModel(
     generator: GraphModelGenerator,
+    projectId: string,
     groupsDefinitionFolder: string,
     inputFolders: string[],
     classpath: string[] = []
@@ -753,6 +787,8 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     if (this.isLoading) {
       return;
     }
+    this.activeProjectId = projectId;
+    this.structureNodeColors = new Map<string, string>();
     this.lastGraphGenerator = generator;
     this.lastInputFolders = [...inputFolders];
     this.lastClasspath = [...classpath];
@@ -773,6 +809,7 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
           this.setGraphModelSnapshot(response.graphModel);
           this.applySelection([]);
           this.selectedNodeActionMenuInteractionTechnique?.closeMenu();
+          this.loadStructureNodeColors();
           queueMicrotask(() => this.loadAndRenderGraphSvg('structure.svg', 0));
         } catch {
           this.errorMessage = `${this.t(this.i18nKeys.shell.GRAPH_UPDATE_ERROR)} (post-process)`;
@@ -995,7 +1032,9 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
     this.httpClient.post<UpdateGraphModelResponse>(this.endpointUrl, payload).subscribe({
       next: (response) => {
         try {
-          this.setGraphModelSnapshot(response.graphModel);
+          this.setGraphModelSnapshot(
+            this.structureNodeColorOverlay.apply(response.graphModel, this.structureNodeColors)
+          );
           this.applySelection([]);
           this.selectedNodeActionMenuInteractionTechnique?.closeMenu();
           this.menuRenderer?.close();
@@ -1389,7 +1428,10 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
             classpath: this.lastClasspath
           }
         : null;
-      sessionStorage.setItem(App.GRAPH_MODEL_SESSION_KEY, JSON.stringify({ graphModel: snapshot, request }));
+      sessionStorage.setItem(
+        App.GRAPH_MODEL_SESSION_KEY,
+        JSON.stringify({ graphModel: snapshot, request, projectId: this.activeProjectId })
+      );
     } catch {
       // Ignore storage errors to keep UI functional.
     }
@@ -1407,6 +1449,74 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
       this.lastInputFolders = [...(request.inputFolders ?? [])];
       this.lastClasspath = [...(request.classpath ?? [])];
     }
+    this.activeProjectId = this.getProjectIdFromSession();
+    if (snapshot) {
+      this.loadStructureNodeColors();
+    }
+  }
+
+  private getProjectIdFromSession(): string | null {
+    try {
+      const raw = sessionStorage.getItem(App.GRAPH_MODEL_SESSION_KEY);
+      const parsed: unknown = raw ? JSON.parse(raw) : null;
+      const projectId = (parsed as { projectId?: unknown } | null)?.projectId;
+      return typeof projectId === 'string' && projectId.trim().length > 0 ? projectId : null;
+    } catch {
+      // Ignore invalid session payloads.
+      return null;
+    }
+  }
+
+  private currentStructureColorsProjectKey(): StructureColorsProjectKey | null {
+    return this.activeProjectId ? { generator: this.lastGraphGenerator, projectId: this.activeProjectId } : null;
+  }
+
+  private isSameProjectKey(a: StructureColorsProjectKey, b: StructureColorsProjectKey | null): boolean {
+    return !!b && a.generator === b.generator && a.projectId === b.projectId;
+  }
+
+  /** Brings the stored structure node colors of the loaded project and applies them to the graph. */
+  private loadStructureNodeColors(): void {
+    const projectKey = this.currentStructureColorsProjectKey();
+    if (!projectKey) {
+      return;
+    }
+    this.structureNodeColorsApi.load(projectKey).subscribe({
+      next: (colors) => {
+        if (!this.isSameProjectKey(projectKey, this.currentStructureColorsProjectKey())) {
+          return;
+        }
+        this.structureNodeColors = colors;
+        const snapshot = this.graphModel ?? this.getGraphModelFromSession();
+        if (snapshot && colors.size > 0) {
+          this.setGraphModelSnapshot(this.structureNodeColorOverlay.apply(snapshot, colors));
+        }
+      },
+      error: (error: unknown) => {
+        this.errorMessage = this.extractApiErrorMessage(
+          error,
+          this.t(this.i18nKeys.shell.STRUCTURE_COLORS_LOAD_ERROR)
+        );
+      }
+    });
+  }
+
+  /** Stores in the backend the colors given to top level structure nodes; other nodes are not persisted. */
+  private persistStructureNodeColors(selectedNodes: string[], color: string): void {
+    const colors = this.structureNodeColorOverlay.pickStructureNodeColors(selectedNodes, color);
+    const projectKey = this.currentStructureColorsProjectKey();
+    if (colors.size === 0 || !projectKey) {
+      return;
+    }
+    this.structureNodeColors = new Map([...this.structureNodeColors, ...colors]);
+    this.structureNodeColorsApi.save(projectKey, colors).subscribe({
+      error: (error: unknown) => {
+        this.errorMessage = this.extractApiErrorMessage(
+          error,
+          this.t(this.i18nKeys.shell.STRUCTURE_COLORS_SAVE_ERROR)
+        );
+      }
+    });
   }
 
   private requireActiveGroupsDefinitionFolder(): string | null {
@@ -1545,6 +1655,7 @@ export class App implements OnInit, AfterViewInit, OnDestroy {
       }
     });
     this.applySelection(this.graphSelectionModel.selectedNodes);
+    this.persistStructureNodeColors(selectedNodes, color);
   }
 
   public onBackgroundColorDialogCanceled(): void {

@@ -241,6 +241,14 @@ export const SHELL_TRANSLATIONS = {
     en: 'Move to...',
     es: 'Mover a...'
   },
+  STRUCTURE_COLORS_LOAD_ERROR: {
+    en: 'Could not load the stored group colors of the project.',
+    es: 'No se pudieron cargar los colores de grupo guardados del proyecto.'
+  },
+  STRUCTURE_COLORS_SAVE_ERROR: {
+    en: 'Could not save the group color.',
+    es: 'No se pudo guardar el color del grupo.'
+  },
   MENU_SET_BACKGROUND_COLOR: {
     en: 'Set background color...',
     es: 'Fijar color de fondo...'
