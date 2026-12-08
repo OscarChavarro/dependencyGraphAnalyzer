@@ -29,3 +29,5 @@ vsdk/toolkit/environment/geometry/surface/SubdividedBezierPatch.h
 vsdk/toolkit/environment/geometry/surface/SubdividedBezierPatchNode.h
 vsdk/toolkit/environment/geometry/surface/_ParametricBiCubicPatchIntersector.cpp
 vsdk/toolkit/environment/geometry/surface/_ParametricBiCubicPatchIntersector.h
+vsdk/toolkit/animation/Md2AnimationListener.cpp
+vsdk/toolkit/animation/Md2AnimationListener.h

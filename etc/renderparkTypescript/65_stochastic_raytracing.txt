@@ -13,7 +13,7 @@ vsdk/toolkit/raycasting/stochasticRaytracing/Localline.ts
 vsdk/toolkit/raycasting/stochasticRaytracing/Mcrad.ts
 vsdk/toolkit/raycasting/stochasticRaytracing/McradP.ts
 vsdk/toolkit/raycasting/stochasticRaytracing/Nondiff.ts
-vsdk/toolkit/raycasting/stochasticRaytracing/Path.ts
+vsdk/toolkit/raycasting/stochasticRaytracing/StochasticRaytracingPath.ts
 vsdk/toolkit/raycasting/stochasticRaytracing/RandomWalkEstimatorKind.ts
 vsdk/toolkit/raycasting/stochasticRaytracing/RandomWalkEstimatorType.ts
 vsdk/toolkit/raycasting/stochasticRaytracing/RandomWalkFinalTracingRuntime.ts

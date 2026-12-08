@@ -13,8 +13,6 @@ vsdk/toolkit/raycasting/common/Raytools.cpp
 vsdk/toolkit/raycasting/common/Raytools.h
 vsdk/toolkit/raycasting/common/SimpleRaytracingPathNode.cpp
 vsdk/toolkit/raycasting/common/SimpleRaytracingPathNode.h
-vsdk/toolkit/raycasting/common/StratifiedSampling2D.cpp
-vsdk/toolkit/raycasting/common/StratifiedSampling2D.h
 vsdk/toolkit/raycasting/common/TentFilter.cpp
 vsdk/toolkit/raycasting/common/TentFilter.h
 vsdk/toolkit/raycasting/simple/RayCaster.cpp

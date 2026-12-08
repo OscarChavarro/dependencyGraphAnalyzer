@@ -67,3 +67,7 @@ vsdk.toolkit.io.geometry._ReaderPlyRecords.Ascii
 vsdk.toolkit.io.geometry._ReaderPlyRecords.Binary
 vsdk.toolkit.io.geometry._ReaderVrmlParser
 vsdk.toolkit.io.geometry._ReaderVrmlParser.Token
+vsdk.toolkit.io.geometry.ReaderObj.Reading
+vsdk.toolkit.io.geometry._ReaderObjLines
+vsdk.toolkit.io.geometry._ReaderObjMaterialLibrary
+vsdk.toolkit.io.geometry._ReaderObjMeshBuilder

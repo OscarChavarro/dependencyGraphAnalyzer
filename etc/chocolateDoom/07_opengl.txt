@@ -1,0 +1,7 @@
+[07_OPENGL]
+GL/gl.h
+GL/glu.h
+OpenGL/gl.h
+OpenGL/gl3.h
+OpenGL/glu.h
+glad/gl.h

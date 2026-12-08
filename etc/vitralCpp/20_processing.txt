@@ -7,3 +7,5 @@ vsdk/toolkit/processing/Containment.h
 vsdk/toolkit/processing/ImageProcessing.cpp
 vsdk/toolkit/processing/ImageProcessing.h
 vsdk/toolkit/processing/ProcessingElement.h
+vsdk/toolkit/render/LabelImageComposer.cpp
+vsdk/toolkit/render/LabelImageComposer.h

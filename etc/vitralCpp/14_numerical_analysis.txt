@@ -15,3 +15,13 @@ vsdk/toolkit/numericalAnalysis/polynomial/QuarticSolver.cpp
 vsdk/toolkit/numericalAnalysis/polynomial/QuarticSolver.h
 vsdk/toolkit/environment/scene/csg/CsgDyadic.cpp
 vsdk/toolkit/environment/scene/csg/CsgDyadic.h
+vsdk/toolkit/numericalAnalysis/cubatureRules/BoxCubatureRule.cpp
+vsdk/toolkit/numericalAnalysis/cubatureRules/BoxCubatureRule.h
+vsdk/toolkit/numericalAnalysis/cubatureRules/CubatureDegree.h
+vsdk/toolkit/numericalAnalysis/cubatureRules/CubatureFamily.h
+vsdk/toolkit/numericalAnalysis/cubatureRules/CubatureRule.cpp
+vsdk/toolkit/numericalAnalysis/cubatureRules/CubatureRule.h
+vsdk/toolkit/numericalAnalysis/cubatureRules/QuadrilateralCubatureRule.cpp
+vsdk/toolkit/numericalAnalysis/cubatureRules/QuadrilateralCubatureRule.h
+vsdk/toolkit/numericalAnalysis/cubatureRules/TriangleCubatureRule.cpp
+vsdk/toolkit/numericalAnalysis/cubatureRules/TriangleCubatureRule.h

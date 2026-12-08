@@ -1,5 +1,2 @@
 [02_CPP_PARALLEL]
-memory
-atomic
 pthread.h
-thread

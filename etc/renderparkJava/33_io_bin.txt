@@ -1,4 +1,0 @@
-[33_IO_BIN]
-vsdk.toolkit.io.bin.MgfSceneBuildFormat
-vsdk.toolkit.io.bin.MgfSceneBuildReader
-vsdk.toolkit.io.bin.MgfSceneBuildWriter

@@ -1,0 +1,6 @@
+[132_DOOM_MEDIA_SOUND]
+doom/media/Sound.cpp
+doom/media/Sound.h
+doom/media/SoundChannel.h
+doom/media/SoundDefs.h
+doom/media/SoundListener.h

@@ -1,0 +1,11 @@
+[13_ENVIRONMENT_ACTOR]
+environment/actor/ChaseState.h
+environment/actor/CollisionBox.h
+environment/actor/HandleSlot.h
+environment/actor/HandleTable.h
+environment/actor/SceneSprite.h
+environment/actor/SpriteFrameDefs.h
+environment/actor/ViewSprite.h
+environment/actor/WeakHandle.h
+environment/actor/SectorActors.cpp
+environment/actor/SectorActors.h

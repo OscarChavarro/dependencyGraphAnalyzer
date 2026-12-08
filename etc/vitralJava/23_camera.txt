@@ -2,3 +2,4 @@
 vsdk.toolkit.environment.camera.Camera
 vsdk.toolkit.environment.camera.CameraSnapshot
 vsdk.toolkit.environment.camera.Camera.ClippedLine3DResult
+vsdk.toolkit.environment.camera.CameraRaySampler

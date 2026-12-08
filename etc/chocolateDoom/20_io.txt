@@ -3,6 +3,10 @@ io/config/ConfigDirectories.cpp
 io/config/ConfigDirectories.h
 io/config/ConfigPersistence.cpp
 io/config/ConfigPersistence.h
+io/config/ConfigSaver.cpp
+io/config/ConfigSaver.h
+io/config/ControllerMappingFile.cpp
+io/config/ControllerMappingFile.h
 io/config/ResponseFile.cpp
 io/config/ResponseFile.h
 io/config/ResponseFileWriter.cpp
@@ -24,7 +28,6 @@ io/music/FlacMetadata.h
 io/music/MidiFilePersistence.cpp
 io/music/MidiFilePersistence.h
 io/music/Mus2Mid.cpp
-io/music/Mus2Mid.h
 io/music/MusicMetadataPersistence.cpp
 io/music/MusicMetadataPersistence.h
 io/music/MusicPackPersistence.cpp

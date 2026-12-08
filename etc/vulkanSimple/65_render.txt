@@ -2,3 +2,12 @@
 vsdk/toolkit/render/RenderingElement.h
 vsdk/toolkit/render/hiddenLine/HiddenLineRenderer.cpp
 vsdk/toolkit/render/hiddenLine/HiddenLineRenderer.h
+vsdk/toolkit/render/ClipSpaceLineProjector.cpp
+vsdk/toolkit/render/ClipSpaceLineProjector.h
+vsdk/toolkit/render/HomogeneousClipper.cpp
+vsdk/toolkit/render/HomogeneousClipper.h
+vsdk/toolkit/render/hiddenLine/ParallelHiddenLineRenderer.cpp
+vsdk/toolkit/render/hiddenLine/ParallelHiddenLineRenderer.h
+vsdk/toolkit/render/hiddenLine/ParallelHiddenLineTimings.cpp
+vsdk/toolkit/render/hiddenLine/ParallelHiddenLineTimings.h
+vsdk/toolkit/render/hiddenLine/_AppelRenderGeneration.h

@@ -1,13 +1,2 @@
 [11_ENVIRONMENT_MATH]
-environment/math/Fixed.cpp
-environment/math/Fixed.h
-environment/math/FixedDefs.h
-environment/math/FixedVector3.h
 environment/math/RandomSequence.h
-environment/math/Tables.cpp
-environment/math/Tables.h
-environment/math/TablesDefs.h
-environment/math/tables/finesine.h
-environment/math/tables/finetangent.h
-environment/math/tables/gammatable.h
-environment/math/tables/tantoangle.h

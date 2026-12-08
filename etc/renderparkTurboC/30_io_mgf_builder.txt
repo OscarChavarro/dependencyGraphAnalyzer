@@ -1,8 +1,4 @@
 [30_IO_MGF_BUILDER]
 vsdk/toolkit/io/mgfBuilder/MgfMaterialDefinition.cpp
 vsdk/toolkit/io/mgfBuilder/MgfMaterialDefinition.h
-vsdk/toolkit/io/mgfBuilder/MgfMaterialLobe.cpp
-vsdk/toolkit/io/mgfBuilder/MgfMaterialLobe.h
 vsdk/toolkit/io/mgfBuilder/MgfSceneBuilder.h
-vsdk/toolkit/io/mgfBuilder/MgfSceneBuilderPair.cpp
-vsdk/toolkit/io/mgfBuilder/MgfSceneBuilderPair.h

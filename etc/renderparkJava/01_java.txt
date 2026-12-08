@@ -47,18 +47,13 @@ java.lang.SuppressWarnings
 java.lang.Thread
 java.lang.ThreadLocal
 java.lang.Throwable
-java.lang.invoke.MethodHandle
-java.lang.invoke.MethodType
 java.lang.reflect.Method
 java.net.URL
 java.nio.ByteBuffer
-java.nio.charset.StandardCharsets
-java.nio.file.Path
 java.text.DecimalFormat
 java.text.FieldPosition
 java.util.ArrayDeque
 java.util.ArrayList
-java.util.Arrays
 java.util.HashMap
 java.util.IdentityHashMap
 java.util.List
@@ -79,3 +74,5 @@ java.util.function.BiConsumer
 java.util.function.Consumer
 java.util.function.IntConsumer
 java.util.function.Supplier
+java.math.BigDecimal
+java.math.MathContext

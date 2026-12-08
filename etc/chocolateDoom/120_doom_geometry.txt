@@ -1,0 +1,3 @@
+[120_DOOM_GEOMETRY]
+doom/environment/geometry/doom/DoomMapSkies.cpp
+doom/environment/geometry/doom/DoomMapSkies.h

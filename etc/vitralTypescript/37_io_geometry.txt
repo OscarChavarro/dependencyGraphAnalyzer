@@ -63,3 +63,7 @@ vsdk/toolkit/io/geometry/_ReaderPlyHeader.ts
 vsdk/toolkit/io/geometry/_ReaderPlyRecords.ts
 vsdk/toolkit/io/geometry/_ReaderVrmlNode.ts
 vsdk/toolkit/io/geometry/_ReaderVrmlParser.ts
+vsdk/toolkit/io/geometry/_ReaderObjLines.ts
+vsdk/toolkit/io/geometry/_ReaderObjMaterialLibrary.ts
+vsdk/toolkit/io/geometry/_ReaderObjMeshBuilder.ts
+vsdk/toolkit/io/geometry/_ReaderObjVertex.ts

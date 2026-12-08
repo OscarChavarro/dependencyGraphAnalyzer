@@ -1,3 +1,7 @@
 [66_IO_GUI]
 vsdk/toolkit/io/gui/DialogPersistence.cpp
 vsdk/toolkit/io/gui/DialogPersistence.h
+vsdk/toolkit/io/gui/GuiPersistence.cpp
+vsdk/toolkit/io/gui/GuiPersistence.h
+vsdk/toolkit/io/SocketGuiViewerCommandReceiver.cpp
+vsdk/toolkit/io/SocketGuiViewerCommandReceiver.h

@@ -5,7 +5,6 @@ media/sound/opl/Opl.h
 media/sound/opl/OplCallbackQueue.h
 media/sound/opl/OplDefs.h
 media/sound/opl/OplDriver.h
-media/sound/opl/OplInternal.h
 media/sound/opl/OplInternalDefs.h
 media/sound/opl/OplLinux.cpp
 media/sound/opl/OplLinux.h
@@ -13,8 +12,8 @@ media/sound/opl/OplQueueEntry.h
 media/sound/opl/OplQueues.cpp
 media/sound/opl/OplQueues.h
 media/sound/opl/OplQueuesDefs.h
-media/sound/opl/OplSdl.cpp
-media/sound/opl/OplSdl.h
+media/sound/opl/OplMixer.cpp
+media/sound/opl/OplMixer.h
 media/sound/opl/OplTimer.h
 media/sound/opl/OplTimerThread.cpp
 media/sound/opl/OplTimerThread.h
@@ -43,10 +42,9 @@ media/sound/opl/emulator/wf_rom.h
 media/sound/pcsound/PcSound.cpp
 media/sound/pcsound/PcSound.h
 media/sound/pcsound/PcSoundDefs.h
-media/sound/pcsound/PcSoundInternal.h
 media/sound/pcsound/PcSoundInternalDefs.h
 media/sound/pcsound/PcSoundLinux.cpp
 media/sound/pcsound/PcSoundLinux.h
-media/sound/pcsound/PcSoundSdl.cpp
-media/sound/pcsound/PcSoundSdl.h
+media/sound/pcsound/PcSoundMixer.cpp
+media/sound/pcsound/PcSoundMixer.h
 media/sound/pcsound/PcsoundDriver.h

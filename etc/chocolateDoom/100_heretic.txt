@@ -1,6 +1,6 @@
 [100_HERETIC]
 heretic/core/DemoState.h
-heretic/core/DoomDef.h
+heretic/core/GameIdentity.h
 heretic/core/DoomDefDefs.h
 heretic/core/DoomMain.cpp
 heretic/core/DoomMain.h
@@ -96,6 +96,7 @@ heretic/media/Sounds.h
 heretic/media/SoundsDefs.h
 heretic/media/heretic_icon.h
 heretic/model/Actions.h
+heretic/model/AmbientSequence.h
 heretic/model/Anim.h
 heretic/model/BodyQueue.h
 heretic/model/DegenMobj.h
@@ -115,6 +116,7 @@ heretic/model/MobjAnimation.h
 heretic/model/MobjFlags.h
 heretic/model/Pic.h
 heretic/model/PlayLocal.h
+heretic/model/GameDefinition.h
 heretic/model/PlayLocalDefs.h
 heretic/model/ScreenLayout.h
 heretic/model/Sector.h
@@ -271,6 +273,8 @@ heretic/player/weapons/BlasterSkullRodWeapons.cpp
 heretic/player/weapons/BlasterSkullRodWeapons.h
 heretic/player/weapons/ChickenBeakWeapon.cpp
 heretic/player/weapons/ChickenBeakWeapon.h
+heretic/player/weapons/Items.cpp
+heretic/player/weapons/Items.h
 heretic/player/weapons/PhoenixMaceWeapons.cpp
 heretic/player/weapons/PhoenixMaceWeapons.h
 heretic/player/weapons/PspDef.h
@@ -305,6 +309,7 @@ heretic/things/ScreenEvents.h
 heretic/things/Teleport.cpp
 heretic/things/Teleport.h
 heretic/ui/Screens.h
+heretic/ui/ScreenState.h
 heretic/ui/TitleLoop.cpp
 heretic/ui/TitleLoop.h
 heretic/ui/automap/AutoMap.cpp
@@ -328,6 +333,7 @@ heretic/ui/hud/ChatDefs.h
 heretic/ui/hud/Cheat.h
 heretic/ui/hud/InventoryBar.cpp
 heretic/ui/hud/InventoryBar.h
+heretic/ui/hud/InventoryCursor.h
 heretic/ui/hud/StatusBar.cpp
 heretic/ui/hud/StatusBar.h
 heretic/ui/hud/StatusBarNumbers.cpp
@@ -404,3 +410,4 @@ heretic/world/movers/Plat.h
 heretic/world/movers/Plats.cpp
 heretic/world/movers/Plats.h
 heretic/world/movers/VlDoor.h
+heretic/ui/automap/MPoint.h

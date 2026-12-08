@@ -20,3 +20,4 @@ vsdk/toolkit/app/options/OptionsGroupRender.ts
 vsdk/toolkit/app/options/OptionsGroupStochasticRaytracing.ts
 vsdk/toolkit/app/options/OptionsGroupStochasticRelaxationRadiosity.ts
 vsdk/toolkit/app/options/OptionsGroupToneMapping.ts
+vsdk/toolkit/options/RpkConfiguration.ts

@@ -2,10 +2,12 @@
 vsdk/toolkit/environment/geometry/elements/Element.ts
 vsdk/toolkit/environment/geometry/elements/ElementFlags.ts
 vsdk/toolkit/environment/geometry/elements/ElementTypes.ts
+vsdk/toolkit/environment/geometry/elements/ExcludableGeometry.ts
 vsdk/toolkit/environment/geometry/elements/FaceColorTable.ts
+vsdk/toolkit/environment/geometry/elements/Numeric.ts
 vsdk/toolkit/environment/geometry/elements/Patch.ts
 vsdk/toolkit/environment/geometry/elements/RayExclusionSet.ts
-vsdk/toolkit/environment/geometry/elements/RayHit.ts
 vsdk/toolkit/environment/geometry/elements/RayHitFlag.ts
-vsdk/toolkit/environment/geometry/elements/Vertex.ts
+vsdk/toolkit/environment/geometry/elements/RpkRayHit.ts
+vsdk/toolkit/environment/geometry/elements/RpkVertex.ts
 vsdk/toolkit/environment/geometry/elements/VertexCompareFlags.ts

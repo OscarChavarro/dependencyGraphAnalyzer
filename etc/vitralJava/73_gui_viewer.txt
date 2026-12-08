@@ -1,0 +1,10 @@
+[73_GUI_VIEWER]
+vsdk.toolkit.gui.viewer.md2.Md2ViewerCornerLabel
+vsdk.toolkit.gui.viewer.md2.Md2ViewerElementPath
+vsdk.toolkit.gui.viewer.md2.Md2ViewerElementPath.Element
+vsdk.toolkit.gui.viewer.md2.Md2ViewerElementPath.Segment
+vsdk.toolkit.gui.viewer.md2.Md2ViewerSelection
+vsdk.toolkit.gui.viewer.md2.Md2ViewerSelectionGeometry
+vsdk.toolkit.gui.viewer.md2.Md2ViewerSelectionGeometry.CommandList
+vsdk.toolkit.gui.viewer.md2.Md2ViewerSelectionGeometry.Pose
+vsdk.toolkit.gui.viewer.md2.Md2ViewerSelectionKind

@@ -3,3 +3,6 @@ vsdk.toolkit.gui.dialog.InformationDialog
 vsdk.toolkit.gui.dialog.components.DialogFileFilter
 vsdk.toolkit.gui.dialog.components.DialogTreeNode
 vsdk.toolkit.gui.dialog.runtime.DialogSession
+vsdk.toolkit.gui.dialog.components.DialogTreeRows
+vsdk.toolkit.gui.dialog.components.DialogTreeRows.Row
+vsdk.toolkit.gui.dialog.runtime.DialogFormLayout

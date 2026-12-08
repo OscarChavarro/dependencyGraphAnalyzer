@@ -15,3 +15,15 @@ vsdk/toolkit/io/wrapper/PipeOutputStream.h
 vsdk/toolkit/io/wrapper/StreamOpenMode.h
 vsdk/toolkit/io/wrapper/Vector3DPrinter.cpp
 vsdk/toolkit/io/wrapper/Vector3DPrinter.h
+vsdk/toolkit/io/FilePersistenceElement.cpp
+vsdk/toolkit/io/FilePersistenceElement.h
+vsdk/toolkit/io/MonitoredPersistenceElement.cpp
+vsdk/toolkit/io/MonitoredPersistenceElement.h
+vsdk/toolkit/io/PersistenceEvent.cpp
+vsdk/toolkit/io/PersistenceEvent.h
+vsdk/toolkit/io/PersistenceEventSink.cpp
+vsdk/toolkit/io/PersistenceEventSink.h
+vsdk/toolkit/io/PersistenceLabel.cpp
+vsdk/toolkit/io/PersistenceLabel.h
+vsdk/toolkit/io/RingBufferPersistenceEventSink.cpp
+vsdk/toolkit/io/RingBufferPersistenceEventSink.h

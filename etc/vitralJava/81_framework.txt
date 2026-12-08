@@ -2,3 +2,5 @@
 vsdk.framework.Component
 vsdk.framework.shapeMatching.plugins.ShapeDescriptor2DGeneratorFourier
 vsdk.framework.shapeMatching.ShapeDescriptor2DGenerator
+vsdk.framework.shapeMatching.ShapeDescriptor3DGenerator
+vsdk.framework.shapeMatching.plugins.ShapeDescriptor3DGeneratorSphericalHarmonics

@@ -4,7 +4,6 @@ vsdk/toolkit/common/EntityEvent.ts
 vsdk/toolkit/common/EntityListener.ts
 vsdk/toolkit/common/FundamentalEntity.ts
 vsdk/toolkit/common/ModelElement.ts
-vsdk/toolkit/common/Random48.ts
 vsdk/toolkit/common/VSDK.ts
 vsdk/toolkit/common/VSDKException.ts
 vsdk/toolkit/common/VSDKFatalException.ts

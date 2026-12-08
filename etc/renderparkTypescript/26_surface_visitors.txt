@@ -1,0 +1,2 @@
+[26_SURFACE_VISITORS]
+vsdk/toolkit/environment/geometry/elements/PatchVisitor.ts

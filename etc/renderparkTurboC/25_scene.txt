@@ -1,8 +1,6 @@
 [25_SCENE]
 vsdk/toolkit/scene/Background.cpp
 vsdk/toolkit/scene/Background.h
-vsdk/toolkit/scene/Camera.cpp
-vsdk/toolkit/scene/Camera.h
 vsdk/toolkit/scene/ConstantColorBackground.cpp
 vsdk/toolkit/scene/ConstantColorBackground.h
 vsdk/toolkit/scene/DirectPotentialTable.cpp
@@ -13,8 +11,6 @@ vsdk/toolkit/scene/FaceVisibilityTable.cpp
 vsdk/toolkit/scene/FaceVisibilityTable.h
 vsdk/toolkit/scene/PatchClusterOctreeNode.cpp
 vsdk/toolkit/scene/PatchClusterOctreeNode.h
-vsdk/toolkit/scene/Plane.cpp
-vsdk/toolkit/scene/Plane.h
 vsdk/toolkit/scene/Polygon.h
 vsdk/toolkit/scene/RadianceElementTable.cpp
 vsdk/toolkit/scene/RadianceElementTable.h
@@ -28,6 +24,8 @@ vsdk/toolkit/scene/SceneFaceRayTest.cpp
 vsdk/toolkit/scene/SceneFaceRayTest.h
 vsdk/toolkit/scene/SceneQuery.cpp
 vsdk/toolkit/scene/SceneQuery.h
+vsdk/toolkit/scene/SceneRadiometry.cpp
+vsdk/toolkit/scene/SceneRadiometry.h
 vsdk/toolkit/scene/VoxelData.cpp
 vsdk/toolkit/scene/VoxelData.h
 vsdk/toolkit/scene/VoxelDataFlags.h

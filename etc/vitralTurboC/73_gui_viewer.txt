@@ -1,0 +1,10 @@
+[73_GUI_VIEWER]
+vsdk/toolkit/gui/viewer/md2/Md2ViewerCornerLabel.cpp
+vsdk/toolkit/gui/viewer/md2/Md2ViewerCornerLabel.h
+vsdk/toolkit/gui/viewer/md2/Md2ViewerElementPath.cpp
+vsdk/toolkit/gui/viewer/md2/Md2ViewerElementPath.h
+vsdk/toolkit/gui/viewer/md2/Md2ViewerSelection.cpp
+vsdk/toolkit/gui/viewer/md2/Md2ViewerSelection.h
+vsdk/toolkit/gui/viewer/md2/Md2ViewerSelectionGeometry.cpp
+vsdk/toolkit/gui/viewer/md2/Md2ViewerSelectionGeometry.h
+vsdk/toolkit/gui/viewer/md2/Md2ViewerSelectionKind.h

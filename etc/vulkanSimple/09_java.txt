@@ -88,3 +88,12 @@ java/util/_HashMapEntry.h
 java/util/_TreeMapEntry.h
 java/util/concurrent/locks/Condition.h
 java/util/concurrent/locks/ReentrantLock.h
+java/lang/Void.h
+java/util/Random.h
+java/util/concurrent/Callable.h
+java/util/concurrent/ConcurrentLinkedQueue.h
+java/util/concurrent/ExecutionException.h
+java/util/concurrent/ExecutorService.h
+java/util/concurrent/Executors.cpp
+java/util/concurrent/Executors.h
+java/util/concurrent/Future.h

@@ -11,3 +11,11 @@ doom/model/Sector.h
 doom/model/SurfaceAnim.h
 doom/model/SurfaceCatalog.h
 doom/things/MobjsDefs.h
+doom/model/SectorLineIndex.cpp
+doom/model/SectorLineIndex.h
+doom/monsters/SectorSounds.cpp
+doom/monsters/SectorSounds.h
+doom/world/SectorMovers.cpp
+doom/world/SectorMovers.h
+doom/world/SectorSoundOrigins.cpp
+doom/world/SectorSoundOrigins.h

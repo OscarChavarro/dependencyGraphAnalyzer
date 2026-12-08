@@ -1,6 +1,0 @@
-[05_SDL]
-SDL.h
-SDL_gamecontroller.h
-SDL_joystick.h
-SDL_mixer.h
-SDL_thread.h

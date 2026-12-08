@@ -1,7 +1,9 @@
 [50_NET]
 net/NetDefs.h
+net/Network.h
 net/client/NetClient.cpp
 net/client/NetClient.h
+net/client/TicReceiver.h
 net/client/NetClientDefs.h
 net/client/NetClientHandshake.cpp
 net/client/NetClientHandshake.h
@@ -54,6 +56,8 @@ net/server/NetServerTicWindow.cpp
 net/server/NetServerTicWindow.h
 net/session/NetCommon.cpp
 net/session/NetCommon.h
+net/session/NetLog.cpp
+net/session/NetLog.h
 net/session/NetCommonDefs.h
 net/session/NetConnection.h
 net/transport/NetAddr.h
@@ -63,6 +67,7 @@ net/transport/NetIo.h
 net/transport/NetIoDefs.h
 net/transport/NetLoop.cpp
 net/transport/NetLoop.h
+net/transport/NetLoopEnd.h
 net/transport/NetLoopDefs.h
 net/transport/NetModule.h
 net/transport/NetUdp.cpp

@@ -1,5 +1,3 @@
 [14_LINEAL_ALGEBRA]
 vsdk/toolkit/common/linealAlgebra/Jacobian.cpp
 vsdk/toolkit/common/linealAlgebra/Jacobian.h
-vsdk/toolkit/environment/geometry/elements/Numeric.cpp
-vsdk/toolkit/environment/geometry/elements/Numeric.h

@@ -3,3 +3,4 @@ jackson/databind/JsonNode.cpp
 jackson/databind/JsonNode.h
 jackson/databind/ObjectMapper.cpp
 jackson/databind/ObjectMapper.h
+jackson/core/JsonProcessingException.h

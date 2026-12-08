@@ -3,8 +3,11 @@ vsdk/toolkit/environment/geometry/elements/Element.cpp
 vsdk/toolkit/environment/geometry/elements/Element.h
 vsdk/toolkit/environment/geometry/elements/ElementFlags.h
 vsdk/toolkit/environment/geometry/elements/ElementTypes.h
+vsdk/toolkit/environment/geometry/elements/ExcludableGeometry.h
 vsdk/toolkit/environment/geometry/elements/FaceColorTable.cpp
 vsdk/toolkit/environment/geometry/elements/FaceColorTable.h
+vsdk/toolkit/environment/geometry/elements/Numeric.cpp
+vsdk/toolkit/environment/geometry/elements/Numeric.h
 vsdk/toolkit/environment/geometry/elements/Patch.cpp
 vsdk/toolkit/environment/geometry/elements/Patch.h
 vsdk/toolkit/environment/geometry/elements/PatchConstants.h
@@ -15,5 +18,5 @@ vsdk/toolkit/environment/geometry/elements/RpkRayHit.h
 vsdk/toolkit/environment/geometry/elements/RpkVertex.cpp
 vsdk/toolkit/environment/geometry/elements/RpkVertex.h
 vsdk/toolkit/environment/geometry/elements/VertexCompareFlags.h
-vsdk/toolkit/environment/geometry/elements/Numeric.cpp
-vsdk/toolkit/environment/geometry/elements/Numeric.h
+vsdk/toolkit/environment/geometry/elements/PatchVisitor.cpp
+vsdk/toolkit/environment/geometry/elements/PatchVisitor.h

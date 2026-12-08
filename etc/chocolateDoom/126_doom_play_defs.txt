@@ -1,0 +1,16 @@
+[126_DOOM_PLAY_DEFS]
+doom/model/PlayLocal.h
+doom/model/PlayLocalDefs.h
+doom/physics/Intercept.h
+doom/physics/InterceptTarget.h
+doom/world/Button.h
+doom/world/SpecialsDefs.h
+doom/world/SwitchList.h
+doom/world/lights/FireFlicker.h
+doom/world/lights/Glow.h
+doom/world/lights/LightFlash.h
+doom/world/lights/Strobe.h
+doom/world/movers/Ceiling.h
+doom/world/movers/FloorMove.h
+doom/world/movers/Plat.h
+doom/world/movers/VlDoor.h

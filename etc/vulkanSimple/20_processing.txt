@@ -3,3 +3,5 @@ vsdk/toolkit/processing/ComputationalGeometry.cpp
 vsdk/toolkit/processing/ComputationalGeometry.h
 vsdk/toolkit/processing/Containment.h
 vsdk/toolkit/processing/ProcessingElement.h
+vsdk/toolkit/render/LabelImageComposer.cpp
+vsdk/toolkit/render/LabelImageComposer.h

@@ -6,3 +6,4 @@ vsdk/toolkit/gui/Controller.h
 vsdk/toolkit/gui/KeyEvent.cpp
 vsdk/toolkit/gui/KeyEvent.h
 vsdk/toolkit/gui/MouseEvent.h
+vsdk/toolkit/gui/CameraController.cpp

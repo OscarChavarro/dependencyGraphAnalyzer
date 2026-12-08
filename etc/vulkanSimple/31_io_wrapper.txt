@@ -1,3 +1,7 @@
 [31_IO_WRAPPER]
 vsdk/toolkit/io/PersistenceElement.cpp
 vsdk/toolkit/io/PersistenceElement.h
+vsdk/toolkit/io/FilePersistenceElement.cpp
+vsdk/toolkit/io/FilePersistenceElement.h
+vsdk/toolkit/io/PersistenceLabel.cpp
+vsdk/toolkit/io/PersistenceLabel.h

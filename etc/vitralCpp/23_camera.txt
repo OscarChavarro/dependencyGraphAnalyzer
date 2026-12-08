@@ -2,3 +2,5 @@
 vsdk/toolkit/environment/camera/Camera.cpp
 vsdk/toolkit/environment/camera/Camera.h
 vsdk/toolkit/environment/camera/CameraSnapshot.h
+vsdk/toolkit/environment/camera/CameraRaySampler.cpp
+vsdk/toolkit/environment/camera/CameraRaySampler.h

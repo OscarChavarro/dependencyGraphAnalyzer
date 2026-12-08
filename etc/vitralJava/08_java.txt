@@ -114,3 +114,15 @@ java.util.function.BiPredicate
 java.util.function.DoubleFunction
 java.util.function.Predicate
 java.nio.ByteOrder
+java.io.BufferedWriter
+java.io.OutputStreamWriter
+java.io.Writer
+java.lang.AutoCloseable
+java.lang.InterruptedException
+java.lang.StackWalker
+java.net.Socket
+java.util.Deque
+java.util.Queue
+java.util.concurrent.ArrayBlockingQueue
+java.util.concurrent.TimeUnit
+java.util.concurrent.atomic.AtomicBoolean

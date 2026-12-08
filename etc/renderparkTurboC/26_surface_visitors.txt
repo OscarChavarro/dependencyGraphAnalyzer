@@ -1,0 +1,3 @@
+[26_SURFACE_VISITORS]
+vsdk/toolkit/environment/geometry/elements/PatchVisitor.h
+vsdk/toolkit/environment/geometry/elements/PatchVisitor.cpp

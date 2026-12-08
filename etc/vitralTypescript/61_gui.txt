@@ -22,3 +22,4 @@ vsdk/toolkit/gui/visualAnalytics/PercentageWheelWidget.ts
 vsdk/toolkit/gui/visualAnalytics/PercentageWheelWidgetController.ts
 vsdk/toolkit/gui/visualAnalytics/VisualDoubleVariable.ts
 vsdk/toolkit/gui/visualAnalytics/VisualVariableSet.ts
+vsdk/toolkit/gui/controllers/GuiViewerController.ts

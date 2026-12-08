@@ -2,6 +2,8 @@
 arpa/inet.h
 dirent.h
 fcntl.h
+linux/input.h
+linux/joystick.h
 linux/kd.h
 netdb.h
 netinet/in.h
@@ -9,9 +11,11 @@ poll.h
 pthread.h
 regex.h
 strings.h
+sys/inotify.h
 sys/io.h
 sys/ioctl.h
-sys/mman.h
+sys/ipc.h
+sys/shm.h
 sys/socket.h
 sys/stat.h
 sys/types.h

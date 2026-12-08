@@ -7,8 +7,7 @@ strife/core/DoomDef.h
 strife/core/DoomMain.cpp
 strife/core/DoomMain.h
 strife/core/DoomMainDefs.h
-strife/core/DoomStat.cpp
-strife/core/DoomStat.h
+strife/core/GameIdentity.h
 strife/core/DoomStatDefs.h
 strife/core/DoomStrings.cpp
 strife/core/DoomStrings.h
@@ -81,6 +80,8 @@ strife/dehacked/DehWeapon.h
 strife/dehacked/MiscSettingsEntry.h
 strife/devices/CheatResponder.cpp
 strife/devices/CheatResponder.h
+strife/devices/CheatCodes.cpp
+strife/devices/CheatCodes.h
 strife/devices/GameInput.cpp
 strife/devices/GameInput.h
 strife/io/StartupFiles.cpp
@@ -128,8 +129,12 @@ strife/model/Mobj.h
 strife/model/MobjAnimation.h
 strife/model/MobjFlags.h
 strife/model/PlayLocal.h
+strife/model/GameRules.cpp
+strife/model/GameRules.h
+strife/model/GameDefinition.h
 strife/model/PlayLocalDefs.h
 strife/model/Sector.h
+strife/model/SaveSlotPaths.h
 strife/model/SurfaceCatalog.h
 strife/model/Thinker.h
 strife/model/ThinkerDefs.h

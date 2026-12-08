@@ -3,3 +3,5 @@ vsdk/toolkit/environment/geometry/curve/Curve.cpp
 vsdk/toolkit/environment/geometry/curve/Curve.h
 vsdk/toolkit/environment/geometry/curve/ParametricCurve.cpp
 vsdk/toolkit/environment/geometry/curve/ParametricCurve.h
+vsdk/toolkit/environment/geometry/curve/PolylineSet.cpp
+vsdk/toolkit/environment/geometry/curve/PolylineSet.h

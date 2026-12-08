@@ -17,7 +17,6 @@ vsdk.toolkit.raycasting.stochasticRaytracing.Mcrad
 vsdk.toolkit.raycasting.stochasticRaytracing.McradP
 vsdk.toolkit.raycasting.stochasticRaytracing.Nondiff
 vsdk.toolkit.raycasting.stochasticRaytracing.ORACLE
-vsdk.toolkit.raycasting.stochasticRaytracing.Path
 vsdk.toolkit.raycasting.stochasticRaytracing.REFINE_ACTION
 vsdk.toolkit.raycasting.stochasticRaytracing.RandomWalkEstimatorKind
 vsdk.toolkit.raycasting.stochasticRaytracing.RandomWalkEstimatorType
@@ -48,6 +47,7 @@ vsdk.toolkit.raycasting.stochasticRaytracing.StochasticRaytracerCallbackData
 vsdk.toolkit.raycasting.stochasticRaytracing.StochasticRaytracingApproximation
 vsdk.toolkit.raycasting.stochasticRaytracing.StochasticRaytracingConfiguration
 vsdk.toolkit.raycasting.stochasticRaytracing.StochasticRaytracingMethod
+vsdk.toolkit.raycasting.stochasticRaytracing.StochasticRaytracingPath
 vsdk.toolkit.raycasting.stochasticRaytracing.StochasticRaytracingPathNode
 vsdk.toolkit.raycasting.stochasticRaytracing.StochasticRelaxation
 vsdk.toolkit.raycasting.stochasticRaytracing.StorageReadout

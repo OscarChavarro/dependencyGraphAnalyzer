@@ -1,0 +1,13 @@
+[14_QUASI_MONTE_CARLO]
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/Faure.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/FaureVariant.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/Halton.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/Niederreiter31.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/Niederreiter63.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/NiederreiterCore.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/ScrambledHalton.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/Sobol.ts
+vsdk/toolkit/numericalAnalysis/lowDiscrepancySequences/SobolDirectionNumbers.ts
+vsdk/toolkit/numericalAnalysis/monteCarlo/StratifiedSampling2D.ts
+vsdk/toolkit/numericalAnalysis/pseudoRandomNumberGeneration/Rand48.ts
+vsdk/toolkit/numericalAnalysis/pseudoRandomNumberGeneration/SplitMix64Sequence.ts

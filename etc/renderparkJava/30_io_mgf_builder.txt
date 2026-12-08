@@ -1,4 +1,3 @@
 [30_IO_MGF_BUILDER]
 vsdk.toolkit.io.mgfBuilder.MgfMaterialDefinition
 vsdk.toolkit.io.mgfBuilder.MgfSceneBuilder
-vsdk.toolkit.io.mgfBuilder.MgfSceneBuilderPair

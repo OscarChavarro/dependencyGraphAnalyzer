@@ -4,6 +4,7 @@ doom/core/FrameLoop.h
 doom/core/Game.h
 doom/core/GameSaveRequests.h
 doom/core/GameVersion.h
+doom/core/StartupArgs.h
 doom/core/ImageLoading.h
 doom/core/LevelSetup.h
 doom/core/LevelTransitions.h

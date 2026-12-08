@@ -36,3 +36,5 @@ app/options/OptionsGroupStochasticRelaxationRadiosity.cpp
 app/options/OptionsGroupStochasticRelaxationRadiosity.h
 app/options/OptionsGroupToneMapping.cpp
 app/options/OptionsGroupToneMapping.h
+vsdk/toolkit/options/RpkConfiguration.cpp
+vsdk/toolkit/options/RpkConfiguration.h

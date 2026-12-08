@@ -1,5 +1,4 @@
 [17_MEDIA_SAMPLE]
-media/sample/AudioDataProvider.cpp
 media/sample/AudioDataProvider.h
 media/sample/AudioFileStore.cpp
 media/sample/AudioFileStore.h
@@ -7,7 +6,6 @@ media/sample/FileMetadata.h
 media/sample/MusicPackTable.cpp
 media/sample/MusicPackTable.h
 media/sample/PcSpeakerSound.h
-media/sample/SoundSample.h
 media/sample/SubstMusic.h
 media/sample/midi/ChunkHeader.h
 media/sample/midi/MidiChannelEventData.h
@@ -22,4 +20,3 @@ media/sample/midi/MidiMetaEventData.h
 media/sample/midi/MidiSysExEventData.h
 media/sample/midi/MidiTrack.h
 media/sample/midi/MidiTrackIter.h
-media/sample/midi/MusHeader.h

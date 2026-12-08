@@ -15,7 +15,6 @@ cstdio
 cstdlib
 cstring
 ctime
-ctype.h
 cxxabi.h
 fenv.h
 limits
@@ -27,3 +26,6 @@ stdlib.h
 string.h
 type_traits
 typeinfo
+algorithm
+exception
+math.h

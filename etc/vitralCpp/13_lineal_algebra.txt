@@ -24,3 +24,6 @@ vsdk/toolkit/common/linealAlgebra/processing/Strategies.h
 vsdk/toolkit/common/linealAlgebra/CoordinateAxis.h
 vsdk/toolkit/common/linealAlgebra/CoordinateSystem.cpp
 vsdk/toolkit/common/linealAlgebra/CoordinateSystem.h
+vsdk/toolkit/common/linealAlgebra/Bounds2Di.h
+vsdk/toolkit/common/linealAlgebra/Vector2Di.h
+vsdk/toolkit/common/linealAlgebra/Vector3Di.h

@@ -1,5 +1,0 @@
-[52_RENDER_OPENGL]
-vsdk/toolkit/render/opengl/RenderOpenGL.h
-vsdk/toolkit/render/opengl/visualDebugTools/GlutDebugState.h
-vsdk/toolkit/render/opengl/visualDebugTools/GlutDebugTools.h
-vsdk/toolkit/render/opengl/visualDebugTools/GlutDebugToolsModel.h

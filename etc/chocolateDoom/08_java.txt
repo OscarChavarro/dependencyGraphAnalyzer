@@ -161,3 +161,4 @@ org/w3c/dom/NamedNodeMap.h
 org/w3c/dom/Node.cpp
 org/w3c/dom/Node.h
 org/w3c/dom/NodeList.h
+jackson/core/JsonProcessingException.h

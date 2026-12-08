@@ -1,13 +1,11 @@
 [25_SCENE]
 vsdk.toolkit.scene.Background
-vsdk.toolkit.scene.Camera
 vsdk.toolkit.scene.ConstantColorBackground
 vsdk.toolkit.scene.ConvexPolygon
 vsdk.toolkit.scene.DirectPotentialTable
 vsdk.toolkit.scene.FaceBoundsTable
 vsdk.toolkit.scene.FaceVisibilityTable
 vsdk.toolkit.scene.PatchClusterOctreeNode
-vsdk.toolkit.scene.Plane
 vsdk.toolkit.scene.RadianceElementTable
 vsdk.toolkit.scene.RadianceHierarchyLink
 vsdk.toolkit.scene.RadianceHierarchyView
@@ -18,3 +16,4 @@ vsdk.toolkit.scene.SceneAccelerationMethod
 vsdk.toolkit.scene.SceneFaceRayTest
 vsdk.toolkit.scene.SceneQuery
 vsdk.toolkit.scene.SceneQueryWorkspace
+vsdk.toolkit.scene.SceneRadiometry

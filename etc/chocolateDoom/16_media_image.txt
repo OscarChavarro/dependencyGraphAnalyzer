@@ -4,7 +4,7 @@ media/image/ColorMapSet.h
 media/image/CompositeTexture.h
 media/image/FlatCatalog.cpp
 media/image/FlatCatalog.h
-media/image/ImageDataProvider.cpp
+media/image/ImageCatalogs.h
 media/image/ImageDataProvider.h
 media/image/PaletteSet.h
 media/image/Patch.h

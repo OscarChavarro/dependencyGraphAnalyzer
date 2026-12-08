@@ -33,6 +33,7 @@ hexen/core/RandomsDefs.h
 hexen/core/SceneView.cpp
 hexen/core/SceneView.h
 hexen/core/Session.h
+hexen/core/GameIdentity.h
 hexen/core/TextDefs.h
 hexen/core/Ticker.cpp
 hexen/core/Ticker.h
@@ -86,6 +87,7 @@ hexen/io/save/WorldArchive.h
 hexen/media/CdMusicTracks.cpp
 hexen/media/CdMusicTracks.h
 hexen/media/ChanInfo.h
+hexen/media/PlayingSequences.h
 hexen/media/SeqNode.h
 hexen/media/SequenceTranslateEntry.h
 hexen/media/Sound.cpp
@@ -212,6 +214,8 @@ hexen/model/info/MobjInfo.h
 hexen/model/info/State.h
 hexen/model/save/GameArchiveSegment.h
 hexen/model/save/ThinkClass.h
+hexen/model/save/MapThingNumbers.cpp
+hexen/model/save/MapThingNumbers.h
 hexen/monsters/BishopAttacks.cpp
 hexen/monsters/BishopAttacks.h
 hexen/monsters/CentaurAttacks.cpp
@@ -376,6 +380,7 @@ hexen/things/TidRegistry.h
 hexen/things/WeaponPickup.cpp
 hexen/things/WeaponPickup.h
 hexen/ui/Screens.h
+hexen/ui/ScreenState.h
 hexen/ui/TitleLoop.cpp
 hexen/ui/TitleLoop.h
 hexen/ui/automap/AutoMap.cpp
@@ -401,6 +406,7 @@ hexen/ui/hud/ChatDefs.h
 hexen/ui/hud/Cheat.h
 hexen/ui/hud/InventoryBar.cpp
 hexen/ui/hud/InventoryBar.h
+hexen/ui/hud/InventoryCursor.h
 hexen/ui/hud/PlayerMessages.cpp
 hexen/ui/hud/PlayerMessages.h
 hexen/ui/hud/StatusBar.cpp
@@ -507,3 +513,4 @@ hexen/world/scripting/AcsVariableOps.cpp
 hexen/world/scripting/AcsVariableOps.h
 hexen/world/scripting/AcsWorldOps.cpp
 hexen/world/scripting/AcsWorldOps.h
+hexen/ui/automap/MPoint.h

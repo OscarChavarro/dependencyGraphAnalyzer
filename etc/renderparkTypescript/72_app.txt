@@ -4,6 +4,7 @@ vsdk/toolkit/app/Batch.ts
 vsdk/toolkit/app/LuminanceArea.ts
 vsdk/toolkit/app/Main.ts
 vsdk/toolkit/app/Radiance.ts
+vsdk/toolkit/app/RadianceModelWrl.ts
 vsdk/toolkit/app/RandomWalkFinalTracingWorkerMain.ts
 vsdk/toolkit/app/Raytrace.ts
 vsdk/toolkit/app/RefinementWorkerMain.ts

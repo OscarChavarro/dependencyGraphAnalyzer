@@ -15,3 +15,17 @@ vsdk/toolkit/io/PersistenceElement.h
 vsdk/toolkit/io/FileLocator.cpp
 vsdk/toolkit/io/FileLocator.h
 vsdk/toolkit/io/XmlException.h
+vsdk/toolkit/io/ConcurrentPersistenceEventQueue.cpp
+vsdk/toolkit/io/ConcurrentPersistenceEventQueue.h
+vsdk/toolkit/io/FilePersistenceElement.cpp
+vsdk/toolkit/io/FilePersistenceElement.h
+vsdk/toolkit/io/GzipPersistenceElement.cpp
+vsdk/toolkit/io/GzipPersistenceElement.h
+vsdk/toolkit/io/MonitoredPersistenceElement.cpp
+vsdk/toolkit/io/MonitoredPersistenceElement.h
+vsdk/toolkit/io/PersistenceEvent.cpp
+vsdk/toolkit/io/PersistenceEvent.h
+vsdk/toolkit/io/PersistenceEventSink.cpp
+vsdk/toolkit/io/PersistenceEventSink.h
+vsdk/toolkit/io/PersistenceLabel.cpp
+vsdk/toolkit/io/PersistenceLabel.h

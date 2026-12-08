@@ -1,3 +1,4 @@
 [66_IO_GUI]
 vsdk.toolkit.io.gui.DialogPersistence
 vsdk.toolkit.io.gui.GuiPersistence
+vsdk.toolkit.io.SocketGuiViewerCommandReceiver

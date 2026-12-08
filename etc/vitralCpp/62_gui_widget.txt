@@ -17,3 +17,10 @@ vsdk/toolkit/gui/widget/WidgetMenuElement.h
 vsdk/toolkit/gui/widget/WidgetMenuItem.cpp
 vsdk/toolkit/gui/widget/WidgetMenuItem.h
 vsdk/toolkit/gui/widget/variable/WidgetVariable.h
+vsdk/toolkit/gui/widget/ExceptionWidgetBadName.h
+vsdk/toolkit/gui/widget/variable/WidgetBooleanVariable.h
+vsdk/toolkit/gui/widget/variable/WidgetColorRgbVariable.h
+vsdk/toolkit/gui/widget/variable/WidgetDoubleVariable.h
+vsdk/toolkit/gui/widget/variable/WidgetIntegerVariable.h
+vsdk/toolkit/gui/widget/variable/WidgetStringVariable.h
+vsdk/toolkit/gui/widget/variable/WidgetVector3DVariable.h

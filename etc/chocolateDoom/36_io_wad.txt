@@ -1,8 +1,6 @@
 [36_IO_WAD]
 io/wad/IwadFinder.cpp
 io/wad/IwadFinder.h
-io/wad/IwadSearchPaths.cpp
-io/wad/IwadSearchPaths.h
 io/wad/LumpValue.cpp
 io/wad/LumpValue.h
 io/wad/Wad.cpp
@@ -37,3 +35,5 @@ io/wad/image/WadImageData.cpp
 io/wad/image/WadImageData.h
 io/wad/map/MapLumpPersistence.cpp
 io/wad/map/MapLumpPersistence.h
+io/wad/map/WadMapPersistence.cpp
+io/wad/map/WadMapPersistence.h

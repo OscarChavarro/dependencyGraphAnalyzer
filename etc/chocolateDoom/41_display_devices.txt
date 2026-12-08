@@ -1,4 +1,4 @@
 [41_DISPLAY_DEVICES]
-devices/SdlEventPump.h
-devices/SdlEventPump.cpp
+devices/WindowEventPump.h
+devices/WindowEventPump.cpp
 devices/MouseGrab.cpp

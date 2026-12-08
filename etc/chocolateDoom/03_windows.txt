@@ -1,8 +1,1 @@
 [03_WINDOWS]
-direct.h
-io.h
-mmsystem.h
-process.h
-shellapi.h
-shlobj.h
-windows.h

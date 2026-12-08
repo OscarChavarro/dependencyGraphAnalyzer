@@ -1,9 +1,1 @@
 [999_orphans]
-vsdk/toolkit/io/geometry/_ReaderObjLines.cpp
-vsdk/toolkit/io/geometry/_ReaderObjLines.h
-vsdk/toolkit/io/geometry/_ReaderObjMaterialLibrary.cpp
-vsdk/toolkit/io/geometry/_ReaderObjMaterialLibrary.h
-vsdk/toolkit/io/geometry/_ReaderObjMeshBuilder.cpp
-vsdk/toolkit/io/geometry/_ReaderObjMeshBuilder.h
-vsdk/toolkit/io/geometry/_ReaderObjVertex.cpp
-vsdk/toolkit/io/geometry/_ReaderObjVertex.h

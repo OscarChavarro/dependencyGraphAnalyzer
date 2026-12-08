@@ -2,7 +2,6 @@
 cctype
 cerrno
 cfloat
-chrono
 cmath
 cstdarg
 cstddef
@@ -11,11 +10,9 @@ cstdlib
 cstring
 exception
 limits
-stdexcept
 cstdint
 climits
 ctime
-ctype.h
 cxxabi.h
 fenv.h
 new
@@ -23,9 +20,7 @@ stddef.h
 stdint.h
 stdlib.h
 string.h
-strings.h
 typeinfo
-vector
 algorithm
 type_traits
 csignal

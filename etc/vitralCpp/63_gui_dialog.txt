@@ -1,0 +1,11 @@
+[63_GUI_DIALOG]
+vsdk/toolkit/gui/dialog/components/DialogFileFilter.cpp
+vsdk/toolkit/gui/dialog/components/DialogFileFilter.h
+vsdk/toolkit/gui/dialog/components/DialogTreeNode.cpp
+vsdk/toolkit/gui/dialog/components/DialogTreeNode.h
+vsdk/toolkit/gui/dialog/components/DialogTreeRows.cpp
+vsdk/toolkit/gui/dialog/components/DialogTreeRows.h
+vsdk/toolkit/gui/dialog/runtime/DialogFormLayout.cpp
+vsdk/toolkit/gui/dialog/runtime/DialogFormLayout.h
+vsdk/toolkit/gui/dialog/runtime/DialogSession.cpp
+vsdk/toolkit/gui/dialog/runtime/DialogSession.h

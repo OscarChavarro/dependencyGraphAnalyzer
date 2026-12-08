@@ -39,3 +39,7 @@ vsdk/toolkit/environment/geometry/element/RaySolidQueryStatus.h
 vsdk/toolkit/environment/geometry/element/SurfaceDetail.h
 vsdk/toolkit/environment/geometry/element/PlanarFace.cpp
 vsdk/toolkit/environment/geometry/element/PlanarFace.h
+vsdk/toolkit/environment/geometry/element/_RayPickIntervals.cpp
+vsdk/toolkit/environment/geometry/element/_RayPickIntervals.h
+vsdk/toolkit/environment/geometry/element/_RayPickVolumes.cpp
+vsdk/toolkit/environment/geometry/element/_RayPickVolumes.h

@@ -26,3 +26,4 @@ vsdk.toolkit.app.options.OptionsGroupStochasticRaytracing.EnumBinding
 vsdk.toolkit.app.options.OptionsGroupStochasticRelaxationRadiosity
 vsdk.toolkit.app.options.OptionsGroupStochasticRelaxationRadiosity.EnumBinding
 vsdk.toolkit.app.options.OptionsGroupToneMapping
+vsdk.toolkit.options.RpkConfiguration
