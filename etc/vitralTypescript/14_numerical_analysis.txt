@@ -14,3 +14,7 @@ vsdk/toolkit/numericalAnalysis/cubatureRules/CubatureFamily.ts
 vsdk/toolkit/numericalAnalysis/cubatureRules/CubatureRule.ts
 vsdk/toolkit/numericalAnalysis/cubatureRules/QuadrilateralCubatureRule.ts
 vsdk/toolkit/numericalAnalysis/cubatureRules/TriangleCubatureRule.ts
+vsdk/toolkit/numericalAnalysis/fixedPointArithmetic/FixedPoint.ts
+vsdk/toolkit/numericalAnalysis/fixedPointArithmetic/FixedPointDefs.ts
+vsdk/toolkit/numericalAnalysis/lookUpTables/LookUpTableTrigonometric.ts
+vsdk/toolkit/numericalAnalysis/lookUpTables/LookUpTableTrigonometricDefs.ts

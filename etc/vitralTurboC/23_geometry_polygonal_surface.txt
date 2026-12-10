@@ -1,0 +1,9 @@
+[23_GEOMETRY_POLYGONAL_SURFACE]
+vsdk/toolkit/environment/geometry/surface/ElevationGridSurface.cpp
+vsdk/toolkit/environment/geometry/surface/ElevationGridSurface.h
+vsdk/toolkit/environment/geometry/surface/ExtrusionSurface.cpp
+vsdk/toolkit/environment/geometry/surface/ExtrusionSurface.h
+vsdk/toolkit/environment/geometry/surface/PolygonMesh.cpp
+vsdk/toolkit/environment/geometry/surface/PolygonMesh.h
+vsdk/toolkit/environment/geometry/surface/PolygonalSurface.cpp
+vsdk/toolkit/environment/geometry/surface/PolygonalSurface.h

@@ -55,11 +55,10 @@
       "groupsDefinitionFolder": "./etc/chocolateDoom",
       "inputFolders": [
           "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/base/src/main/",
-          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/transient/src/main/",
           "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/opengl4/src/main/",
-          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/transient/opengl4/src/main/",
           "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/idBase/src/main/",
-          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/games/src/main/"
+          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/games/src/main/",
+          "/paradigmas/master/algoritmos_basicos_3d/doom/chocolate-doom/testsuite/OpenGL4Examples/DoomPreviewLevels/src/"
       ]
   },
   {

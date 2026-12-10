@@ -117,3 +117,7 @@ vsdk/toolkit/render/opengl4/gizmo/OpenGL4Gizmo3DDrawListRenderer.cpp
 vsdk/toolkit/render/opengl4/gizmo/OpenGL4Gizmo3DDrawListRenderer.h
 vsdk/toolkit/render/opengl4/surface/OpenGL4Md2MeshRenderer.cpp
 vsdk/toolkit/render/opengl4/surface/OpenGL4Md2MeshRenderer.h
+vsdk/toolkit/render/opengl4/OpenGL4ChainedRenderer.cpp
+vsdk/toolkit/render/opengl4/OpenGL4ChainedRenderer.h
+vsdk/toolkit/render/opengl4/OpenGL4CubemapBackgroundRenderer.cpp
+vsdk/toolkit/render/opengl4/OpenGL4CubemapBackgroundRenderer.h

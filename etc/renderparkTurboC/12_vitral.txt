@@ -257,8 +257,6 @@ vsdk/toolkit/io/image/ImagePersistenceRgbe.cpp
 vsdk/toolkit/io/image/ImagePersistenceRgbe.h
 vsdk/toolkit/io/image/ImagePersistenceTarga.cpp
 vsdk/toolkit/io/image/ImagePersistenceTarga.h
-vsdk/toolkit/io/mgf/MgfSurfaceNormalModel.cpp
-vsdk/toolkit/io/mgf/MgfSurfaceNormalModel.h
 vsdk/toolkit/io/wrapper/FileUncompressWrapper.cpp
 vsdk/toolkit/io/wrapper/FileUncompressWrapper.h
 vsdk/toolkit/io/wrapper/Matrix2x2Printer.cpp

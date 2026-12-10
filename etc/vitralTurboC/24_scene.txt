@@ -16,3 +16,7 @@ vsdk/toolkit/environment/scene/SimpleScene.cpp
 vsdk/toolkit/environment/scene/SimpleScene.h
 vsdk/toolkit/environment/scene/SimpleSceneSnapshot.cpp
 vsdk/toolkit/environment/scene/SimpleSceneSnapshot.h
+vsdk/toolkit/environment/scene/SceneWalker.cpp
+vsdk/toolkit/environment/scene/SceneWalker.h
+vsdk/toolkit/environment/scene/WalkCommand.cpp
+vsdk/toolkit/environment/scene/WalkCommand.h

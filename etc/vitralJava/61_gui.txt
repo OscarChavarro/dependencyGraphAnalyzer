@@ -24,3 +24,4 @@ vsdk.toolkit.gui.controllers.GuiViewerCommand
 vsdk.toolkit.gui.controllers.GuiViewerCommandFilePoller
 vsdk.toolkit.gui.controllers.GuiViewerCommandQueue
 vsdk.toolkit.gui.controllers.GuiViewerController
+vsdk.toolkit.gui.CameraControllerWalker

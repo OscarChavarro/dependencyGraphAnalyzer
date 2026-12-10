@@ -23,3 +23,4 @@ vsdk/toolkit/gui/visualAnalytics/PercentageWheelWidgetController.ts
 vsdk/toolkit/gui/visualAnalytics/VisualDoubleVariable.ts
 vsdk/toolkit/gui/visualAnalytics/VisualVariableSet.ts
 vsdk/toolkit/gui/controllers/GuiViewerController.ts
+vsdk/toolkit/gui/CameraControllerWalker.ts

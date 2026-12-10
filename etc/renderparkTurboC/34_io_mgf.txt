@@ -21,3 +21,7 @@ vsdk/toolkit/io/mgf/MgfTransformationSupport.h
 vsdk/toolkit/io/mgf/MgfVertexFaceEntitySupport.cpp
 vsdk/toolkit/io/mgf/MgfVertexFaceEntitySupport.h
 vsdk/toolkit/io/mgf/MgfVitralPrimitiveTessellator.cpp
+vsdk/toolkit/io/mgf/MgfSurfaceNormalModel.cpp
+vsdk/toolkit/io/mgf/MgfSurfaceNormalModel.h
+vsdk/toolkit/io/mgf/MgfBoundaryFaceEmitter.h
+vsdk/toolkit/io/mgf/MgfVitralPrimitiveTessellator.h

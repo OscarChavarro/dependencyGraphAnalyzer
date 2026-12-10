@@ -14,3 +14,6 @@ doom/core/RandomsDefs.h
 doom/core/StatDumperDefs.h
 doom/core/TickerDefs.h
 doom/core/WeaponOrderTableEntry.h
+doom/model/ActionF.h
+doom/model/Thinker.h
+doom/model/ThinkerDefs.h

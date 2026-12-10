@@ -1,0 +1,9 @@
+[20_MEDIA_DOOM]
+vsdk.toolkit.media.doom.DoomColorMaps
+vsdk.toolkit.media.doom.DoomMapMedia
+vsdk.toolkit.media.doom.DoomPatchPlacement
+vsdk.toolkit.media.doom.DoomPicture
+vsdk.toolkit.media.doom.DoomSkyFaces
+vsdk.toolkit.media.doom.DoomSpriteFrames
+vsdk.toolkit.media.doom.DoomTextScreen
+vsdk.toolkit.media.doom.DoomTextureDefinition

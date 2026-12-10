@@ -2,9 +2,16 @@
 vsdk.toolkit.io.image.ImageNotRecognizedException
 vsdk.toolkit.io.image.ImagePersistence
 vsdk.toolkit.io.image.ImagePersistenceHelper
+vsdk.toolkit.io.image.ImagePersistenceJpegReader
+vsdk.toolkit.io.image.ImagePersistenceJpegReader._BitReader
+vsdk.toolkit.io.image.ImagePersistenceJpegReader._Component
+vsdk.toolkit.io.image.ImagePersistenceJpegReader._HuffmanTable
+vsdk.toolkit.io.image.ImagePersistencePngReader
 vsdk.toolkit.io.image.ImagePersistenceRgbe
 vsdk.toolkit.io.image.ImagePersistenceSGI
 vsdk.toolkit.io.image.ImagePersistenceTarga
 vsdk.toolkit.io.image.NativeImageReaderWrapper
 vsdk.toolkit.io.image.RGBColorPalettePersistence
+vsdk.toolkit.io.image._DecodedImage
 vsdk.toolkit.io.image._NativeImageReaderWrapperHeaderInfo
+vsdk.toolkit.io.image.ImagePersistencePcx

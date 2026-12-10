@@ -1,0 +1,16 @@
+[22_GEOMETRY_DOOM]
+vsdk/toolkit/environment/geometry/doom/DoomBspLeaf.ts
+vsdk/toolkit/environment/geometry/doom/DoomBspLeafPolygons.ts
+vsdk/toolkit/environment/geometry/doom/DoomBspLineSegment.ts
+vsdk/toolkit/environment/geometry/doom/DoomBspNode.ts
+vsdk/toolkit/environment/geometry/doom/DoomDirectedLine.ts
+vsdk/toolkit/environment/geometry/doom/DoomLine.ts
+vsdk/toolkit/environment/geometry/doom/DoomLineBlockGrid.ts
+vsdk/toolkit/environment/geometry/doom/DoomLineSide.ts
+vsdk/toolkit/environment/geometry/doom/DoomMap.ts
+vsdk/toolkit/environment/geometry/doom/DoomMapDynamicState.ts
+vsdk/toolkit/environment/geometry/doom/DoomMapThing.ts
+vsdk/toolkit/environment/geometry/doom/DoomPlanarGeometry.ts
+vsdk/toolkit/environment/geometry/doom/DoomSector.ts
+vsdk/toolkit/environment/geometry/doom/DoomSectorSightTable.ts
+vsdk/toolkit/environment/geometry/doom/DoomSkyBackground.ts

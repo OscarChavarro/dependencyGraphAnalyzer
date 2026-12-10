@@ -7,3 +7,7 @@ vsdk/toolkit/io/image/ImagePersistenceRgbe.cpp
 vsdk/toolkit/io/image/ImagePersistenceRgbe.h
 vsdk/toolkit/io/image/ImagePersistenceTarga.cpp
 vsdk/toolkit/io/image/ImagePersistenceTarga.h
+vsdk/toolkit/io/image/ImagePersistenceGif.cpp
+vsdk/toolkit/io/image/ImagePersistenceGif.h
+vsdk/toolkit/io/image/ImagePersistencePcx.cpp
+vsdk/toolkit/io/image/ImagePersistencePcx.h

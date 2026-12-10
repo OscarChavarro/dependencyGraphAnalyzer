@@ -74,5 +74,8 @@ java.util.function.BiConsumer
 java.util.function.Consumer
 java.util.function.IntConsumer
 java.util.function.Supplier
+java.util.zip.DataFormatException
+java.util.zip.GZIPInputStream
 java.math.BigDecimal
 java.math.MathContext
+java.util.zip.Inflater

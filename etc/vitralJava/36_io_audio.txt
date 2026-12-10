@@ -1,0 +1,9 @@
+[36_IO_AUDIO]
+vsdk.toolkit.io.music.DmxGusPatchTablePersistence
+vsdk.toolkit.io.music.DmxInstrumentBankPersistence
+vsdk.toolkit.io.music.MidiPersistence
+vsdk.toolkit.io.music.MidiPersistence.Operation
+vsdk.toolkit.io.music.MusPersistence
+vsdk.toolkit.io.music.MusPersistence.Conversion
+vsdk.toolkit.io.sound.DmxPcSpeakerPersistence
+vsdk.toolkit.io.sound.DmxSoundPersistence

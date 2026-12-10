@@ -1,11 +1,9 @@
 [17_MEDIA_SAMPLE]
-media/sample/AudioDataProvider.h
 media/sample/AudioFileStore.cpp
 media/sample/AudioFileStore.h
 media/sample/FileMetadata.h
 media/sample/MusicPackTable.cpp
 media/sample/MusicPackTable.h
-media/sample/PcSpeakerSound.h
 media/sample/SubstMusic.h
 media/sample/midi/ChunkHeader.h
 media/sample/midi/MidiChannelEventData.h

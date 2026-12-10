@@ -1,0 +1,17 @@
+[19_MEDIA_AUDIO]
+vsdk/toolkit/media/music/DmxGusPatch.cpp
+vsdk/toolkit/media/music/DmxGusPatch.h
+vsdk/toolkit/media/music/DmxGusPatchTable.cpp
+vsdk/toolkit/media/music/DmxGusPatchTable.h
+vsdk/toolkit/media/music/DmxInstrument.cpp
+vsdk/toolkit/media/music/DmxInstrument.h
+vsdk/toolkit/media/music/DmxInstrumentBank.cpp
+vsdk/toolkit/media/music/DmxInstrumentBank.h
+vsdk/toolkit/media/music/DmxOplOperator.h
+vsdk/toolkit/media/music/DmxOplVoice.h
+vsdk/toolkit/media/music/MidiSequence.cpp
+vsdk/toolkit/media/music/MidiSequence.h
+vsdk/toolkit/media/sound/PcSpeakerSound.cpp
+vsdk/toolkit/media/sound/PcSpeakerSound.h
+vsdk/toolkit/media/sound/PcmSound.cpp
+vsdk/toolkit/media/sound/PcmSound.h

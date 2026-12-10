@@ -74,3 +74,7 @@ vsdk/toolkit/render/opengl1/gizmo/OpenGL1Gizmo3DDrawListRenderer.cpp
 vsdk/toolkit/render/opengl1/gizmo/OpenGL1Gizmo3DDrawListRenderer.h
 vsdk/toolkit/render/opengl1/surface/OpenGL1Md2MeshRenderer.cpp
 vsdk/toolkit/render/opengl1/surface/OpenGL1Md2MeshRenderer.h
+vsdk/toolkit/render/opengl1/OpenGL1ChainedRenderer.cpp
+vsdk/toolkit/render/opengl1/OpenGL1ChainedRenderer.h
+vsdk/toolkit/render/opengl1/OpenGL1CubemapBackgroundRenderer.cpp
+vsdk/toolkit/render/opengl1/OpenGL1CubemapBackgroundRenderer.h

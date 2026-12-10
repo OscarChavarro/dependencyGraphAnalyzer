@@ -1,0 +1,5 @@
+[23_GEOMETRY_POLYGONAL_SURFACE]
+vsdk/toolkit/environment/geometry/surface/ElevationGridSurface.ts
+vsdk/toolkit/environment/geometry/surface/ExtrusionSurface.ts
+vsdk/toolkit/environment/geometry/surface/PolygonMesh.ts
+vsdk/toolkit/environment/geometry/surface/PolygonalSurface.ts

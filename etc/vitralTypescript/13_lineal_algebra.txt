@@ -34,3 +34,5 @@ vsdk/toolkit/processing/linealAlgebra/LuCpuStrategy.ts
 vsdk/toolkit/processing/linealAlgebra/MatrixAlgorithmsSupport.ts
 vsdk/toolkit/processing/linealAlgebra/NaiveCofactorCpuStrategy.ts
 vsdk/toolkit/processing/linealAlgebra/StrategySelector.ts
+vsdk/toolkit/common/linealAlgebra/Bounds2Di.ts
+vsdk/toolkit/common/linealAlgebra/Vector2Di.ts

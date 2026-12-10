@@ -1,0 +1,8 @@
+[36_IO_AUDIO]
+vsdk/toolkit/io/music/DmxGusPatchTablePersistence.ts
+vsdk/toolkit/io/music/DmxInstrumentBankPersistence.ts
+vsdk/toolkit/io/music/MidiPersistence.ts
+vsdk/toolkit/io/music/MusPersistence.ts
+vsdk/toolkit/io/music/_MusPersistenceConversion.ts
+vsdk/toolkit/io/sound/DmxPcSpeakerPersistence.ts
+vsdk/toolkit/io/sound/DmxSoundPersistence.ts

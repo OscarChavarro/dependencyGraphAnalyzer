@@ -153,3 +153,8 @@ java/util/_CFormatter.h
 java/util/_HashMapEntry.h
 java/util/_TreeMapEntry.h
 java/util/concurrent/locks/Condition.h
+vsdk/toolkit/common/Cpp98Support.cpp
+vsdk/toolkit/common/Cpp98Support.h
+vsdk/toolkit/common/concurrent/ReentrantLockGuard.h
+vsdk/toolkit/common/dataStructures/ArrayListStorage.h
+vsdk/toolkit/common/memoryManagement/SharedPointer.h

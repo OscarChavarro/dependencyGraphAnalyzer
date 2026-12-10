@@ -70,6 +70,8 @@ heretic/io/StartupFiles.cpp
 heretic/io/StartupFiles.h
 heretic/io/demo/DemoPersistence.cpp
 heretic/io/demo/DemoPersistence.h
+heretic/io/physics/HereticDemoPersistence.cpp
+heretic/io/physics/HereticDemoPersistence.h
 heretic/io/map/MapPersistence.cpp
 heretic/io/map/MapPersistence.h
 heretic/io/save/MobjArchive.cpp
@@ -210,6 +212,9 @@ heretic/net/GameNet.cpp
 heretic/net/GameNet.h
 heretic/physics/AimTrace.cpp
 heretic/physics/AimTrace.h
+heretic/physics/HereticDemo.cpp
+heretic/physics/HereticDemo.h
+heretic/physics/HereticTicCommand.h
 heretic/physics/BlockLineVisitor.h
 heretic/physics/BlockThingVisitor.h
 heretic/physics/DivLine.h
@@ -411,3 +416,5 @@ heretic/world/movers/Plats.cpp
 heretic/world/movers/Plats.h
 heretic/world/movers/VlDoor.h
 heretic/ui/automap/MPoint.h
+heretic/ui/TextFonts.cpp
+heretic/ui/TextFonts.h

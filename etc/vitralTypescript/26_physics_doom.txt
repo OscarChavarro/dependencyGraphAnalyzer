@@ -1,0 +1,8 @@
+[26_PHYSICS_DOOM]
+vsdk/toolkit/physics/doom/DoomBody.ts
+vsdk/toolkit/physics/doom/DoomMapCollision.ts
+vsdk/toolkit/physics/doom/DoomPlacement.ts
+vsdk/toolkit/physics/doom/DoomPlayerMotion.ts
+vsdk/toolkit/physics/doom/DoomSceneWalker.ts
+vsdk/toolkit/physics/doom/DoomWall.ts
+vsdk/toolkit/physics/doom/DoomWallCrossings.ts

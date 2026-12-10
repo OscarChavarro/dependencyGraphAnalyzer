@@ -1,0 +1,11 @@
+[26_PHYSICS_DOOM]
+vsdk/toolkit/physics/doom/DoomBody.h
+vsdk/toolkit/physics/doom/DoomMapCollision.cpp
+vsdk/toolkit/physics/doom/DoomMapCollision.h
+vsdk/toolkit/physics/doom/DoomPlacement.h
+vsdk/toolkit/physics/doom/DoomPlayerMotion.cpp
+vsdk/toolkit/physics/doom/DoomPlayerMotion.h
+vsdk/toolkit/physics/doom/DoomSceneWalker.cpp
+vsdk/toolkit/physics/doom/DoomSceneWalker.h
+vsdk/toolkit/physics/doom/DoomWall.h
+vsdk/toolkit/physics/doom/DoomWallCrossings.h

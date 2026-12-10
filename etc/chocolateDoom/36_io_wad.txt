@@ -13,8 +13,6 @@ io/wad/WadMain.cpp
 io/wad/WadMain.h
 io/wad/WadMerge.cpp
 io/wad/WadMerge.h
-io/wad/audio/GenmidiPersistence.cpp
-io/wad/audio/GenmidiPersistence.h
 io/wad/audio/GusConfPersistence.cpp
 io/wad/audio/GusConfPersistence.h
 io/wad/audio/MusicLumpPersistence.cpp
@@ -37,3 +35,5 @@ io/wad/map/MapLumpPersistence.cpp
 io/wad/map/MapLumpPersistence.h
 io/wad/map/WadMapPersistence.cpp
 io/wad/map/WadMapPersistence.h
+io/wad/text/DehackedLumpPersistence.cpp
+io/wad/text/DehackedLumpPersistence.h

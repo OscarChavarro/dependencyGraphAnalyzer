@@ -1,0 +1,8 @@
+[33_IO_WAD]
+vsdk/toolkit/io/geometry/doom/wad/DoomLumpKinds.cpp
+vsdk/toolkit/io/geometry/doom/wad/DoomLumpKinds.h
+vsdk/toolkit/io/geometry/doom/wad/WadArchivePersistence.cpp
+vsdk/toolkit/io/geometry/doom/wad/WadArchivePersistence.h
+vsdk/toolkit/io/geometry/doom/wad/WadDirectory.cpp
+vsdk/toolkit/io/geometry/doom/wad/WadDirectory.h
+vsdk/toolkit/io/geometry/doom/wad/WadLump.h

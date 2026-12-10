@@ -1,0 +1,4 @@
+[25_SCENE_DOOM]
+vsdk/toolkit/environment/scene/doom/DoomMapSurfaces.cpp
+vsdk/toolkit/environment/scene/doom/DoomMapSurfaces.h
+vsdk/toolkit/environment/scene/doom/DoomSurface.h

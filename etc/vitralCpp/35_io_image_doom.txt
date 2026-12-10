@@ -1,0 +1,17 @@
+[35_IO_IMAGE_DOOM]
+vsdk/toolkit/io/image/doom/DoomColorMapPersistence.cpp
+vsdk/toolkit/io/image/doom/DoomColorMapPersistence.h
+vsdk/toolkit/io/image/doom/DoomLumpBytes.cpp
+vsdk/toolkit/io/image/doom/DoomLumpBytes.h
+vsdk/toolkit/io/image/doom/DoomMapMediaPersistence.cpp
+vsdk/toolkit/io/image/doom/DoomMapMediaPersistence.h
+vsdk/toolkit/io/image/doom/DoomPalettePersistence.cpp
+vsdk/toolkit/io/image/doom/DoomPalettePersistence.h
+vsdk/toolkit/io/image/doom/DoomPicturePersistence.cpp
+vsdk/toolkit/io/image/doom/DoomPicturePersistence.h
+vsdk/toolkit/io/image/doom/DoomSpriteFramesPersistence.cpp
+vsdk/toolkit/io/image/doom/DoomSpriteFramesPersistence.h
+vsdk/toolkit/io/image/doom/DoomTextScreenPersistence.cpp
+vsdk/toolkit/io/image/doom/DoomTextScreenPersistence.h
+vsdk/toolkit/io/image/doom/DoomTextureDefinitionPersistence.cpp
+vsdk/toolkit/io/image/doom/DoomTextureDefinitionPersistence.h

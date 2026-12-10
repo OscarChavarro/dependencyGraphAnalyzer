@@ -1,0 +1,13 @@
+[36_IO_AUDIO]
+vsdk/toolkit/io/music/DmxGusPatchTablePersistence.cpp
+vsdk/toolkit/io/music/DmxGusPatchTablePersistence.h
+vsdk/toolkit/io/music/DmxInstrumentBankPersistence.cpp
+vsdk/toolkit/io/music/DmxInstrumentBankPersistence.h
+vsdk/toolkit/io/music/MidiPersistence.cpp
+vsdk/toolkit/io/music/MidiPersistence.h
+vsdk/toolkit/io/music/MusPersistence.cpp
+vsdk/toolkit/io/music/MusPersistence.h
+vsdk/toolkit/io/sound/DmxPcSpeakerPersistence.cpp
+vsdk/toolkit/io/sound/DmxPcSpeakerPersistence.h
+vsdk/toolkit/io/sound/DmxSoundPersistence.cpp
+vsdk/toolkit/io/sound/DmxSoundPersistence.h

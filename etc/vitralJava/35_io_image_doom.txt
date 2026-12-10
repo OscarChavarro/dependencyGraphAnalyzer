@@ -1,0 +1,9 @@
+[35_IO_IMAGE_DOOM]
+vsdk.toolkit.io.image.doom.DoomColorMapPersistence
+vsdk.toolkit.io.image.doom.DoomLumpBytes
+vsdk.toolkit.io.image.doom.DoomMapMediaPersistence
+vsdk.toolkit.io.image.doom.DoomPalettePersistence
+vsdk.toolkit.io.image.doom.DoomPicturePersistence
+vsdk.toolkit.io.image.doom.DoomSpriteFramesPersistence
+vsdk.toolkit.io.image.doom.DoomTextScreenPersistence
+vsdk.toolkit.io.image.doom.DoomTextureDefinitionPersistence

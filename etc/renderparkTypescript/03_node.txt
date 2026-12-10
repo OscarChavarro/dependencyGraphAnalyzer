@@ -1,2 +1,5 @@
 [03_NODE]
+node:fs
+node:path
 node:worker_threads
+node:zlib

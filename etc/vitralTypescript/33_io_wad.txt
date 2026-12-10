@@ -1,0 +1,5 @@
+[33_IO_WAD]
+vsdk/toolkit/io/geometry/doom/wad/DoomLumpKinds.ts
+vsdk/toolkit/io/geometry/doom/wad/WadArchivePersistence.ts
+vsdk/toolkit/io/geometry/doom/wad/WadDirectory.ts
+vsdk/toolkit/io/geometry/doom/wad/WadLump.ts

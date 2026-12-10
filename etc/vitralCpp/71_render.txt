@@ -165,3 +165,5 @@ vsdk/toolkit/render/viewport/ViewportDecorationPainter.cpp
 vsdk/toolkit/render/viewport/ViewportDecorationPainter.h
 vsdk/toolkit/render/visualAnalytics/PercentageWheelWidgetPainter.cpp
 vsdk/toolkit/render/visualAnalytics/PercentageWheelWidgetPainter.h
+vsdk/toolkit/render/doom/DoomSectorMeshGroups.cpp
+vsdk/toolkit/render/doom/DoomSectorMeshGroups.h

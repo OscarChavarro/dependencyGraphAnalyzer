@@ -1,0 +1,16 @@
+[20_MEDIA_DOOM]
+vsdk/toolkit/media/doom/DoomColorMaps.cpp
+vsdk/toolkit/media/doom/DoomColorMaps.h
+vsdk/toolkit/media/doom/DoomMapMedia.cpp
+vsdk/toolkit/media/doom/DoomMapMedia.h
+vsdk/toolkit/media/doom/DoomPatchPlacement.h
+vsdk/toolkit/media/doom/DoomPicture.cpp
+vsdk/toolkit/media/doom/DoomPicture.h
+vsdk/toolkit/media/doom/DoomSkyFaces.cpp
+vsdk/toolkit/media/doom/DoomSkyFaces.h
+vsdk/toolkit/media/doom/DoomSpriteFrames.cpp
+vsdk/toolkit/media/doom/DoomSpriteFrames.h
+vsdk/toolkit/media/doom/DoomTextScreen.cpp
+vsdk/toolkit/media/doom/DoomTextScreen.h
+vsdk/toolkit/media/doom/DoomTextureDefinition.cpp
+vsdk/toolkit/media/doom/DoomTextureDefinition.h

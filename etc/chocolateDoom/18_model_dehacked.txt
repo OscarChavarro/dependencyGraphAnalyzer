@@ -17,3 +17,5 @@ model/dehacked/DehSections.h
 model/dehacked/DehSectionsDefs.h
 model/dehacked/DehText.cpp
 model/dehacked/DehText.h
+model/dehacked/DehPatchText.cpp
+model/dehacked/DehPatchText.h

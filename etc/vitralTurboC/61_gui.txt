@@ -48,3 +48,5 @@ vsdk/toolkit/gui/visualAnalytics/VisualDoubleVariable.cpp
 vsdk/toolkit/gui/visualAnalytics/VisualDoubleVariable.h
 vsdk/toolkit/gui/visualAnalytics/VisualVariableSet.cpp
 vsdk/toolkit/gui/visualAnalytics/VisualVariableSet.h
+vsdk/toolkit/gui/CameraControllerWalker.cpp
+vsdk/toolkit/gui/CameraControllerWalker.h

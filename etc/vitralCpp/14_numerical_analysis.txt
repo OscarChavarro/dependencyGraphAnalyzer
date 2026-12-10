@@ -25,3 +25,12 @@ vsdk/toolkit/numericalAnalysis/cubatureRules/QuadrilateralCubatureRule.cpp
 vsdk/toolkit/numericalAnalysis/cubatureRules/QuadrilateralCubatureRule.h
 vsdk/toolkit/numericalAnalysis/cubatureRules/TriangleCubatureRule.cpp
 vsdk/toolkit/numericalAnalysis/cubatureRules/TriangleCubatureRule.h
+vsdk/toolkit/numericalAnalysis/fixedPointArithmetic/FixedPoint.cpp
+vsdk/toolkit/numericalAnalysis/fixedPointArithmetic/FixedPoint.h
+vsdk/toolkit/numericalAnalysis/fixedPointArithmetic/FixedPointDefs.h
+vsdk/toolkit/numericalAnalysis/lookUpTables/LookUpTableTrigonometric.cpp
+vsdk/toolkit/numericalAnalysis/lookUpTables/LookUpTableTrigonometric.h
+vsdk/toolkit/numericalAnalysis/lookUpTables/LookUpTableTrigonometricDefs.h
+vsdk/toolkit/numericalAnalysis/lookUpTables/tables/finesine.h
+vsdk/toolkit/numericalAnalysis/lookUpTables/tables/finetangent.h
+vsdk/toolkit/numericalAnalysis/lookUpTables/tables/tantoangle.h

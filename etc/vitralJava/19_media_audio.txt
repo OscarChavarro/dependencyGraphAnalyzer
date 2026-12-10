@@ -1,0 +1,10 @@
+[19_MEDIA_AUDIO]
+vsdk.toolkit.media.music.DmxGusPatch
+vsdk.toolkit.media.music.DmxGusPatchTable
+vsdk.toolkit.media.music.DmxInstrument
+vsdk.toolkit.media.music.DmxInstrumentBank
+vsdk.toolkit.media.music.DmxOplOperator
+vsdk.toolkit.media.music.DmxOplVoice
+vsdk.toolkit.media.music.MidiSequence
+vsdk.toolkit.media.sound.PcSpeakerSound
+vsdk.toolkit.media.sound.PcmSound

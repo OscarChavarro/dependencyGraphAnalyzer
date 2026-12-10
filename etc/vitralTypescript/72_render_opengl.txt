@@ -62,3 +62,5 @@ vsdk/toolkit/render/webgl/WebGLGizmo2DDrawListRenderer.ts
 vsdk/toolkit/render/webgl/WebGLGizmo3DDrawListRenderer.ts
 vsdk/toolkit/render/webgl/WebGLPointCloudRenderer.ts
 vsdk/toolkit/render/webgl/WebGLShaderUniforms.ts
+vsdk/toolkit/render/webgl/WebGLChainedRenderer.ts
+vsdk/toolkit/render/webgl/WebGLCubemapBackgroundRenderer.ts

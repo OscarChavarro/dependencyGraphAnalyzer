@@ -1,0 +1,5 @@
+[25_SCENE_DOOM]
+vsdk.toolkit.environment.scene.doom.DoomMapSurfaces
+vsdk.toolkit.environment.scene.doom.DoomMapSurfaces.ColumnRuns
+vsdk.toolkit.environment.scene.doom.DoomMapSurfaces.SegFrame
+vsdk.toolkit.environment.scene.doom.DoomSurface

@@ -28,3 +28,5 @@ vsdk.toolkit.environment.geometry.element.RaySolidClassification
 vsdk.toolkit.environment.geometry.element.RaySolidQueryStatus
 vsdk.toolkit.environment.geometry.element.SurfaceDetail
 vsdk.toolkit.environment.geometry.element.Triangle.ProjectionAxis
+vsdk.toolkit.environment.geometry.element._RayPickIntervals
+vsdk.toolkit.environment.geometry.element._RayPickVolumes

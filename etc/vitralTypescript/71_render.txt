@@ -95,3 +95,4 @@ vsdk/toolkit/render/stereo/StereoChannel.ts
 vsdk/toolkit/render/stereo/StereoWiggleSchedule.ts
 vsdk/toolkit/render/viewport/ViewportDecorationPainter.ts
 vsdk/toolkit/render/visualAnalytics/PercentageWheelWidgetPainter.ts
+vsdk/toolkit/render/doom/DoomSectorMeshGroups.ts

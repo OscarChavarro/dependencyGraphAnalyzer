@@ -16,3 +16,5 @@ media/image/SpriteDef.h
 media/image/SpriteFrame.h
 media/image/TextureCatalog.cpp
 media/image/TextureCatalog.h
+media/image/ImageFont.cpp
+media/image/ImageFont.h

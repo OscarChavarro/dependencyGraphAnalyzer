@@ -1,0 +1,16 @@
+[34_MEDIA_AUDIO_BASE]
+media/music/GusConfDefs.h
+media/music/GusConfig.h
+media/music/GusConf.h
+media/sound/AlsaAudioDevice.h
+media/music/WildMidiSong.h
+media/music/GusConf.cpp
+media/music/MusicInfo.h
+media/music/MusicModule.h
+media/music/WildMidiSong.cpp
+media/sample/AudioDataProvider.h
+media/sound/AlsaAudioDevice.cpp
+media/sound/SfxInfo.h
+media/sound/SoundModule.h
+media/sound/SoundSettings.h
+media/sound/SoundSystemDefs.h

@@ -1,6 +1,4 @@
 [11_COMMON]
-vsdk/toolkit/common/Cpp98Support.cpp
-vsdk/toolkit/common/Cpp98Support.h
 vsdk/toolkit/common/Entity.cpp
 vsdk/toolkit/common/Entity.h
 vsdk/toolkit/common/EntityControlAccessor.cpp
@@ -15,4 +13,3 @@ vsdk/toolkit/gui/PresentationElement.cpp
 vsdk/toolkit/gui/PresentationElement.h
 vsdk/toolkit/common/SystemProperties.cpp
 vsdk/toolkit/common/SystemProperties.h
-vsdk/toolkit/common/concurrent/ReentrantLockGuard.h

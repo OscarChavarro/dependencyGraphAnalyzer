@@ -1,5 +1,6 @@
 [31_IO_WRAPPER]
 vsdk/toolkit/io/FileLocator.ts
+vsdk/toolkit/io/GzipPersistenceElement.ts
 vsdk/toolkit/io/PersistenceElement.ts
 vsdk/toolkit/io/XmlException.ts
 vsdk/toolkit/io/metadata/ShapeDescriptorPersistence.ts

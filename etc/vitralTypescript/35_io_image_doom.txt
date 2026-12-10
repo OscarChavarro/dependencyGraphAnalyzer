@@ -1,0 +1,9 @@
+[35_IO_IMAGE_DOOM]
+vsdk/toolkit/io/image/doom/DoomColorMapPersistence.ts
+vsdk/toolkit/io/image/doom/DoomLumpBytes.ts
+vsdk/toolkit/io/image/doom/DoomMapMediaPersistence.ts
+vsdk/toolkit/io/image/doom/DoomPalettePersistence.ts
+vsdk/toolkit/io/image/doom/DoomPicturePersistence.ts
+vsdk/toolkit/io/image/doom/DoomSpriteFramesPersistence.ts
+vsdk/toolkit/io/image/doom/DoomTextScreenPersistence.ts
+vsdk/toolkit/io/image/doom/DoomTextureDefinitionPersistence.ts

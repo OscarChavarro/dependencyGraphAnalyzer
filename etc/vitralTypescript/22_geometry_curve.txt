@@ -1,3 +1,4 @@
 [22_GEOMETRY_CURVE]
 vsdk/toolkit/environment/geometry/curve/Curve.ts
 vsdk/toolkit/environment/geometry/curve/ParametricCurve.ts
+vsdk/toolkit/environment/geometry/curve/PolylineSet.ts

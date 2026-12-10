@@ -1,8 +1,4 @@
-[200_TRANSIENT_OPENGL4]
-vsdk/toolkit/render/opengl4/OpenGL4ChainedRenderer.cpp
-vsdk/toolkit/render/opengl4/OpenGL4ChainedRenderer.h
-vsdk/toolkit/render/opengl4/OpenGL4CubemapBackgroundRenderer.cpp
-vsdk/toolkit/render/opengl4/OpenGL4CubemapBackgroundRenderer.h
+[73_RENDER_OPENGL_DOOM]
 vsdk/toolkit/render/opengl4/doom/OpenGL4DoomCeilingRenderer.cpp
 vsdk/toolkit/render/opengl4/doom/OpenGL4DoomCeilingRenderer.h
 vsdk/toolkit/render/opengl4/doom/OpenGL4DoomFlatRenderer.cpp

@@ -20,6 +20,7 @@ environment/map/RejectMatrix.h
 environment/map/RejectPad.cpp
 environment/map/RejectPad.h
 environment/map/RejectPadDefs.h
+environment/math/RandomSequence.h
 environment/scene/LevelArray.h
 environment/scene/LevelGeometry.cpp
 environment/scene/LevelGeometry.h

@@ -30,3 +30,5 @@ vsdk.toolkit.processing.linealAlgebra.LuCpuStrategy
 vsdk.toolkit.processing.linealAlgebra.LuCpuStrategy.LuDecomposition
 vsdk.toolkit.processing.linealAlgebra.MatrixAlgorithmsSupport
 vsdk.toolkit.processing.linealAlgebra.NaiveCofactorCpuStrategy
+vsdk.toolkit.common.linealAlgebra.Bounds2Di
+vsdk.toolkit.common.linealAlgebra.Vector2Di

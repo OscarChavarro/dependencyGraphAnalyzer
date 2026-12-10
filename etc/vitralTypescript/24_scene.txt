@@ -8,3 +8,5 @@ vsdk/toolkit/environment/scene/SimpleBody.ts
 vsdk/toolkit/environment/scene/SimpleBodyGroup.ts
 vsdk/toolkit/environment/scene/SimpleScene.ts
 vsdk/toolkit/environment/scene/SimpleSceneSnapshot.ts
+vsdk/toolkit/environment/scene/SceneWalker.ts
+vsdk/toolkit/environment/scene/WalkCommand.ts

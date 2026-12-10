@@ -1,0 +1,7 @@
+[33_IO_WAD]
+vsdk.toolkit.io.geometry.doom.wad.DoomLumpKinds
+vsdk.toolkit.io.geometry.doom.wad.WadArchivePersistence
+vsdk.toolkit.io.geometry.doom.wad.WadArchivePersistence.Operation
+vsdk.toolkit.io.geometry.doom.wad.WadArchivePersistence.Reading
+vsdk.toolkit.io.geometry.doom.wad.WadDirectory
+vsdk.toolkit.io.geometry.doom.wad.WadLump

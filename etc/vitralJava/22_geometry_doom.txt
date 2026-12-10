@@ -1,0 +1,16 @@
+[22_GEOMETRY_DOOM]
+vsdk.toolkit.environment.geometry.doom.DoomBspLeaf
+vsdk.toolkit.environment.geometry.doom.DoomBspLeafPolygons
+vsdk.toolkit.environment.geometry.doom.DoomBspLineSegment
+vsdk.toolkit.environment.geometry.doom.DoomBspNode
+vsdk.toolkit.environment.geometry.doom.DoomDirectedLine
+vsdk.toolkit.environment.geometry.doom.DoomLine
+vsdk.toolkit.environment.geometry.doom.DoomLineBlockGrid
+vsdk.toolkit.environment.geometry.doom.DoomLineSide
+vsdk.toolkit.environment.geometry.doom.DoomMap
+vsdk.toolkit.environment.geometry.doom.DoomMapDynamicState
+vsdk.toolkit.environment.geometry.doom.DoomMapThing
+vsdk.toolkit.environment.geometry.doom.DoomPlanarGeometry
+vsdk.toolkit.environment.geometry.doom.DoomSector
+vsdk.toolkit.environment.geometry.doom.DoomSectorSightTable
+vsdk.toolkit.environment.geometry.doom.DoomSkyBackground

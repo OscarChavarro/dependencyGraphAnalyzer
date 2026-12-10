@@ -5,4 +5,3 @@ vsdk/toolkit/common/memoryManagement/HeapArrayAllocator.cpp
 vsdk/toolkit/common/memoryManagement/HeapArrayAllocator.h
 vsdk/toolkit/common/memoryManagement/MemoryPool.h
 vsdk/toolkit/common/memoryManagement/MemoryPool.txx
-vsdk/toolkit/common/memoryManagement/SharedPointer.h

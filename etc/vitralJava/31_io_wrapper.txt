@@ -1,4 +1,7 @@
 [31_IO_WRAPPER]
+vsdk.toolkit.io.GzipPersistenceElement
+vsdk.toolkit.io.GzipPersistenceElement._ElementInputStream
+vsdk.toolkit.io.GzipPersistenceElement._InflatedInputStream
 vsdk.toolkit.io.metadata.ShapeDescriptorPersistence
 vsdk.toolkit.io.PersistenceElement
 vsdk.toolkit.io.FileLocator

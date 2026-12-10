@@ -14,3 +14,10 @@ vsdk.toolkit.numericalAnalysis.cubatureRules.CubatureRule
 vsdk.toolkit.numericalAnalysis.cubatureRules.CubatureRule.RuleTable
 vsdk.toolkit.numericalAnalysis.cubatureRules.QuadrilateralCubatureRule
 vsdk.toolkit.numericalAnalysis.cubatureRules.TriangleCubatureRule
+vsdk.toolkit.numericalAnalysis.fixedPointArithmetic.FixedPoint
+vsdk.toolkit.numericalAnalysis.fixedPointArithmetic.FixedPointDefs
+vsdk.toolkit.numericalAnalysis.lookUpTables.LookUpTableTrigonometric
+vsdk.toolkit.numericalAnalysis.lookUpTables.LookUpTableTrigonometricDefs
+vsdk.toolkit.numericalAnalysis.lookUpTables.tables.FinesineTable
+vsdk.toolkit.numericalAnalysis.lookUpTables.tables.FinetangentTable
+vsdk.toolkit.numericalAnalysis.lookUpTables.tables.TantoangleTable

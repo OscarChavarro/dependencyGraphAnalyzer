@@ -12,3 +12,4 @@ vsdk/toolkit/io/image/ImagePersistenceSGI.ts
 vsdk/toolkit/io/image/ImagePersistenceTarga.ts
 vsdk/toolkit/io/image/RGBColorPalettePersistence.ts
 vsdk/toolkit/io/image/WebImagePersistence.ts
+vsdk/toolkit/io/image/ImagePersistencePcx.ts

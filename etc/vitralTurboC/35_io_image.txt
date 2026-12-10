@@ -7,3 +7,5 @@ vsdk/toolkit/io/image/RGBColorPalettePersistence.cpp
 vsdk/toolkit/io/image/RGBColorPalettePersistence.h
 vsdk/toolkit/io/image/ImagePersistenceTarga.cpp
 vsdk/toolkit/io/image/ImagePersistenceTarga.h
+vsdk/toolkit/io/image/ImagePersistencePcx.cpp
+vsdk/toolkit/io/image/ImagePersistencePcx.h

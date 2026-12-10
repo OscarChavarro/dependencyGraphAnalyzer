@@ -88,6 +88,8 @@ strife/io/StartupFiles.cpp
 strife/io/StartupFiles.h
 strife/io/demo/DemoPersistence.cpp
 strife/io/demo/DemoPersistence.h
+strife/io/physics/StrifeDemoPersistence.cpp
+strife/io/physics/StrifeDemoPersistence.h
 strife/io/map/MapPersistence.cpp
 strife/io/map/MapPersistence.h
 strife/io/save/MobjArchive.cpp
@@ -465,3 +467,8 @@ strife/world/movers/SlideName.h
 strife/world/movers/SlidingDoors.cpp
 strife/world/movers/SlidingDoors.h
 strife/world/movers/VlDoor.h
+strife/physics/StrifeDemo.cpp
+strife/physics/StrifeDemo.h
+strife/physics/StrifeTicCommand.h
+strife/io/dialog/StrifeDialogPersistence.cpp
+strife/io/dialog/StrifeDialogPersistence.h

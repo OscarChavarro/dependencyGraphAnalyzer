@@ -1,0 +1,11 @@
+[73_RENDER_OPENGL_DOOM]
+vsdk/toolkit/render/webgl/doom/WebGLDoomCeilingRenderer.ts
+vsdk/toolkit/render/webgl/doom/WebGLDoomFlatRenderer.ts
+vsdk/toolkit/render/webgl/doom/WebGLDoomFloorRenderer.ts
+vsdk/toolkit/render/webgl/doom/WebGLDoomImageRenderer.ts
+vsdk/toolkit/render/webgl/doom/WebGLDoomRenderer.ts
+vsdk/toolkit/render/webgl/doom/WebGLDoomSurfaceRenderer.ts
+vsdk/toolkit/render/webgl/doom/WebGLDoomWallOutlineRenderer.ts
+vsdk/toolkit/render/webgl/doom/WebGLDoomWallRenderer.ts
+vsdk/toolkit/render/webgl/doom/_WebGLDoomSurfaceRendererBatch.ts
+vsdk/toolkit/render/webgl/doom/_WebGLDoomSurfaceRendererPiece.ts

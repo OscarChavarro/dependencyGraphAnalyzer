@@ -9,3 +9,5 @@ vsdk.toolkit.environment.scene.AffineToleranceMap
 vsdk.toolkit.environment.scene.InstanceRayCrossingBuffer
 vsdk.toolkit.environment.scene.SceneSolid
 vsdk.toolkit.environment.scene.SimpleBody.QueryPlacementStatus
+vsdk.toolkit.environment.scene.SceneWalker
+vsdk.toolkit.environment.scene.WalkCommand

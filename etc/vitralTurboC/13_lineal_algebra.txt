@@ -24,3 +24,5 @@ vsdk/toolkit/common/linealAlgebra/exceptions/MatrixExceptions.h
 vsdk/toolkit/common/linealAlgebra/processing/LinearAlgebraEngine.cpp
 vsdk/toolkit/common/linealAlgebra/processing/LinearAlgebraEngine.h
 vsdk/toolkit/common/linealAlgebra/processing/Strategies.h
+vsdk/toolkit/common/linealAlgebra/Bounds2Di.h
+vsdk/toolkit/common/linealAlgebra/Vector2Di.h

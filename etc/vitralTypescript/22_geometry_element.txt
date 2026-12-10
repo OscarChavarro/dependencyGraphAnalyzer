@@ -25,3 +25,5 @@ vsdk/toolkit/environment/geometry/element/SurfaceDetail.ts
 vsdk/toolkit/environment/geometry/element/Triangle.ts
 vsdk/toolkit/environment/geometry/element/Vertex.ts
 vsdk/toolkit/environment/geometry/element/Vertex2D.ts
+vsdk/toolkit/environment/geometry/element/_RayPickIntervals.ts
+vsdk/toolkit/environment/geometry/element/_RayPickVolumes.ts

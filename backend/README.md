@@ -105,6 +105,10 @@ Every `UpdateGraphModelService` run clears `output/cleanRelationsGraph.txt`, bui
 
 Graphviz is invoked as `/usr/bin/dot`; image generation fails if that binary is missing.
 
+A group with more than 500 nodes is not drawn as a graph: its `.dot`, `.svg` and `.png` show a few
+large boxes laid out as columns, each listing node names in alphabetical order with the fill color of
+their nodes, and no arcs. Laying out such groups with all their nodes and arcs took Graphviz minutes.
+
 ## Configuration
 
 `src/main/resources/application.properties` enables HTTP compression and long request timeouts for heavy analyses.

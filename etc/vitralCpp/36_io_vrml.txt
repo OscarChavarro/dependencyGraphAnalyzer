@@ -53,3 +53,5 @@ vsdk/toolkit/io/geometry/vrml/_WrlParser.cpp
 vsdk/toolkit/io/geometry/vrml/_WrlParser.h
 vsdk/toolkit/io/geometry/vrml/_WrlTokenizer.cpp
 vsdk/toolkit/io/geometry/vrml/_WrlTokenizer.h
+vsdk/toolkit/io/geometry/vrml/WrlFileResourceProvider.cpp
+vsdk/toolkit/io/geometry/vrml/WrlFileResourceProvider.h

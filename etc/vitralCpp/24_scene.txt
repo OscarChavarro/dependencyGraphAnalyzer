@@ -16,3 +16,7 @@ vsdk/toolkit/environment/scene/InstanceRayCrossingBuffer.cpp
 vsdk/toolkit/environment/scene/InstanceRayCrossingBuffer.h
 vsdk/toolkit/environment/scene/SceneSolid.cpp
 vsdk/toolkit/environment/scene/SceneSolid.h
+vsdk/toolkit/environment/scene/SceneWalker.cpp
+vsdk/toolkit/environment/scene/SceneWalker.h
+vsdk/toolkit/environment/scene/WalkCommand.cpp
+vsdk/toolkit/environment/scene/WalkCommand.h

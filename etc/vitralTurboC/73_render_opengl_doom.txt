@@ -1,0 +1,17 @@
+[73_RENDER_OPENGL_DOOM]
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomCeilingRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomCeilingRenderer.h
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomFlatRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomFlatRenderer.h
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomFloorRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomFloorRenderer.h
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomImageRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomImageRenderer.h
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomRenderer.h
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomSurfaceRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomSurfaceRenderer.h
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomWallOutlineRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomWallOutlineRenderer.h
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomWallRenderer.cpp
+vsdk/toolkit/render/opengl1/doom/OpenGL1DoomWallRenderer.h

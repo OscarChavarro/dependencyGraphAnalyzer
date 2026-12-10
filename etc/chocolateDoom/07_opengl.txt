@@ -5,3 +5,4 @@ OpenGL/gl.h
 OpenGL/gl3.h
 OpenGL/glu.h
 glad/gl.h
+GLFW/glfw3.h

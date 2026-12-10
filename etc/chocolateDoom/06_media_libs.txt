@@ -17,3 +17,4 @@ vorbis/vorbisfile.h
 wildmidi_lib.h
 xcb/shm.h
 xcb/xcb.h
+zlib.h

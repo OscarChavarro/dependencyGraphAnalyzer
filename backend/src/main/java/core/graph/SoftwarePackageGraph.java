@@ -15,6 +15,7 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Paths;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashSet;
 import java.util.Hashtable;
 import java.util.List;
@@ -27,7 +28,13 @@ import vsdk.toolkit.io.PersistenceElement;
 
 public class SoftwarePackageGraph {
     private static final Path CLEAN_RELATIONS_GRAPH_PATH = Path.of("output", "cleanRelationsGraph.txt");
+    /** Groups with more nodes than this are listed in columns instead of drawn as a graph. */
     private static final int MAX_PRACTICAL_GRAPH_SIZE = 500;
+    /**
+     * Approximate ratio between the height of a column, in rows, and its width, in rows: picks
+     * the column count that keeps the summary of a large group roughly square.
+     */
+    private static final double SUMMARY_ROWS_PER_COLUMN_WIDTH = 18.0;
     private static final List<String> PER_GROUP_OUTPUT_DIRECTORIES =
         List.of("dot", "svg", "png", "txt", "cleansh", "tops", "installsh");
     private final ArrayList<SoftwarePackageNode> nodes;
@@ -162,25 +169,27 @@ public class SoftwarePackageGraph {
             shape += ",peripheries=2";
         }
 
-        if (!node.getIsBad()) {
-            if (node.getSource()) {
-                n = n + nodeStyle(DotColorPalette.TOP_LEVEL_NODE_FILL, shape);
-                if (!indent) {
-                    System.out.println("TOP LEVEL NODE: " + node.getName());
-                }
-            } else if (node.getSink()) {
-                n = n + nodeStyle(DotColorPalette.SINK_NODE_FILL, shape);
-            } else {
-                String color = DotColorPalette.INTERMEDIATE_NODE_FILL;
-                if (node.getName().startsWith("_[") && node.getVariant()) {
-                    color = DotColorPalette.VARIANT_NODE_FILL;
-                }
-                n = n + nodeStyle(color, shape);
-            }
-        } else {
-            n = n + nodeStyle(DotColorPalette.BAD_NODE_FILL, shape);
+        if (!indent && !node.getIsBad() && node.getSource()) {
+            System.out.println("TOP LEVEL NODE: " + node.getName());
         }
+        n = n + nodeStyle(nodeFillColor(node), shape);
         PersistenceElement.writeAsciiLine(os, n);
+    }
+
+    private static String nodeFillColor(SoftwarePackageNode node) {
+        if (node.getIsBad()) {
+            return DotColorPalette.BAD_NODE_FILL;
+        }
+        if (node.getSource()) {
+            return DotColorPalette.TOP_LEVEL_NODE_FILL;
+        }
+        if (node.getSink()) {
+            return DotColorPalette.SINK_NODE_FILL;
+        }
+        if (node.getName().startsWith("_[") && node.getVariant()) {
+            return DotColorPalette.VARIANT_NODE_FILL;
+        }
+        return DotColorPalette.INTERMEDIATE_NODE_FILL;
     }
 
     private static String nodeStyle(String fillColor, String shape) {
@@ -203,54 +212,73 @@ public class SoftwarePackageGraph {
         PersistenceElement.writeAsciiLine(os, "    ");
     }
 
-    private void exportDotNodesPracticalGrid(OutputStream os, SoftwarePackageGroup group, int groupId) throws Exception {
-        PersistenceElement.writeAsciiLine(os, "    subgraph cluster" + groupId + " {");
-        PersistenceElement.writeAsciiLine(os, "        color=" + DotColorPalette.OUTLINE + ";");
-        PersistenceElement.writeAsciiLine(os, "        fillcolor=" + DotColorPalette.GROUP_CLUSTER_FILL + ";");
-        PersistenceElement.writeAsciiLine(os, "        style=\"filled,bold\";");
-        exportDotNode(os, group.header, true);
-        group.header.setGroup(true);
+    /**
+     * Writes a group too large to draw as a graph ({@link #MAX_PRACTICAL_GRAPH_SIZE} nodes or
+     * more) as a few large boxes laid out as columns, each one listing the names of its nodes.
+     * No arcs are written, so Graphviz only has to place a handful of boxes instead of laying
+     * out hundreds of nodes and thousands of edges. Each name keeps the fill color of its node.
+     */
+    private void exportDotColumnsSummary(OutputStream os, SoftwarePackageGroup group) throws Exception {
+        List<SoftwarePackageNode> members = new ArrayList<>(group.list);
+        members.sort(Comparator.comparing(SoftwarePackageNode::getName, String.CASE_INSENSITIVE_ORDER)
+                .thenComparing(SoftwarePackageNode::getName));
 
-        int nodeCount = group.list.size();
-        int cols = Math.max(1, (int) Math.ceil(Math.sqrt(nodeCount / 3.0)));
-        int rowCount = (int) Math.ceil(nodeCount / (double) cols);
+        int nodeCount = members.size();
+        int columnCount = Math.max(1, (int) Math.round(Math.sqrt(nodeCount / SUMMARY_ROWS_PER_COLUMN_WIDTH)));
+        int rowsPerColumn = (int) Math.ceil(nodeCount / (double) columnCount);
 
-        for (int row = 0; row < rowCount; row++) {
-            String anchor = "\"_grid_anchor_" + groupId + "_" + row + "\"";
-            PersistenceElement.writeAsciiLine(os, "        " + anchor
-                + " [label=\"\",shape=point,width=0,height=0,style=invis];");
-        }
+        PersistenceElement.writeAsciiLine(os, "    graph [labelloc=t,fontsize=20,nodesep=0.3,label=\""
+                + escapeDotString(group.header.getName() + " - " + nodeCount
+                        + " nodes (more than " + MAX_PRACTICAL_GRAPH_SIZE + "): graph not drawn")
+                + "\"];");
+        PersistenceElement.writeAsciiLine(os, "    node [shape=plain];");
+        PersistenceElement.writeAsciiLine(os, "    { rank=same;");
 
-        for (int row = 0; row < rowCount - 1; row++) {
-            String from = "\"_grid_anchor_" + groupId + "_" + row + "\"";
-            String to = "\"_grid_anchor_" + groupId + "_" + (row + 1) + "\"";
-            PersistenceElement.writeAsciiLine(os, "        " + from + " -> " + to
-                + " [style=invis,weight=100,constraint=true];");
-        }
-
-        for (int start = 0; start < nodeCount; start += cols) {
-            int row = start / cols;
-            String anchor = "\"_grid_anchor_" + groupId + "_" + row + "\"";
-            PersistenceElement.writeAsciiLine(os, "        { rank=same;");
-            PersistenceElement.writeAsciiLine(os, "            " + anchor + ";");
-            int end = Math.min(start + cols, nodeCount);
-            for (int j = start; j < end; j++) {
-                SoftwarePackageNode node = group.list.get(j);
-                exportDotNode(os, node, true);
-                node.setGroup(true);
-                String nodeName = "\"" + node.getName() + "\"";
-                PersistenceElement.writeAsciiLine(os, "        " + anchor + " -> " + nodeName
-                    + " [style=invis,weight=50,constraint=true];");
+        for (int column = 0; column < columnCount; column++) {
+            int start = column * rowsPerColumn;
+            int end = Math.min(start + rowsPerColumn, nodeCount);
+            if (start >= end) {
+                break;
             }
-            PersistenceElement.writeAsciiLine(os, "        }");
+            StringBuilder label = new StringBuilder();
+            label.append("<<TABLE BORDER=\"2\" CELLBORDER=\"0\" CELLSPACING=\"0\" CELLPADDING=\"2\" COLOR=")
+                    .append(DotColorPalette.OUTLINE)
+                    .append(" BGCOLOR=")
+                    .append(DotColorPalette.GROUP_CLUSTER_FILL)
+                    .append('>');
+            for (int j = start; j < end; j++) {
+                SoftwarePackageNode node = members.get(j);
+                node.setGroup(true);
+                label.append("<TR><TD ALIGN=\"LEFT\" BGCOLOR=")
+                        .append(nodeFillColor(node))
+                        .append("><FONT POINT-SIZE=\"10\">")
+                        .append(escapeHtmlLabelText(node.getName()))
+                        .append("</FONT></TD></TR>");
+            }
+            label.append("</TABLE>>");
+            PersistenceElement.writeAsciiLine(os, "        \"_column_" + column + "\" [label=" + label + "];");
         }
 
         PersistenceElement.writeAsciiLine(os, "    }");
-        PersistenceElement.writeAsciiLine(os, "    ");
+    }
+
+    private static String escapeDotString(String text) {
+        return text.replace("\\", "\\\\").replace("\"", "\\\"");
+    }
+
+    private static String escapeHtmlLabelText(String text) {
+        return text.replace("&", "&amp;")
+                .replace("<", "&lt;")
+                .replace(">", "&gt;")
+                .replace("\"", "&quot;");
     }
 
     public void exportDot(String filename, ArrayList<SoftwarePackageGroup> groups) {
         exportDot(filename, groups, -1);
+    }
+
+    private static boolean isTooLargeToDraw(SoftwarePackageGroup group) {
+        return group.list.size() > MAX_PRACTICAL_GRAPH_SIZE;
     }
 
     private boolean namesAreGroupsAndFirstGreater(String a, String b) {
@@ -278,13 +306,13 @@ public class SoftwarePackageGraph {
                 for (int i = 0; i < groups.size(); i++) {
                     exportDotNodes(fos, groups.get(i), i);
                 }
+            } else if (isTooLargeToDraw(groups.get(id))) {
+                exportDotColumnsSummary(fos, groups.get(id));
+                PersistenceElement.writeAsciiLine(fos, "}");
+                fos.close();
+                return;
             } else {
-                SoftwarePackageGroup group = groups.get(id);
-                if (group.list.size() > MAX_PRACTICAL_GRAPH_SIZE) {
-                    exportDotNodesPracticalGrid(fos, group, id);
-                } else {
-                    exportDotNodes(fos, group, id);
-                }
+                exportDotNodes(fos, groups.get(id), id);
             }
 
             if (id == -1) {
@@ -299,20 +327,16 @@ public class SoftwarePackageGraph {
 
             PersistenceElement.writeAsciiLine(fos, "\n    //= ARCS ===============================================================");
 
-            boolean practicalGridGroup = id != -1 && groups.get(id).list.size() > MAX_PRACTICAL_GRAPH_SIZE;
-            String gridArcAttributes = practicalGridGroup ? "constraint=false" : "";
             for (PackageEdge edge : graph.edges()) {
                 SoftwarePackageNode aNode = edge.from();
                 SoftwarePackageNode bNode = edge.to();
                 String a = aNode.getName();
                 String b = bNode.getName();
 
-                String attributes = gridArcAttributes;
-                if (namesAreGroupsAndFirstGreater(a, b)) {
-                    attributes = attributes.isEmpty() ? "color=" + DotColorPalette.BACKWARD_GROUP_EDGE
-                            : attributes + ",color=" + DotColorPalette.BACKWARD_GROUP_EDGE;
-                }
-                String r = "    \"" + a + "\" -> \"" + b + "\"" + (attributes.isEmpty() ? "" : " [" + attributes + "]") + ";";
+                String attributes = namesAreGroupsAndFirstGreater(a, b)
+                        ? " [color=" + DotColorPalette.BACKWARD_GROUP_EDGE + "]"
+                        : "";
+                String r = "    \"" + a + "\" -> \"" + b + "\"" + attributes + ";";
 
                 if ((id == -1) || groups.get(id).contains(bNode)) {
                     PersistenceElement.writeAsciiLine(fos, r);

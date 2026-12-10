@@ -131,3 +131,4 @@ vsdk.toolkit.render.stereo.StereoWiggleSchedule
 vsdk.toolkit.render.viewport.ViewportDecorationPainter
 vsdk.toolkit.render.visualAnalytics.PercentageWheelWidgetPainter
 vsdk.toolkit.render.visualAnalytics.PercentageWheelWidgetPainter.TextPlacement
+vsdk.toolkit.render.doom.DoomSectorMeshGroups
