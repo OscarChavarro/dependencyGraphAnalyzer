@@ -46,3 +46,9 @@ vsdk/toolkit/gui/visualAnalytics/VisualVariableSet.cpp
 vsdk/toolkit/gui/visualAnalytics/VisualVariableSet.h
 vsdk/toolkit/gui/CameraControllerWalker.cpp
 vsdk/toolkit/gui/CameraControllerWalker.h
+vsdk/toolkit/gui/WindowGeometry.cpp
+vsdk/toolkit/gui/WindowGeometry.h
+vsdk/toolkit/gui/WindowGeometryOption.cpp
+vsdk/toolkit/gui/WindowGeometryOption.h
+vsdk/toolkit/gui/WindowSystemOptions.cpp
+vsdk/toolkit/gui/WindowSystemOptions.h

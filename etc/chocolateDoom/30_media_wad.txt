@@ -1,0 +1,15 @@
+[30_MEDIA_WAD]
+media/wad/FileLump.h
+media/wad/Iwad.h
+media/wad/IwadCatalog.cpp
+media/wad/IwadCatalog.h
+media/wad/IwadSearchPaths.cpp
+media/wad/IwadSearchPaths.h
+media/wad/LumpInfo.h
+media/wad/LumpReadObserver.h
+media/wad/SearchList.h
+media/wad/TextureLumpRecords.h
+media/wad/UniqueLumpsEntry.h
+media/wad/WadFile.h
+media/wad/WadInfo.h
+media/wad/WadMergeSpriteFrame.h

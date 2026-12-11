@@ -6,3 +6,13 @@ doom/player/PlayerSpawning.h
 doom/player/weapons/SuperShotgunActions.cpp
 doom/player/weapons/SuperShotgunActions.h
 doom/player/weapons/WeaponStateMachine.cpp
+doom/model/info/InfoDecorationStates.cpp
+doom/model/info/InfoEffectStates.cpp
+doom/model/info/InfoItemStates.cpp
+doom/model/info/InfoMiscStates.cpp
+doom/model/info/InfoMonsterStates.cpp
+doom/model/info/InfoPlayerStates.cpp
+doom/model/info/InfoProjectileStates.cpp
+doom/model/info/InfoWeaponStates.cpp
+doom/model/info/InfoCategories.cpp
+doom/model/info/InfoCategories.h

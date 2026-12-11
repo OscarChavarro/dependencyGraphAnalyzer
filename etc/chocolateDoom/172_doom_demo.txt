@@ -1,3 +1,1 @@
 [172_DOOM_DEMO]
-doom/core/demo/DemoPlayer.cpp
-doom/core/demo/DemoRecorder.cpp

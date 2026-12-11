@@ -1,3 +1,0 @@
-[72_ENGINE_MAIN]
-engine/Main.cpp
-engine/Screenshot.cpp

@@ -24,7 +24,6 @@ java.lang.Cloneable
 java.lang.Comparable
 java.lang.Deprecated
 java.lang.Double
-java.lang.Enum
 java.lang.Exception
 java.lang.FunctionalInterface
 java.lang.IllegalArgumentException
@@ -32,7 +31,6 @@ java.lang.IllegalStateException
 java.lang.IndexOutOfBoundsException
 java.lang.Integer
 java.lang.InterruptedException
-java.lang.Long
 java.lang.Object
 java.lang.Override
 java.lang.Process
@@ -71,7 +69,6 @@ java.util.concurrent.atomic.LongAdder
 java.util.concurrent.locks.Condition
 java.util.concurrent.locks.ReentrantLock
 java.util.function.BiConsumer
-java.util.function.Consumer
 java.util.function.IntConsumer
 java.util.function.Supplier
 java.util.zip.DataFormatException

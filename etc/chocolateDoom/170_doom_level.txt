@@ -1,0 +1,7 @@
+[170_DOOM_LEVEL]
+doom/core/LevelPrecache.cpp
+doom/core/LevelPrecache.h
+doom/core/LevelSetup.cpp
+doom/core/LevelSetup.h
+doom/model/LevelBuilder.cpp
+doom/model/LevelBuilder.h

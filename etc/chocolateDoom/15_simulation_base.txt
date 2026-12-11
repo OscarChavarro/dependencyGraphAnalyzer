@@ -1,0 +1,12 @@
+[15_SIMULATION_BASE]
+simulation/DoomCeilingMover.cpp
+simulation/DoomCeilingMover.h
+simulation/DoomDoor.cpp
+simulation/DoomDoor.h
+simulation/DoomFloorMover.cpp
+simulation/DoomFloorMover.h
+simulation/DoomPlatform.cpp
+simulation/DoomPlatform.h
+simulation/DoomSectorMover.h
+simulation/DoomSectorMoverWorld.cpp
+simulation/DoomSectorMoverWorld.h

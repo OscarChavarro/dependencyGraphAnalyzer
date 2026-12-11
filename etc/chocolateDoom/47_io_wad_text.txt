@@ -1,0 +1,3 @@
+[47_IO_WAD_TEXT]
+io/wad/text/DehackedLumpPersistence.cpp
+io/wad/text/DehackedLumpPersistence.h

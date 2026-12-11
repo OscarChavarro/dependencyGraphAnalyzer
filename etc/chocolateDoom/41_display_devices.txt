@@ -1,4 +1,0 @@
-[41_DISPLAY_DEVICES]
-devices/WindowEventPump.h
-devices/WindowEventPump.cpp
-devices/MouseGrab.cpp

@@ -1,0 +1,2 @@
+[25_ENVIRONMENT_GEOMETRY_SPATIAL_INDEX]
+environment/geometry/spatialIndex/BspNode.h

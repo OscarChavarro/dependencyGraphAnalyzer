@@ -1,0 +1,13 @@
+[32_MEDIA_MUSIC_OPL]
+media/music/opl/OplChannelData.h
+media/music/opl/OplMidiSequencer.cpp
+media/music/opl/OplMidiSequencer.h
+media/music/opl/OplMusic.cpp
+media/music/opl/OplMusic.h
+media/music/opl/OplTrackData.h
+media/music/opl/OplVoice.h
+media/music/opl/OplVoiceAllocator.cpp
+media/music/opl/OplVoiceAllocator.h
+media/music/opl/OplVoiceControl.cpp
+media/music/opl/OplVoiceControl.h
+media/music/opl/opl_frequency_curve.h

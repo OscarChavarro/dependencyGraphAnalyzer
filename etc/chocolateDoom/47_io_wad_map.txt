@@ -1,0 +1,5 @@
+[47_IO_WAD_MAP]
+io/wad/map/MapLumpPersistence.cpp
+io/wad/map/MapLumpPersistence.h
+io/wad/map/WadMapPersistence.cpp
+io/wad/map/WadMapPersistence.h

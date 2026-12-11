@@ -54,6 +54,7 @@ java/lang/System.ts
 java/lang/Throwable.ts
 java/lang/UnsupportedOperationException.ts
 java/lang/_FloatingDecimal.ts
+java/lang/_PlatformConsole.ts
 java/lang/_PlatformProperties.ts
 java/nio/channels/FileChannel.ts
 java/nio/channels/_FileChannelImpl.ts

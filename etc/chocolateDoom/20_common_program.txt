@@ -1,0 +1,10 @@
+[20_COMMON_PROGRAM]
+common/program/AtexitListEntry.h
+common/program/DosMemoryDump.cpp
+common/program/DosMemoryDump.h
+common/program/ExitListener.h
+common/program/ExitListeners.cpp
+common/program/ExitListeners.h
+common/program/Hints.h
+common/program/Timer.cpp
+common/program/Timer.h

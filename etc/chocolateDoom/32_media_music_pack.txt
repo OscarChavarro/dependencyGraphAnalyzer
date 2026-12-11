@@ -1,0 +1,16 @@
+[32_MEDIA_MUSIC_PACK]
+media/music/pack/ExternalMusicPlayer.cpp
+media/music/pack/ExternalMusicPlayer.h
+media/music/pack/ExternalMusicPlayerChoice.cpp
+media/music/pack/ExternalMusicPlayerChoice.h
+media/music/pack/FlacMusicDecoder.cpp
+media/music/pack/FlacMusicDecoder.h
+media/music/pack/MusicDecoder.h
+media/music/pack/MusicPack.cpp
+media/music/pack/MusicPack.h
+media/music/pack/MusicTrack.cpp
+media/music/pack/MusicTrack.h
+media/music/pack/OggMusicDecoder.cpp
+media/music/pack/OggMusicDecoder.h
+media/music/pack/StreamedMusic.cpp
+media/music/pack/StreamedMusic.h

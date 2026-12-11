@@ -1,0 +1,9 @@
+[47_IO_WAD_AUDIO]
+io/wad/audio/GusConfPersistence.cpp
+io/wad/audio/GusConfPersistence.h
+io/wad/audio/MusicLumpPersistence.cpp
+io/wad/audio/MusicLumpPersistence.h
+io/wad/audio/SoundPersistence.cpp
+io/wad/audio/SoundPersistence.h
+io/wad/audio/WadAudioData.cpp
+io/wad/audio/WadAudioData.h

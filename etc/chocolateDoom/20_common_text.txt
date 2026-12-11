@@ -1,0 +1,7 @@
+[20_COMMON_TEXT]
+common/text/DehStrings.cpp
+common/text/DehStrings.h
+common/text/DehStringsDefs.h
+common/text/FormatArg.h
+common/text/LumpNameKey.h
+common/text/TextLog.h

@@ -1,0 +1,5 @@
+[46_IO_DEHACKED]
+io/dehacked/DehIo.cpp
+io/dehacked/DehIo.h
+io/dehacked/Dehacked.cpp
+io/dehacked/Dehacked.h

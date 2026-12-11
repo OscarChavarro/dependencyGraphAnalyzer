@@ -1,0 +1,2 @@
+[12_MEDIA_SAMPLE_BASE]
+media/sample/AudioDataProvider.h

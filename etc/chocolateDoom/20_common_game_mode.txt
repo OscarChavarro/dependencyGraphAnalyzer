@@ -1,0 +1,5 @@
+[20_COMMON_GAME_MODE]
+common/gameMode/GameModes.cpp
+common/gameMode/GameModes.h
+common/gameMode/ValidModesEntry.h
+common/gameMode/ValidVersionsEntry.h

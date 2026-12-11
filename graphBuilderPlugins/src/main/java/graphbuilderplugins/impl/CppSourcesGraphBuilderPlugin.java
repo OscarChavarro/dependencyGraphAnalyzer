@@ -7,15 +7,22 @@ import java.io.BufferedReader;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.Deque;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 
 public class CppSourcesGraphBuilderPlugin implements GraphBuilderPlugin {
     private static final String SRC_PREFIX_A = "./src/";
     private static final String SRC_PREFIX_B = "src/";
+    private static final String HEADER_SUFFIX = ".h";
+    private static final List<String> IMPLEMENTATION_SUFFIXES = List.of(".c", ".cpp", ".txx");
 
     @Override
     public GraphBuilderPluginId id() {
@@ -44,6 +51,7 @@ public class CppSourcesGraphBuilderPlugin implements GraphBuilderPlugin {
             String nodeName = sourceNodes.get(index);
             parseIncludes(file, nodeName, sourceNodeSet, allNodes, relations);
         }
+        addImplementationRelations(sourceNodeSet, relations);
 
         for (String node : allNodes) {
             target.addNode(node);
@@ -134,6 +142,67 @@ public class CppSourcesGraphBuilderPlugin implements GraphBuilderPlugin {
         }
     }
 
+    /**
+     * A C or C++ source depends on the implementations of every header it
+     * reaches through includes, including the headers used by those implementations.
+     * Keep the original include edges and add only missing edges to implementations.
+     */
+    static void addImplementationRelations(Set<String> sourceNodes, List<Relation> relations) {
+        Map<String, Set<String>> includesBySource = new LinkedHashMap<>();
+        for (Relation relation : relations) {
+            includesBySource.computeIfAbsent(relation.source(), ignored -> new LinkedHashSet<>())
+                    .add(relation.target());
+        }
+        Map<String, List<String>> implementationsByHeader = new LinkedHashMap<>();
+        for (String node : sourceNodes) {
+            if (!node.endsWith(HEADER_SUFFIX)) {
+                continue;
+            }
+            String base = node.substring(0, node.length() - HEADER_SUFFIX.length());
+            List<String> implementations = new ArrayList<>();
+            for (String suffix : IMPLEMENTATION_SUFFIXES) {
+                if (sourceNodes.contains(base + suffix)) {
+                    implementations.add(base + suffix);
+                }
+            }
+            if (!implementations.isEmpty()) {
+                implementationsByHeader.put(node, implementations);
+            }
+        }
+
+        for (var entry : includesBySource.entrySet()) {
+            String source = entry.getKey();
+            if (!source.endsWith(".c") && !source.endsWith(".cpp")) {
+                continue;
+            }
+            Set<String> directIncludes = entry.getValue();
+            Set<String> visited = new HashSet<>();
+            visited.add(source);
+            Deque<String> pending = new ArrayDeque<>();
+            enqueueUnvisited(directIncludes, visited, pending);
+
+            while (!pending.isEmpty()) {
+                String node = pending.removeFirst();
+                List<String> implementations = implementationsByHeader.getOrDefault(node, List.of());
+                for (String implementation : implementations) {
+                    if (!source.equals(implementation) && !directIncludes.contains(implementation)) {
+                        relations.add(new Relation(source, implementation));
+                    }
+                }
+                enqueueUnvisited(implementations, visited, pending);
+                enqueueUnvisited(includesBySource.getOrDefault(node, Set.of()), visited, pending);
+            }
+        }
+    }
+
+    private static void enqueueUnvisited(Iterable<String> nodes, Set<String> visited, Deque<String> pending) {
+        for (String node : nodes) {
+            if (visited.add(node)) {
+                pending.addLast(node);
+            }
+        }
+    }
+
     private String parseIncludeTarget(String line) {
         int includePos = line.indexOf("#include");
         if (includePos < 0) {
@@ -166,6 +235,7 @@ public class CppSourcesGraphBuilderPlugin implements GraphBuilderPlugin {
     private boolean isSourceFile(Path path) {
         String normalized = path.toString().replace('\\', '/');
         return normalized.endsWith(".h")
+                || normalized.endsWith(".c")
                 || normalized.endsWith(".cpp")
                 || normalized.endsWith(".txx");
     }
@@ -181,6 +251,6 @@ public class CppSourcesGraphBuilderPlugin implements GraphBuilderPlugin {
         return trimmed;
     }
 
-    private record Relation(String source, String target) {
+    record Relation(String source, String target) {
     }
 }

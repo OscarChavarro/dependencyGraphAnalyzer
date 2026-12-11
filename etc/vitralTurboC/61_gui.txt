@@ -32,6 +32,12 @@ vsdk/toolkit/gui/ViewportWindow.cpp
 vsdk/toolkit/gui/ViewportWindow.h
 vsdk/toolkit/gui/ViewportWindowSetManager.cpp
 vsdk/toolkit/gui/ViewportWindowSetManager.h
+vsdk/toolkit/gui/WindowGeometry.cpp
+vsdk/toolkit/gui/WindowGeometry.h
+vsdk/toolkit/gui/WindowGeometryOption.cpp
+vsdk/toolkit/gui/WindowGeometryOption.h
+vsdk/toolkit/gui/WindowSystemOptions.cpp
+vsdk/toolkit/gui/WindowSystemOptions.h
 vsdk/toolkit/gui/controllers/GuiViewerCommand.cpp
 vsdk/toolkit/gui/controllers/GuiViewerCommand.h
 vsdk/toolkit/gui/controllers/GuiViewerCommandFilePoller.cpp

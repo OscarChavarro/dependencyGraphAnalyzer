@@ -1,0 +1,7 @@
+[63_NET_QUERY]
+net/query/NetQuery.cpp
+net/query/NetQuery.h
+net/query/NetQueryDefs.h
+net/query/QueryTarget.h
+net/query/QueryTargetState.h
+net/query/QueryTargetType.h

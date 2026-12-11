@@ -1,4 +1,0 @@
-[32_MEDIA_VIDEO]
-media/video/DiskIcon.cpp
-media/video/DiskIcon.h
-media/video/DiskIconDefs.h

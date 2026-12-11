@@ -1,0 +1,9 @@
+[192_SETUP_MEDIA]
+setup/media/SetupDisplay.cpp
+setup/media/SetupDisplay.h
+setup/media/SetupDisplayDefs.h
+setup/media/SetupSound.cpp
+setup/media/SetupSound.h
+setup/media/SetupSoundDefs.h
+setup/media/WindowSize.h
+setup/media/setup_icon.h

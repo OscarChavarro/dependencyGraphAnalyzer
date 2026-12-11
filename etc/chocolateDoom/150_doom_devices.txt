@@ -1,3 +1,1 @@
 [150_DOOM_DEVICES]
-doom/devices/CheatResponder.cpp
-doom/devices/CheatResponder.h

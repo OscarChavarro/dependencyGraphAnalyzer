@@ -1,2 +1,0 @@
-[153_DOOM_UI_FINALE]
-doom/ui/finale/Finale.cpp

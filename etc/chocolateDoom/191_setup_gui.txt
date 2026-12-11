@@ -1,0 +1,11 @@
+[191_SETUP_GUI]
+setup/gui/JoystickButtonMap.cpp
+setup/gui/JoystickButtonMap.h
+setup/gui/TxtJoystickAxis.cpp
+setup/gui/TxtJoystickAxis.h
+setup/gui/TxtJoystickInput.cpp
+setup/gui/TxtJoystickInput.h
+setup/gui/TxtKeyInput.cpp
+setup/gui/TxtKeyInput.h
+setup/gui/TxtMouseInput.cpp
+setup/gui/TxtMouseInput.h

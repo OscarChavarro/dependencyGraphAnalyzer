@@ -1,0 +1,14 @@
+[21_COMMON_CONFIG]
+common/config/Config.cpp
+common/config/Config.h
+common/config/ConfigDefault.h
+common/config/ConfigDefaultCollection.h
+common/config/ConfigDefaultLocation.h
+common/config/ConfigDefaultType.h
+common/config/MappingFileReader.h
+common/config/defaults/config_doom_defaults.h
+common/config/defaults/config_extra_defaults_input.h
+common/config/defaults/config_extra_defaults_misc.h
+common/config/defaults/config_extra_defaults_net.h
+common/config/defaults/config_extra_defaults_sound.h
+common/config/defaults/config_extra_defaults_video.h

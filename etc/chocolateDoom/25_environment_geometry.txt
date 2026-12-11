@@ -1,0 +1,4 @@
+[25_ENVIRONMENT_GEOMETRY]
+environment/geometry/BBox.cpp
+environment/geometry/BBox.h
+environment/geometry/BBoxDefs.h

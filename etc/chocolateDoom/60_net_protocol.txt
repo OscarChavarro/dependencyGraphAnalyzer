@@ -1,0 +1,16 @@
+[60_NET_PROTOCOL]
+net/protocol/NetConnectData.h
+net/protocol/NetDefs.h
+net/protocol/NetFullTicCmd.h
+net/protocol/NetGameSettings.h
+net/protocol/NetPacket.h
+net/protocol/NetPackets.cpp
+net/protocol/NetPackets.h
+net/protocol/NetPacketsDefs.h
+net/protocol/NetQueryData.h
+net/protocol/NetStructRw.cpp
+net/protocol/NetStructRw.h
+net/protocol/NetStructRwDefs.h
+net/protocol/NetTicDiff.h
+net/protocol/NetWaitData.h
+net/protocol/ProtocolNamesEntry.h

@@ -1,0 +1,11 @@
+[192_SETUP_NET]
+setup/net/SetupIwadSelector.cpp
+setup/net/SetupIwadSelector.h
+setup/net/SetupMultiplayer.cpp
+setup/net/SetupMultiplayer.h
+setup/net/SetupMultiplayerDefs.h
+setup/net/SetupServerBrowser.cpp
+setup/net/SetupServerBrowser.h
+setup/net/SetupWarpMenu.cpp
+setup/net/SetupWarpMenu.h
+setup/net/WarpType.h

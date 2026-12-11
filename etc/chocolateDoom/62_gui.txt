@@ -1,7 +1,0 @@
-[62_GUI]
-gui/Endoom.cpp
-gui/Endoom.h
-gui/EndoomDefs.h
-gui/net/NetGui.cpp
-gui/net/NetGui.h
-gui/net/NetGuiDefs.h

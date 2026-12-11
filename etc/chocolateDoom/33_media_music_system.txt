@@ -1,0 +1,10 @@
+[33_MEDIA_MUSIC_SYSTEM]
+media/music/system/CdMusic.cpp
+media/music/system/CdMusic.h
+media/music/system/CdMusicDefs.h
+media/music/system/FluidSynthMusic.cpp
+media/music/system/FluidSynthMusic.h
+media/music/system/MusicSystem.cpp
+media/music/system/MusicSystem.h
+media/music/system/WildMidiMusic.cpp
+media/music/system/WildMidiMusic.h

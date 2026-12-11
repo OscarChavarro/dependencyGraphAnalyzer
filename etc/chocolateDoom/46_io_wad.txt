@@ -1,0 +1,15 @@
+[46_IO_WAD]
+io/wad/IwadFinder.cpp
+io/wad/IwadFinder.h
+io/wad/LumpValue.cpp
+io/wad/LumpValue.h
+io/wad/Wad.cpp
+io/wad/Wad.h
+io/wad/WadChecksum.cpp
+io/wad/WadChecksum.h
+io/wad/WadFiles.cpp
+io/wad/WadFiles.h
+io/wad/WadMain.cpp
+io/wad/WadMain.h
+io/wad/WadMerge.cpp
+io/wad/WadMerge.h

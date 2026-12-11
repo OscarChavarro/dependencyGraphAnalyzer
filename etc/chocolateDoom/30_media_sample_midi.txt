@@ -1,0 +1,14 @@
+[30_MEDIA_SAMPLE_MIDI]
+media/sample/midi/ChunkHeader.h
+media/sample/midi/MidiChannelEventData.h
+media/sample/midi/MidiEvent.h
+media/sample/midi/MidiEventData.h
+media/sample/midi/MidiFile.h
+media/sample/midi/MidiFiles.cpp
+media/sample/midi/MidiFiles.h
+media/sample/midi/MidiFilesDefs.h
+media/sample/midi/MidiHeader.h
+media/sample/midi/MidiMetaEventData.h
+media/sample/midi/MidiSysExEventData.h
+media/sample/midi/MidiTrack.h
+media/sample/midi/MidiTrackIter.h

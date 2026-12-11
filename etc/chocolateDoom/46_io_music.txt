@@ -1,0 +1,14 @@
+[46_IO_MUSIC]
+io/music/AudioFiles.cpp
+io/music/AudioFiles.h
+io/music/FlacMetadata.cpp
+io/music/FlacMetadata.h
+io/music/MidiFilePersistence.cpp
+io/music/MidiFilePersistence.h
+io/music/Mus2Mid.cpp
+io/music/MusicMetadataPersistence.cpp
+io/music/MusicMetadataPersistence.h
+io/music/MusicPackPersistence.cpp
+io/music/MusicPackPersistence.h
+io/music/OggVorbisMetadata.cpp
+io/music/OggVorbisMetadata.h

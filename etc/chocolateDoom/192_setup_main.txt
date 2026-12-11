@@ -1,4 +1,0 @@
-[192_SETUP_MAIN]
-setup/SetupExecute.cpp
-setup/SetupMainMenu.cpp
-setup/SetupMode.cpp

@@ -1,0 +1,13 @@
+[70_GUI_INPUT_BINDINGS]
+gui/input/bindings/ActionKeys.h
+gui/input/bindings/AutomapKeys.h
+gui/input/bindings/ChatKeys.h
+gui/input/bindings/DoomKeys.h
+gui/input/bindings/InventoryKeys.h
+gui/input/bindings/JoyButtonBindings.h
+gui/input/bindings/KeyBindings.h
+gui/input/bindings/KeyScanCodes.cpp
+gui/input/bindings/KeyScanCodes.h
+gui/input/bindings/MenuKeys.h
+gui/input/bindings/MouseButtonBindings.h
+gui/input/bindings/MovementKeys.h

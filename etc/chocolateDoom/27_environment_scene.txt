@@ -1,0 +1,14 @@
+[27_ENVIRONMENT_SCENE]
+environment/scene/LevelArray.h
+environment/scene/LevelGeometry.cpp
+environment/scene/LevelGeometry.h
+environment/scene/SectorSurface.h
+environment/scene/Seg.h
+environment/scene/SegGroup.h
+environment/scene/Side.h
+environment/scene/SubSector.h
+environment/scene/SurfaceTranslation.cpp
+environment/scene/SurfaceTranslation.h
+environment/scene/WallFlags.h
+environment/scene/WallLine.cpp
+environment/scene/WallLine.h

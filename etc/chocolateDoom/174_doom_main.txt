@@ -4,3 +4,10 @@ doom/core/FrameLoop.cpp
 doom/core/GameVersion.cpp
 doom/core/StartupArgs.cpp
 doom/core/ImageLoading.cpp
+doom/core/Game.cpp
+doom/core/GameSaveRequests.cpp
+doom/core/LevelTransitions.cpp
+doom/core/SceneView.cpp
+doom/core/SceneView.h
+doom/core/StatDumper.cpp
+doom/core/Ticker.cpp

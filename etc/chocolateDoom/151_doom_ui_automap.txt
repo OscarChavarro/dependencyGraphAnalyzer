@@ -1,5 +1,0 @@
-[151_DOOM_UI_AUTOMAP]
-doom/ui/automap/AutoMap.cpp
-doom/ui/automap/AutoMapMarks.cpp
-doom/ui/automap/AutoMapRenderer.cpp
-doom/ui/automap/AutoMapView.cpp

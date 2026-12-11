@@ -24,3 +24,5 @@ doom/model/info/InfoVariants.h
 doom/model/info/InfoWeaponStates.h
 doom/model/info/MobjInfo.h
 doom/model/info/State.h
+doom/model/info/InfoStateTable.h
+doom/model/info/InfoTypeTable.h

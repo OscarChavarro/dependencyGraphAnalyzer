@@ -1,0 +1,7 @@
+[31_MEDIA_SAMPLE_MUSIC_PACK]
+media/sample/musicPack/AudioFileStore.cpp
+media/sample/musicPack/AudioFileStore.h
+media/sample/musicPack/FileMetadata.h
+media/sample/musicPack/MusicPackTable.cpp
+media/sample/musicPack/MusicPackTable.h
+media/sample/musicPack/SubstMusic.h

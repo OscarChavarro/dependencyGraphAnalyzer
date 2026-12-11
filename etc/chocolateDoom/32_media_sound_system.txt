@@ -1,0 +1,12 @@
+[32_MEDIA_SOUND_SYSTEM]
+media/sound/system/AllocatedSound.h
+media/sound/system/MixerSound.cpp
+media/sound/system/MixerSound.h
+media/sound/system/PcSoundModule.cpp
+media/sound/system/PcSoundModule.h
+media/sound/system/SoundCache.cpp
+media/sound/system/SoundCache.h
+media/sound/system/SoundResampler.cpp
+media/sound/system/SoundResampler.h
+media/sound/system/SoundSystem.cpp
+media/sound/system/SoundSystem.h

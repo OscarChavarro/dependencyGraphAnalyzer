@@ -1,8 +1,0 @@
-[153_DOOM_UI_INTERMISSION]
-doom/ui/intermission/Intermission.cpp
-doom/ui/intermission/IntermissionAnimations.cpp
-doom/ui/intermission/IntermissionDeathmatch.cpp
-doom/ui/intermission/IntermissionGraphics.cpp
-doom/ui/intermission/IntermissionNetStats.cpp
-doom/ui/intermission/IntermissionStats.cpp
-doom/ui/intermission/IntermissionWidgets.cpp

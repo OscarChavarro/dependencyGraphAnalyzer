@@ -1,0 +1,9 @@
+[30_MEDIA_WAD_MAP]
+media/wad/map/MapLineDef.h
+media/wad/map/MapLumps.h
+media/wad/map/MapNode.h
+media/wad/map/MapSector.h
+media/wad/map/MapSeg.h
+media/wad/map/MapSideDef.h
+media/wad/map/MapSubSector.h
+media/wad/map/MapVertex.h

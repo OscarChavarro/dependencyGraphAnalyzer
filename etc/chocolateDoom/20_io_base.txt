@@ -1,5 +1,0 @@
-[20_IO_BASE]
-io/fileSystem/FileStore.h
-io/fileSystem/FileSystem.h
-io/fileSystem/FileStore.cpp
-io/fileSystem/FileSystem.cpp

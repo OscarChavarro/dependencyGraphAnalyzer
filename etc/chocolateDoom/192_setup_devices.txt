@@ -1,0 +1,16 @@
+[192_SETUP_DEVICES]
+setup/devices/JoystickCalibration.cpp
+setup/devices/JoystickCalibration.h
+setup/devices/JoystickConfig.h
+setup/devices/KnownJoystick.h
+setup/devices/KnownJoysticks.cpp
+setup/devices/KnownJoysticks.h
+setup/devices/SetupJoystick.cpp
+setup/devices/SetupJoystick.h
+setup/devices/SetupJoystickDefs.h
+setup/devices/SetupKeyboard.cpp
+setup/devices/SetupKeyboard.h
+setup/devices/SetupKeyboardDefs.h
+setup/devices/SetupMouse.cpp
+setup/devices/SetupMouse.h
+setup/devices/SetupMouseDefs.h

@@ -1,0 +1,10 @@
+[30_MEDIA_SOUND_PCSOUND]
+media/sound/pcsound/PcSound.cpp
+media/sound/pcsound/PcSound.h
+media/sound/pcsound/PcSoundDefs.h
+media/sound/pcsound/PcSoundInternalDefs.h
+media/sound/pcsound/PcSoundLinux.cpp
+media/sound/pcsound/PcSoundLinux.h
+media/sound/pcsound/PcSoundMixer.cpp
+media/sound/pcsound/PcSoundMixer.h
+media/sound/pcsound/PcsoundDriver.h

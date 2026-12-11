@@ -1,0 +1,5 @@
+[12_MEDIA_SOUND_MIXER_BASE]
+media/sound/mixer/AudioDevice.h
+media/sound/mixer/AudioMixer.cpp
+media/sound/mixer/AudioMixer.h
+media/sound/mixer/AudioSource.h

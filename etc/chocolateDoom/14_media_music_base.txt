@@ -1,0 +1,9 @@
+[14_MEDIA_MUSIC_BASE]
+media/music/GusConf.cpp
+media/music/GusConf.h
+media/music/GusConfDefs.h
+media/music/GusConfig.h
+media/music/MusicInfo.h
+media/music/MusicModule.h
+media/music/WildMidiSong.cpp
+media/music/WildMidiSong.h

@@ -1,0 +1,8 @@
+[13_MEDIA_SOUND_BASE]
+media/sound/AlsaAudioDevice.cpp
+media/sound/AlsaAudioDevice.h
+media/sound/SfxInfo.h
+media/sound/SoundModule.h
+media/sound/SoundSettings.cpp
+media/sound/SoundSettings.h
+media/sound/SoundSystemDefs.h

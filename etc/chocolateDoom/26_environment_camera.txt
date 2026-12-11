@@ -1,0 +1,6 @@
+[26_ENVIRONMENT_CAMERA]
+environment/camera/PlayerView.h
+environment/camera/ViewPoint.cpp
+environment/camera/ViewPoint.h
+environment/camera/ViewWindow.cpp
+environment/camera/ViewWindow.h

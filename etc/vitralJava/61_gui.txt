@@ -13,6 +13,9 @@ vsdk.toolkit.gui.RendererConfigurationController
 vsdk.toolkit.gui.TextVisualConfiguration
 vsdk.toolkit.gui.ViewportWindow
 vsdk.toolkit.gui.ViewportWindowSetManager
+vsdk.toolkit.gui.WindowGeometry
+vsdk.toolkit.gui.WindowGeometryOption
+vsdk.toolkit.gui.WindowSystemOptions
 vsdk.toolkit.gui.visualAnalytics.PercentageWheelWidget
 vsdk.toolkit.gui.visualAnalytics.PercentageWheelWidgetController
 vsdk.toolkit.gui.visualAnalytics.VisualDoubleVariable

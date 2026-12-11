@@ -1,8 +1,1 @@
 [152_DOOM_UI_HUD]
-doom/ui/hud/Hud.cpp
-doom/ui/hud/HudFont.cpp
-doom/ui/hud/HudLib.cpp
-doom/ui/hud/StatusBar.cpp
-doom/ui/hud/StatusBarGraphics.cpp
-doom/ui/hud/StatusBarLib.cpp
-doom/ui/hud/StatusBarWidgets.cpp

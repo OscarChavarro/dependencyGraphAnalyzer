@@ -1,0 +1,15 @@
+[65_NET_CLIENT]
+net/client/NetClient.cpp
+net/client/NetClient.h
+net/client/NetClientDefs.h
+net/client/NetClientHandshake.cpp
+net/client/NetClientHandshake.h
+net/client/NetClientState.h
+net/client/NetClientTicWindow.cpp
+net/client/NetClientTicWindow.h
+net/client/NetPetname.cpp
+net/client/NetPetname.h
+net/client/NetPetnameDefs.h
+net/client/NetServerRecv.h
+net/client/NetServerSend.h
+net/client/TicReceiver.h

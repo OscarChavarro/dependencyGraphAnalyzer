@@ -1,0 +1,14 @@
+[16_GAME_BASE]
+game/DoomLineSpecials.cpp
+game/DoomLineSpecials.h
+game/DoomMapPlay.cpp
+game/DoomMapPlay.h
+game/DoomPlayWalker.cpp
+game/DoomPlayWalker.h
+game/DoomPlayerWeapon.cpp
+game/DoomPlayerWeapon.h
+game/DoomSoundEvent.cpp
+game/DoomSoundEvent.h
+game/DoomTicCommand.h
+game/DoomWeaponStates.cpp
+game/DoomWeaponStates.h

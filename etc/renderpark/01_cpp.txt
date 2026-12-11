@@ -19,3 +19,4 @@ type_traits
 typeinfo
 strings.h
 csignal
+climits

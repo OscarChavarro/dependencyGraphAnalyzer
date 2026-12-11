@@ -1,0 +1,3 @@
+[26_ENVIRONMENT_GEOMETRY_GEOMETRIC_PROCESSING]
+environment/geometry/geometricProcessing/BspLocator.cpp
+environment/geometry/geometricProcessing/BspLocator.h

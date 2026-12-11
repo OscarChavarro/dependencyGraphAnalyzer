@@ -1,0 +1,4 @@
+[72_GUI_NET]
+gui/net/NetGui.cpp
+gui/net/NetGui.h
+gui/net/NetGuiDefs.h

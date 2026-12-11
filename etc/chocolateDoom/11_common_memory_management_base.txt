@@ -1,0 +1,6 @@
+[11_COMMON_MEMORY_MANAGEMENT_BASE]
+common/memoryManagement/MemBlock.h
+common/memoryManagement/MemZone.h
+common/memoryManagement/Zone.cpp
+common/memoryManagement/Zone.h
+common/memoryManagement/ZoneDefs.h
